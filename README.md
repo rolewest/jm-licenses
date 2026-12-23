@@ -45,7 +45,7 @@ A compatible complete replacement runtime tree can be selected with
 
 | Tag | Asset(s) |
 | --- | --- |
-| `books-ocr-models-1.1.1` | `legal-books-ocr-models-books-ocr-models-1.1.1.tar.gz` |
+| `books-ocr-models-1.1.1` | `legal-books-ocr-models-books-ocr-models-1.1.1.tar.gz`, `books-ocr-models-pp-ocrv6-tiny-hf-b703cc4d.tar.gz` (optional) |
 | `jm-0.2.2` | `legal-jm-jm-0.2.2.tar.gz`, `legal-jm-ocr-traineddata-jm-0.2.2.tar.gz` |
 | `jm-accounting-1.1.1` | `legal-jm-accounting-jm-accounting-1.1.1.tar.gz` |
 | `jm-drafts-0.3.0` | `legal-jm-drafts-jm-drafts-0.3.0.tar.gz` |

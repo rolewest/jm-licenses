@@ -13,5 +13,13 @@
       "bundleFiles": 8
     }
   ],
+  "optionalAssets": [
+    {
+      "asset": "books-ocr-models-pp-ocrv6-tiny-hf-b703cc4d.tar.gz",
+      "bytes": 5779405,
+      "sha256": "f33546b9962e0199a81edb279b439132a61a70e058422af62d5ebc7e745c05d2",
+      "mandatory": false
+    }
+  ],
   "sourceUnits": []
 }
