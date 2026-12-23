@@ -1,0 +1,58 @@
+{
+  "schema": 2,
+  "generatedAt": "2026-12-23T07:06:08.779Z",
+  "product": {
+    "id": "jm-drafts",
+    "name": "Email Drafts",
+    "version": "0.3.0",
+    "identity": "addins/jm-drafts/addon.json: id=jm-drafts, version=0.3.0",
+    "artifact": "Email Drafts add-in (jm-drafts-0.3.0.jmadd)"
+  },
+  "releaseTag": "jm-drafts-0.3.0",
+  "licenceRepository": "https://github.com/rolewest/jm-licenses",
+  "noticesFile": "legal/THIRD-PARTY-NOTICES.md",
+  "licenceFile": "legal/THIRD-PARTY-LICENSES.txt",
+  "sourceOffersFile": "legal/SOURCE-OFFERS.md",
+  "counts": {
+    "inventoryRows": 0,
+    "thirdPartyRows": 0,
+    "excludedOwnCodeRows": 0,
+    "distinctComponents": 0,
+    "inventoryRequiredAttributionEntries": 0,
+    "distinctAttributionStatements": 0,
+    "requiredCanonicalLicenceTexts": 0,
+    "optionalCourtesyCanonicalTexts": 0,
+    "bundledCanonicalLicenceTexts": 0,
+    "upstreamNoticeFiles": 0,
+    "sourceUnits": 0
+  },
+  "licencePolicy": {
+    "canonicalSource": "SPDX license-list-data v3.29.0",
+    "required": [],
+    "optionalCourtesy": []
+  },
+  "components": [],
+  "attributions": [],
+  "canonicalLicenceTexts": [],
+  "upstreamNoticeFiles": [],
+  "compoundNoticePacks": [],
+  "sourceUnits": [],
+  "files": {
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-drafts/legal/ATTRIBUTION.json": {
+      "bytes": 1226,
+      "sha256": "7848bcfdaaa915775144b11495e9e85a8a6219c8d0a6c2fdca502b7bd02113b4"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-drafts/legal/SOURCE-OFFERS.md": {
+      "bytes": 455,
+      "sha256": "ea435dc48d9703a730d98d8c762b3ce65e96e67a18fedee9b33b19d9d356a901"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-drafts/legal/THIRD-PARTY-LICENSES.txt": {
+      "bytes": 1138,
+      "sha256": "e476f405bc2b757c008fb1c480cb239dc1233595f1cc9cb40e2d3e12de845ee3"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-drafts/legal/THIRD-PARTY-NOTICES.md": {
+      "bytes": 1547,
+      "sha256": "ac2444cba12fa09db9764f1d4ce4dc4c5a2e87a7ace08ac56f0204e4832307ff"
+    }
+  }
+}

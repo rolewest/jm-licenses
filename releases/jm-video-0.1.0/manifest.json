@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-23T07:06:09.795Z",
+  "repository": "https://github.com/rolewest/jm-licenses",
+  "tag": "jm-video-0.1.0",
+  "legalBundles": [
+    {
+      "distId": "jm-video",
+      "name": "legal-jm-video-jm-video-0.1.0.tar.gz",
+      "bytes": 132264,
+      "sha256": "ea882dfa0b23dd0f9bae526aaf13ea8017567ab9cdfbafac3e9c167561875fb6",
+      "bundleBytes": 592816,
+      "bundleFiles": 62
+    }
+  ],
+  "sourceUnits": []
+}

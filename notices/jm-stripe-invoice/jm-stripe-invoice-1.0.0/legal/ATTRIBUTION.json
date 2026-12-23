@@ -1,0 +1,58 @@
+{
+  "schema": 2,
+  "generatedAt": "2026-12-23T07:06:08.779Z",
+  "product": {
+    "id": "jm-stripe-invoice",
+    "name": "Create Invoice",
+    "version": "1.0.0",
+    "identity": "addins/jm-stripe-invoice/addon.json: id=jm-stripe-invoice, version=1.0.0",
+    "artifact": "Create Invoice add-in (jm-stripe-invoice-1.0.0.jmadd)"
+  },
+  "releaseTag": "jm-stripe-invoice-1.0.0",
+  "licenceRepository": "https://github.com/rolewest/jm-licenses",
+  "noticesFile": "legal/THIRD-PARTY-NOTICES.md",
+  "licenceFile": "legal/THIRD-PARTY-LICENSES.txt",
+  "sourceOffersFile": "legal/SOURCE-OFFERS.md",
+  "counts": {
+    "inventoryRows": 0,
+    "thirdPartyRows": 0,
+    "excludedOwnCodeRows": 0,
+    "distinctComponents": 0,
+    "inventoryRequiredAttributionEntries": 0,
+    "distinctAttributionStatements": 0,
+    "requiredCanonicalLicenceTexts": 0,
+    "optionalCourtesyCanonicalTexts": 0,
+    "bundledCanonicalLicenceTexts": 0,
+    "upstreamNoticeFiles": 0,
+    "sourceUnits": 0
+  },
+  "licencePolicy": {
+    "canonicalSource": "SPDX license-list-data v3.29.0",
+    "required": [],
+    "optionalCourtesy": []
+  },
+  "components": [],
+  "attributions": [],
+  "canonicalLicenceTexts": [],
+  "upstreamNoticeFiles": [],
+  "compoundNoticePacks": [],
+  "sourceUnits": [],
+  "files": {
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-stripe-invoice/legal/ATTRIBUTION.json": {
+      "bytes": 1270,
+      "sha256": "df5682a954c975a5a2eb6181fa7e7a221b14730e927cc8996d34f9d76795117a"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-stripe-invoice/legal/SOURCE-OFFERS.md": {
+      "bytes": 461,
+      "sha256": "1d418bd31f0e7676bd3038e4c56e3af90352b4930c35e3f69ba6e6d73f932221"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-stripe-invoice/legal/THIRD-PARTY-LICENSES.txt": {
+      "bytes": 1142,
+      "sha256": "023fb0471454a54b26c7de37fab44b22dd3a06acf4cd0f94269aa50f3f88b586"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-stripe-invoice/legal/THIRD-PARTY-NOTICES.md": {
+      "bytes": 1592,
+      "sha256": "6d1b3f6b842c3dc20f62b37b0021ecda80446b29388b436546bf80f579624a17"
+    }
+  }
+}

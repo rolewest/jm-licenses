@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-23T07:06:09.795Z",
+  "repository": "https://github.com/rolewest/jm-licenses",
+  "tag": "jm-pipeline-0.2.0",
+  "legalBundles": [
+    {
+      "distId": "jm-pipeline",
+      "name": "legal-jm-pipeline-jm-pipeline-0.2.0.tar.gz",
+      "bytes": 2104,
+      "sha256": "f4966c89ecc57f6580ea5393b657e07c3a8e72d3dd2e79932121eb927c528b13",
+      "bundleBytes": 5233,
+      "bundleFiles": 4
+    }
+  ],
+  "sourceUnits": []
+}

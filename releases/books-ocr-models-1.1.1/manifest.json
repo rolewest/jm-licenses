@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-23T07:06:09.795Z",
+  "repository": "https://github.com/rolewest/jm-licenses",
+  "tag": "books-ocr-models-1.1.1",
+  "legalBundles": [
+    {
+      "distId": "books-ocr-models",
+      "name": "legal-books-ocr-models-books-ocr-models-1.1.1.tar.gz",
+      "bytes": 27543,
+      "sha256": "b60c77c0fea52f516f0f325e30e3e85ea3cda713a855a18a999c078271862aae",
+      "bundleBytes": 107225,
+      "bundleFiles": 8
+    }
+  ],
+  "sourceUnits": []
+}

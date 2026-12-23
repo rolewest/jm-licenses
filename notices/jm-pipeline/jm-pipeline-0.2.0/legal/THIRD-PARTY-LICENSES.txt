@@ -1,0 +1,16 @@
+================================================================================
+Third-party licence texts — Pipeline 0.2.0
+================================================================================
+
+Third-party licence texts for Pipeline 0.2.0. Canonical SPDX texts are from license-list-data v3.29.0 (tag commit 76c9a79bb7d2bf851143b76b3935a4d7cbaa644b).
+Upstream component licence files and notice packs are retained verbatim under upstream-notices/ and inlined below unless larger than 1 MB (then kept only as the separate verbatim file).
+
+================================================================================
+PART 1 — CANONICAL LICENCE TEXTS (deduplicated)
+================================================================================
+
+================================================================================
+PART 2 — COMPONENT-SPECIFIC UPSTREAM LICENCE FILES AND NOTICE PACKS (deduplicated by content hash)
+================================================================================
+
+(All component-specific upstream files were identical to a canonical text or were already included.)

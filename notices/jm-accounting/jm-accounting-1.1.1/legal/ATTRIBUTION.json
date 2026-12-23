@@ -1,0 +1,2164 @@
+{
+  "schema": 2,
+  "generatedAt": "2026-12-23T07:06:08.779Z",
+  "product": {
+    "id": "jm-accounting",
+    "name": "Books",
+    "version": "1.1.1",
+    "identity": "addins/jm-accounting/addon.json: id=jm-accounting, version=1.1.1",
+    "artifact": "Books add-in (jm-accounting-1.1.1.jmadd) plus first-use managed npm imports (62-package snapshot, 2026-12-19)"
+  },
+  "releaseTag": "jm-accounting-1.1.1",
+  "licenceRepository": "https://github.com/rolewest/jm-licenses",
+  "noticesFile": "legal/THIRD-PARTY-NOTICES.md",
+  "licenceFile": "legal/THIRD-PARTY-LICENSES.txt",
+  "sourceOffersFile": "legal/SOURCE-OFFERS.md",
+  "counts": {
+    "inventoryRows": 62,
+    "thirdPartyRows": 62,
+    "excludedOwnCodeRows": 0,
+    "distinctComponents": 62,
+    "inventoryRequiredAttributionEntries": 17,
+    "distinctAttributionStatements": 30,
+    "requiredCanonicalLicenceTexts": 6,
+    "optionalCourtesyCanonicalTexts": 1,
+    "bundledCanonicalLicenceTexts": 7,
+    "upstreamNoticeFiles": 42,
+    "sourceUnits": 2
+  },
+  "licencePolicy": {
+    "canonicalSource": "SPDX license-list-data v3.29.0",
+    "required": [
+      "Apache-2.0",
+      "BSD-3-Clause",
+      "BlueOak-1.0.0",
+      "ISC",
+      "MIT",
+      "MPL-2.0"
+    ],
+    "optionalCourtesy": [
+      "CC0-1.0"
+    ]
+  },
+  "components": [
+    {
+      "name": "@napi-rs/canvas",
+      "version": "1.0.11",
+      "licenseExpression": "MIT (binding) + BSD-3-Clause (Skia) + MPL-2.0 (4 transitive crates: cssparser 0.38.0, cssparser-color 0.6.0, cssparser-macros 0.7.0, dtoa-short 0.3.5)",
+      "canonicalLicenceIds": [
+        "BSD-3-Clause",
+        "MIT",
+        "MPL-2.0"
+      ],
+      "attributionId": "A1",
+      "attribution": "Copyright (c) 2020 lynweklm@gmail.com",
+      "upstreamNoticeIds": [
+        "N26"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/8802fecf9da4/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@napi-rs/canvas",
+      "version": "1.2.1",
+      "licenseExpression": "MIT (binding) + BSD-3-Clause (Skia) + MPL-2.0 (4 transitive crates: cssparser 0.38.0, cssparser-macros 0.7.1, dtoa-short 0.3.5, selectors 0.43.0)",
+      "canonicalLicenceIds": [
+        "BSD-3-Clause",
+        "MIT",
+        "MPL-2.0"
+      ],
+      "attributionId": "A1",
+      "attribution": "Copyright (c) 2020 lynweklm@gmail.com",
+      "upstreamNoticeIds": [
+        "N4"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0b8e3b4f0042/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@napi-rs/canvas-android-arm64",
+      "version": "1.0.11",
+      "licenseExpression": "MIT (binding) + BSD-3-Clause (Skia) + MPL-2.0 (4 transitive crates: cssparser 0.38.0, cssparser-color 0.6.0, cssparser-macros 0.7.0, dtoa-short 0.3.5)",
+      "canonicalLicenceIds": [
+        "BSD-3-Clause",
+        "MIT",
+        "MPL-2.0"
+      ],
+      "attributionId": "A2",
+      "attribution": "Copyright (c) 2020 lynweklm@gmail.com; Brooooooklyn and canvas contributors",
+      "upstreamNoticeIds": [],
+      "upstreamNoticeFiles": [],
+      "sourceRequired": []
+    },
+    {
+      "name": "@napi-rs/canvas-android-arm64",
+      "version": "1.2.1",
+      "licenseExpression": "MIT (binding) + BSD-3-Clause (Skia) + MPL-2.0 (4 transitive crates: cssparser 0.38.0, cssparser-macros 0.7.1, dtoa-short 0.3.5, selectors 0.43.0)",
+      "canonicalLicenceIds": [
+        "BSD-3-Clause",
+        "MIT",
+        "MPL-2.0"
+      ],
+      "attributionId": "A2",
+      "attribution": "Copyright (c) 2020 lynweklm@gmail.com; Brooooooklyn and canvas contributors",
+      "upstreamNoticeIds": [],
+      "upstreamNoticeFiles": [],
+      "sourceRequired": []
+    },
+    {
+      "name": "@napi-rs/canvas-darwin-arm64",
+      "version": "1.0.11",
+      "licenseExpression": "MIT (binding) + BSD-3-Clause (Skia) + MPL-2.0 (4 transitive crates: cssparser 0.38.0, cssparser-color 0.6.0, cssparser-macros 0.7.0, dtoa-short 0.3.5)",
+      "canonicalLicenceIds": [
+        "BSD-3-Clause",
+        "MIT",
+        "MPL-2.0"
+      ],
+      "attributionId": "A2",
+      "attribution": "Copyright (c) 2020 lynweklm@gmail.com; Brooooooklyn and canvas contributors",
+      "upstreamNoticeIds": [],
+      "upstreamNoticeFiles": [],
+      "sourceRequired": []
+    },
+    {
+      "name": "@napi-rs/canvas-darwin-arm64",
+      "version": "1.2.1",
+      "licenseExpression": "MIT (binding) + BSD-3-Clause (Skia) + MPL-2.0 (4 transitive crates: cssparser 0.38.0, cssparser-macros 0.7.1, dtoa-short 0.3.5, selectors 0.43.0)",
+      "canonicalLicenceIds": [
+        "BSD-3-Clause",
+        "MIT",
+        "MPL-2.0"
+      ],
+      "attributionId": "A2",
+      "attribution": "Copyright (c) 2020 lynweklm@gmail.com; Brooooooklyn and canvas contributors",
+      "upstreamNoticeIds": [],
+      "upstreamNoticeFiles": [],
+      "sourceRequired": []
+    },
+    {
+      "name": "@napi-rs/canvas-darwin-x64",
+      "version": "1.0.11",
+      "licenseExpression": "MIT (binding) + BSD-3-Clause (Skia) + MPL-2.0 (4 transitive crates: cssparser 0.38.0, cssparser-color 0.6.0, cssparser-macros 0.7.0, dtoa-short 0.3.5)",
+      "canonicalLicenceIds": [
+        "BSD-3-Clause",
+        "MIT",
+        "MPL-2.0"
+      ],
+      "attributionId": "A2",
+      "attribution": "Copyright (c) 2020 lynweklm@gmail.com; Brooooooklyn and canvas contributors",
+      "upstreamNoticeIds": [],
+      "upstreamNoticeFiles": [],
+      "sourceRequired": []
+    },
+    {
+      "name": "@napi-rs/canvas-darwin-x64",
+      "version": "1.2.1",
+      "licenseExpression": "MIT (binding) + BSD-3-Clause (Skia) + MPL-2.0 (4 transitive crates: cssparser 0.38.0, cssparser-macros 0.7.1, dtoa-short 0.3.5, selectors 0.43.0)",
+      "canonicalLicenceIds": [
+        "BSD-3-Clause",
+        "MIT",
+        "MPL-2.0"
+      ],
+      "attributionId": "A2",
+      "attribution": "Copyright (c) 2020 lynweklm@gmail.com; Brooooooklyn and canvas contributors",
+      "upstreamNoticeIds": [],
+      "upstreamNoticeFiles": [],
+      "sourceRequired": []
+    },
+    {
+      "name": "@napi-rs/canvas-linux-arm-gnueabihf",
+      "version": "1.0.11",
+      "licenseExpression": "MIT (binding) + BSD-3-Clause (Skia) + MPL-2.0 (4 transitive crates: cssparser 0.38.0, cssparser-color 0.6.0, cssparser-macros 0.7.0, dtoa-short 0.3.5)",
+      "canonicalLicenceIds": [
+        "BSD-3-Clause",
+        "MIT",
+        "MPL-2.0"
+      ],
+      "attributionId": "A2",
+      "attribution": "Copyright (c) 2020 lynweklm@gmail.com; Brooooooklyn and canvas contributors",
+      "upstreamNoticeIds": [],
+      "upstreamNoticeFiles": [],
+      "sourceRequired": []
+    },
+    {
+      "name": "@napi-rs/canvas-linux-arm-gnueabihf",
+      "version": "1.2.1",
+      "licenseExpression": "MIT (binding) + BSD-3-Clause (Skia) + MPL-2.0 (4 transitive crates: cssparser 0.38.0, cssparser-macros 0.7.1, dtoa-short 0.3.5, selectors 0.43.0)",
+      "canonicalLicenceIds": [
+        "BSD-3-Clause",
+        "MIT",
+        "MPL-2.0"
+      ],
+      "attributionId": "A2",
+      "attribution": "Copyright (c) 2020 lynweklm@gmail.com; Brooooooklyn and canvas contributors",
+      "upstreamNoticeIds": [],
+      "upstreamNoticeFiles": [],
+      "sourceRequired": []
+    },
+    {
+      "name": "@napi-rs/canvas-linux-arm64-gnu",
+      "version": "1.0.11",
+      "licenseExpression": "MIT (binding) + BSD-3-Clause (Skia) + MPL-2.0 (4 transitive crates: cssparser 0.38.0, cssparser-color 0.6.0, cssparser-macros 0.7.0, dtoa-short 0.3.5)",
+      "canonicalLicenceIds": [
+        "BSD-3-Clause",
+        "MIT",
+        "MPL-2.0"
+      ],
+      "attributionId": "A2",
+      "attribution": "Copyright (c) 2020 lynweklm@gmail.com; Brooooooklyn and canvas contributors",
+      "upstreamNoticeIds": [],
+      "upstreamNoticeFiles": [],
+      "sourceRequired": []
+    },
+    {
+      "name": "@napi-rs/canvas-linux-arm64-gnu",
+      "version": "1.2.1",
+      "licenseExpression": "MIT (binding) + BSD-3-Clause (Skia) + MPL-2.0 (4 transitive crates: cssparser 0.38.0, cssparser-macros 0.7.1, dtoa-short 0.3.5, selectors 0.43.0)",
+      "canonicalLicenceIds": [
+        "BSD-3-Clause",
+        "MIT",
+        "MPL-2.0"
+      ],
+      "attributionId": "A2",
+      "attribution": "Copyright (c) 2020 lynweklm@gmail.com; Brooooooklyn and canvas contributors",
+      "upstreamNoticeIds": [],
+      "upstreamNoticeFiles": [],
+      "sourceRequired": []
+    },
+    {
+      "name": "@napi-rs/canvas-linux-arm64-musl",
+      "version": "1.0.11",
+      "licenseExpression": "MIT (binding) + BSD-3-Clause (Skia) + MPL-2.0 (4 transitive crates: cssparser 0.38.0, cssparser-color 0.6.0, cssparser-macros 0.7.0, dtoa-short 0.3.5)",
+      "canonicalLicenceIds": [
+        "BSD-3-Clause",
+        "MIT",
+        "MPL-2.0"
+      ],
+      "attributionId": "A2",
+      "attribution": "Copyright (c) 2020 lynweklm@gmail.com; Brooooooklyn and canvas contributors",
+      "upstreamNoticeIds": [],
+      "upstreamNoticeFiles": [],
+      "sourceRequired": []
+    },
+    {
+      "name": "@napi-rs/canvas-linux-arm64-musl",
+      "version": "1.2.1",
+      "licenseExpression": "MIT (binding) + BSD-3-Clause (Skia) + MPL-2.0 (4 transitive crates: cssparser 0.38.0, cssparser-macros 0.7.1, dtoa-short 0.3.5, selectors 0.43.0)",
+      "canonicalLicenceIds": [
+        "BSD-3-Clause",
+        "MIT",
+        "MPL-2.0"
+      ],
+      "attributionId": "A2",
+      "attribution": "Copyright (c) 2020 lynweklm@gmail.com; Brooooooklyn and canvas contributors",
+      "upstreamNoticeIds": [],
+      "upstreamNoticeFiles": [],
+      "sourceRequired": []
+    },
+    {
+      "name": "@napi-rs/canvas-linux-riscv64-gnu",
+      "version": "1.0.11",
+      "licenseExpression": "MIT (binding) + BSD-3-Clause (Skia) + MPL-2.0 (4 transitive crates: cssparser 0.38.0, cssparser-color 0.6.0, cssparser-macros 0.7.0, dtoa-short 0.3.5)",
+      "canonicalLicenceIds": [
+        "BSD-3-Clause",
+        "MIT",
+        "MPL-2.0"
+      ],
+      "attributionId": "A2",
+      "attribution": "Copyright (c) 2020 lynweklm@gmail.com; Brooooooklyn and canvas contributors",
+      "upstreamNoticeIds": [],
+      "upstreamNoticeFiles": [],
+      "sourceRequired": []
+    },
+    {
+      "name": "@napi-rs/canvas-linux-riscv64-gnu",
+      "version": "1.2.1",
+      "licenseExpression": "MIT (binding) + BSD-3-Clause (Skia) + MPL-2.0 (4 transitive crates: cssparser 0.38.0, cssparser-macros 0.7.1, dtoa-short 0.3.5, selectors 0.43.0)",
+      "canonicalLicenceIds": [
+        "BSD-3-Clause",
+        "MIT",
+        "MPL-2.0"
+      ],
+      "attributionId": "A2",
+      "attribution": "Copyright (c) 2020 lynweklm@gmail.com; Brooooooklyn and canvas contributors",
+      "upstreamNoticeIds": [],
+      "upstreamNoticeFiles": [],
+      "sourceRequired": []
+    },
+    {
+      "name": "@napi-rs/canvas-linux-x64-gnu",
+      "version": "1.0.11",
+      "licenseExpression": "MIT (binding) + BSD-3-Clause (Skia) + MPL-2.0 (4 transitive crates: cssparser 0.38.0, cssparser-color 0.6.0, cssparser-macros 0.7.0, dtoa-short 0.3.5)",
+      "canonicalLicenceIds": [
+        "BSD-3-Clause",
+        "MIT",
+        "MPL-2.0"
+      ],
+      "attributionId": "A2",
+      "attribution": "Copyright (c) 2020 lynweklm@gmail.com; Brooooooklyn and canvas contributors",
+      "upstreamNoticeIds": [],
+      "upstreamNoticeFiles": [],
+      "sourceRequired": []
+    },
+    {
+      "name": "@napi-rs/canvas-linux-x64-gnu",
+      "version": "1.2.1",
+      "licenseExpression": "MIT (binding) + BSD-3-Clause (Skia) + MPL-2.0 (4 transitive crates: cssparser 0.38.0, cssparser-macros 0.7.1, dtoa-short 0.3.5, selectors 0.43.0)",
+      "canonicalLicenceIds": [
+        "BSD-3-Clause",
+        "MIT",
+        "MPL-2.0"
+      ],
+      "attributionId": "A2",
+      "attribution": "Copyright (c) 2020 lynweklm@gmail.com; Brooooooklyn and canvas contributors",
+      "upstreamNoticeIds": [],
+      "upstreamNoticeFiles": [],
+      "sourceRequired": []
+    },
+    {
+      "name": "@napi-rs/canvas-linux-x64-musl",
+      "version": "1.0.11",
+      "licenseExpression": "MIT (binding) + BSD-3-Clause (Skia) + MPL-2.0 (4 transitive crates: cssparser 0.38.0, cssparser-color 0.6.0, cssparser-macros 0.7.0, dtoa-short 0.3.5)",
+      "canonicalLicenceIds": [
+        "BSD-3-Clause",
+        "MIT",
+        "MPL-2.0"
+      ],
+      "attributionId": "A2",
+      "attribution": "Copyright (c) 2020 lynweklm@gmail.com; Brooooooklyn and canvas contributors",
+      "upstreamNoticeIds": [],
+      "upstreamNoticeFiles": [],
+      "sourceRequired": []
+    },
+    {
+      "name": "@napi-rs/canvas-linux-x64-musl",
+      "version": "1.2.1",
+      "licenseExpression": "MIT (binding) + BSD-3-Clause (Skia) + MPL-2.0 (4 transitive crates: cssparser 0.38.0, cssparser-macros 0.7.1, dtoa-short 0.3.5, selectors 0.43.0)",
+      "canonicalLicenceIds": [
+        "BSD-3-Clause",
+        "MIT",
+        "MPL-2.0"
+      ],
+      "attributionId": "A2",
+      "attribution": "Copyright (c) 2020 lynweklm@gmail.com; Brooooooklyn and canvas contributors",
+      "upstreamNoticeIds": [],
+      "upstreamNoticeFiles": [],
+      "sourceRequired": []
+    },
+    {
+      "name": "@napi-rs/canvas-win32-arm64-msvc",
+      "version": "1.0.11",
+      "licenseExpression": "MIT (binding) + BSD-3-Clause (Skia) + MPL-2.0 (4 transitive crates: cssparser 0.38.0, cssparser-color 0.6.0, cssparser-macros 0.7.0, dtoa-short 0.3.5)",
+      "canonicalLicenceIds": [
+        "BSD-3-Clause",
+        "MIT",
+        "MPL-2.0"
+      ],
+      "attributionId": "A2",
+      "attribution": "Copyright (c) 2020 lynweklm@gmail.com; Brooooooklyn and canvas contributors",
+      "upstreamNoticeIds": [],
+      "upstreamNoticeFiles": [],
+      "sourceRequired": []
+    },
+    {
+      "name": "@napi-rs/canvas-win32-arm64-msvc",
+      "version": "1.2.1",
+      "licenseExpression": "MIT (binding) + BSD-3-Clause (Skia) + MPL-2.0 (4 transitive crates: cssparser 0.38.0, cssparser-macros 0.7.1, dtoa-short 0.3.5, selectors 0.43.0)",
+      "canonicalLicenceIds": [
+        "BSD-3-Clause",
+        "MIT",
+        "MPL-2.0"
+      ],
+      "attributionId": "A2",
+      "attribution": "Copyright (c) 2020 lynweklm@gmail.com; Brooooooklyn and canvas contributors",
+      "upstreamNoticeIds": [],
+      "upstreamNoticeFiles": [],
+      "sourceRequired": []
+    },
+    {
+      "name": "@napi-rs/canvas-win32-x64-msvc",
+      "version": "1.0.11",
+      "licenseExpression": "MIT (binding) + BSD-3-Clause (Skia) + MPL-2.0 (4 transitive crates: cssparser 0.38.0, cssparser-color 0.6.0, cssparser-macros 0.7.0, dtoa-short 0.3.5)",
+      "canonicalLicenceIds": [
+        "BSD-3-Clause",
+        "MIT",
+        "MPL-2.0"
+      ],
+      "attributionId": "A1",
+      "attribution": "Copyright (c) 2020 lynweklm@gmail.com",
+      "upstreamNoticeIds": [
+        "N26"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/8802fecf9da4/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@napi-rs/canvas-win32-x64-msvc",
+      "version": "1.2.1",
+      "licenseExpression": "MIT (binding) + BSD-3-Clause (Skia) + MPL-2.0 (4 transitive crates: cssparser 0.38.0, cssparser-macros 0.7.1, dtoa-short 0.3.5, selectors 0.43.0)",
+      "canonicalLicenceIds": [
+        "BSD-3-Clause",
+        "MIT",
+        "MPL-2.0"
+      ],
+      "attributionId": "A1",
+      "attribution": "Copyright (c) 2020 lynweklm@gmail.com",
+      "upstreamNoticeIds": [
+        "N4"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0b8e3b4f0042/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@noble/ciphers",
+      "version": "2.5.0",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A3",
+      "attribution": "Copyright (c) 2022 Paul Miller (https://paulmillr.com)",
+      "upstreamNoticeIds": [
+        "N42"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/f36671a5487c/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@noble/hashes",
+      "version": "2.5.1",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A3",
+      "attribution": "Copyright (c) 2022 Paul Miller (https://paulmillr.com)",
+      "upstreamNoticeIds": [
+        "N14"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/4f221aee6e07/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@pdfmake/svg-to-pdfkit",
+      "version": "0.2.0",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A4",
+      "attribution": "Copyright (c) 2019-2022 alafr",
+      "upstreamNoticeIds": [
+        "N17"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/56cb30504f92/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@techstark/opencv-js",
+      "version": "5.0.0-release.1",
+      "licenseExpression": "Apache-2.0",
+      "canonicalLicenceIds": [
+        "Apache-2.0"
+      ],
+      "attributionId": "A5",
+      "attribution": "Wilson",
+      "upstreamNoticeIds": [
+        "N37"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c71d239df917/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "accounting-up",
+      "version": "0.1.6",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A6",
+      "attribution": "Copyright (c) 2026 accounting-up",
+      "upstreamNoticeIds": [
+        "N8"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/269660ffcff4/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "adm-zip",
+      "version": "0.6.1",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A7",
+      "attribution": "Copyright (c) 2012 Another-D-Mention Software and other contributors",
+      "upstreamNoticeIds": [
+        "N23"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/6bb5b2d4c07d/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "brotli",
+      "version": "2.2.0",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A1",
+      "attribution": "Copyright (c) 2020 lynweklm@gmail.com",
+      "upstreamNoticeIds": [],
+      "upstreamNoticeFiles": [],
+      "sourceRequired": []
+    },
+    {
+      "name": "define-data-property",
+      "version": "1.1.4",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A8",
+      "attribution": "Copyright (c) 2023 Jordan Harband",
+      "upstreamNoticeIds": [
+        "N33"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/b41d08bc3624/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "define-properties",
+      "version": "1.2.1",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A9",
+      "attribution": "Copyright (C) 2015 Jordan Harband",
+      "upstreamNoticeIds": [
+        "N1"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/00d402c2bbe7/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "dfa",
+      "version": "2.0.0",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A1",
+      "attribution": "Copyright (c) 2020 lynweklm@gmail.com",
+      "upstreamNoticeIds": [],
+      "upstreamNoticeFiles": [],
+      "sourceRequired": []
+    },
+    {
+      "name": "es-define-property",
+      "version": "1.0.1",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A10",
+      "attribution": "Copyright (c) 2024 Jordan Harband",
+      "upstreamNoticeIds": [
+        "N20"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/5e325595b4ea/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "es-errors",
+      "version": "1.3.0",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A10",
+      "attribution": "Copyright (c) 2024 Jordan Harband",
+      "upstreamNoticeIds": [
+        "N20"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/5e325595b4ea/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "escape-string-regexp",
+      "version": "4.0.0",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A11",
+      "attribution": "Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)",
+      "upstreamNoticeIds": [
+        "N19"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/5c932d88256b/license"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "fflate",
+      "version": "0.8.4",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A12",
+      "attribution": "Copyright (c) 2026 Arjun Barrett",
+      "upstreamNoticeIds": [
+        "N3"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0a1df3a083d0/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "fontkit",
+      "version": "3.1.1",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A13",
+      "attribution": "Copyright (c) 2014-present Devon Govett",
+      "upstreamNoticeIds": [
+        "N38"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/cf22b8198f08/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "global-agent",
+      "version": "4.1.11",
+      "licenseExpression": "BSD-3-Clause",
+      "canonicalLicenceIds": [
+        "BSD-3-Clause"
+      ],
+      "attributionId": "A14",
+      "attribution": "Copyright (c) 2026, Gajus Kuizinas (https://gajus.com/)",
+      "upstreamNoticeIds": [
+        "N10"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/2aabdab5d0ce/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "globalthis",
+      "version": "1.0.4",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A15",
+      "attribution": "Copyright (c) 2016 Jordan Harband",
+      "upstreamNoticeIds": [
+        "N32"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/acfaf437865d/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "gopd",
+      "version": "1.2.0",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A16",
+      "attribution": "Copyright (c) 2022 Jordan Harband",
+      "upstreamNoticeIds": [
+        "N40"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/d90bf0a089da/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "has-property-descriptors",
+      "version": "1.0.2",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A17",
+      "attribution": "Copyright (c) 2022 Inspect JS",
+      "upstreamNoticeIds": [
+        "N6"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0f0ca96f5079/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "linebreak",
+      "version": "2.2.0",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A13",
+      "attribution": "Copyright (c) 2014-present Devon Govett",
+      "upstreamNoticeIds": [
+        "N38"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/cf22b8198f08/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "matcher",
+      "version": "4.0.0",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A11",
+      "attribution": "Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)",
+      "upstreamNoticeIds": [
+        "N19"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/5c932d88256b/license"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "object-keys",
+      "version": "1.1.1",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A18",
+      "attribution": "Copyright (C) 2013 Jordan Harband",
+      "upstreamNoticeIds": [
+        "N16"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/5640e5cbe2e9/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "onnxruntime-common",
+      "version": "1.31.1",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A19",
+      "attribution": "fs-eire",
+      "upstreamNoticeIds": [
+        "N7"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/143764b952fd/onnxruntime-v1.31.1-ThirdPartyNotices.txt"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "onnxruntime-node",
+      "version": "1.31.1",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A19",
+      "attribution": "fs-eire",
+      "upstreamNoticeIds": [
+        "N7"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/143764b952fd/onnxruntime-v1.31.1-ThirdPartyNotices.txt"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "pdfjs-dist",
+      "version": "6.5.438",
+      "licenseExpression": "Apache-2.0",
+      "canonicalLicenceIds": [
+        "Apache-2.0"
+      ],
+      "attributionId": "A20",
+      "attribution": "Mozilla Foundation and PDF.js contributors",
+      "upstreamNoticeIds": [
+        "N5",
+        "N29",
+        "N9",
+        "N4",
+        "N34",
+        "N39",
+        "N27",
+        "N28",
+        "N30",
+        "N24",
+        "N15",
+        "N25",
+        "N11",
+        "N18"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0d542e0c8804/LICENSE",
+        "legal/upstream-notices/aa92ab5a4729/LICENSE",
+        "legal/upstream-notices/286e4fd7b447/LICENSE",
+        "legal/upstream-notices/0b8e3b4f0042/LICENSE",
+        "legal/upstream-notices/b578cdd23458/LICENSE_FOXIT",
+        "legal/upstream-notices/d2c4d5b3e115/LICENSE_LIBERATION",
+        "legal/upstream-notices/9e66b7f1b934/LICENSE_JBIG2",
+        "legal/upstream-notices/a6af136f3e15/LICENSE_OPENJPEG",
+        "legal/upstream-notices/aad3cce09842/LICENSE_PDFJS_JBIG2",
+        "legal/upstream-notices/717fc62da032/LICENSE_PDFJS_OPENJPEG",
+        "legal/upstream-notices/508a77d2e7b5/LICENSE_PDFJS_QCMS",
+        "legal/upstream-notices/7fdaed3d938f/LICENSE_PDFJS_QUICKJS",
+        "legal/upstream-notices/36d847ae882f/LICENSE_QCMS",
+        "legal/upstream-notices/598fd7fc928e/LICENSE_QUICKJS"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "pdfkit",
+      "version": "0.21.0",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A21",
+      "attribution": "Copyright (c) 2014 Devon Govett",
+      "upstreamNoticeIds": [
+        "N21"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/5f0d5197d2b5/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "pdfmake",
+      "version": "0.3.16",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A22",
+      "attribution": "Copyright (c) 2014-2015 bpampuch",
+      "upstreamNoticeIds": [
+        "N31"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/ab919430421c/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "png-js",
+      "version": "3.0.0",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A23",
+      "attribution": "Copyright (c) 2017 Devon Govett",
+      "upstreamNoticeIds": [
+        "N35"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/bdb26a2ec815/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "ppu-ocv",
+      "version": "4.0.1",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A24",
+      "attribution": "Copyright (c) 2025 PT. Perkasa Pilar Utama",
+      "upstreamNoticeIds": [
+        "N2"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0876ebaae29e/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "ppu-paddle-ocr",
+      "version": "6.12.0",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A24",
+      "attribution": "Copyright (c) 2025 PT. Perkasa Pilar Utama",
+      "upstreamNoticeIds": [
+        "N2"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0876ebaae29e/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "restructure",
+      "version": "3.0.2",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A25",
+      "attribution": "Copyright (c) 2015-present Devon Govett",
+      "upstreamNoticeIds": [
+        "N36"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c0df7f551401/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "sax",
+      "version": "1.8.1",
+      "licenseExpression": "BlueOak-1.0.0",
+      "canonicalLicenceIds": [
+        "BlueOak-1.0.0"
+      ],
+      "attributionId": "A26",
+      "attribution": "Isaac Z. Schlueter i@izs.me http://blog.izs.me/",
+      "upstreamNoticeIds": [],
+      "upstreamNoticeFiles": [],
+      "sourceRequired": []
+    },
+    {
+      "name": "semver",
+      "version": "7.8.6",
+      "licenseExpression": "ISC",
+      "canonicalLicenceIds": [
+        "ISC"
+      ],
+      "attributionId": "A27",
+      "attribution": "Copyright (c) Isaac Z. Schlueter and Contributors",
+      "upstreamNoticeIds": [
+        "N13"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/4ec3d4c66cd8/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "serialize-error",
+      "version": "8.1.0",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A11",
+      "attribution": "Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)",
+      "upstreamNoticeIds": [
+        "N19"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/5c932d88256b/license"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "type-fest",
+      "version": "0.20.2",
+      "licenseExpression": "(MIT OR CC0-1.0)",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A28",
+      "attribution": "Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https:/sindresorhus.com)",
+      "upstreamNoticeIds": [
+        "N22"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/64a93ffc0a06/license"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "unicode-properties",
+      "version": "2.0.2",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A29",
+      "attribution": "Copyright 2018",
+      "upstreamNoticeIds": [
+        "N12"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/43439dbd4f43/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "unicode-trie",
+      "version": "3.0.0",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A29",
+      "attribution": "Copyright 2018",
+      "upstreamNoticeIds": [
+        "N12"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/43439dbd4f43/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "xmldoc",
+      "version": "2.0.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A30",
+      "attribution": "Copyright 2012 Nick Farina.",
+      "upstreamNoticeIds": [
+        "N41"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/decc26c31188/LICENSE"
+      ],
+      "sourceRequired": []
+    }
+  ],
+  "attributions": [
+    {
+      "id": "A1",
+      "text": "Copyright (c) 2020 lynweklm@gmail.com",
+      "components": [
+        "@napi-rs/canvas@1.0.11",
+        "@napi-rs/canvas@1.2.1",
+        "@napi-rs/canvas-win32-x64-msvc@1.0.11",
+        "@napi-rs/canvas-win32-x64-msvc@1.2.1",
+        "brotli@2.2.0",
+        "dfa@2.0.0"
+      ]
+    },
+    {
+      "id": "A2",
+      "text": "Copyright (c) 2020 lynweklm@gmail.com; Brooooooklyn and canvas contributors",
+      "components": [
+        "@napi-rs/canvas-android-arm64@1.0.11",
+        "@napi-rs/canvas-android-arm64@1.2.1",
+        "@napi-rs/canvas-darwin-arm64@1.0.11",
+        "@napi-rs/canvas-darwin-arm64@1.2.1",
+        "@napi-rs/canvas-darwin-x64@1.0.11",
+        "@napi-rs/canvas-darwin-x64@1.2.1",
+        "@napi-rs/canvas-linux-arm-gnueabihf@1.0.11",
+        "@napi-rs/canvas-linux-arm-gnueabihf@1.2.1",
+        "@napi-rs/canvas-linux-arm64-gnu@1.0.11",
+        "@napi-rs/canvas-linux-arm64-gnu@1.2.1",
+        "@napi-rs/canvas-linux-arm64-musl@1.0.11",
+        "@napi-rs/canvas-linux-arm64-musl@1.2.1",
+        "@napi-rs/canvas-linux-riscv64-gnu@1.0.11",
+        "@napi-rs/canvas-linux-riscv64-gnu@1.2.1",
+        "@napi-rs/canvas-linux-x64-gnu@1.0.11",
+        "@napi-rs/canvas-linux-x64-gnu@1.2.1",
+        "@napi-rs/canvas-linux-x64-musl@1.0.11",
+        "@napi-rs/canvas-linux-x64-musl@1.2.1",
+        "@napi-rs/canvas-win32-arm64-msvc@1.0.11",
+        "@napi-rs/canvas-win32-arm64-msvc@1.2.1"
+      ]
+    },
+    {
+      "id": "A3",
+      "text": "Copyright (c) 2022 Paul Miller (https://paulmillr.com)",
+      "components": [
+        "@noble/ciphers@2.5.0",
+        "@noble/hashes@2.5.1"
+      ]
+    },
+    {
+      "id": "A4",
+      "text": "Copyright (c) 2019-2022 alafr",
+      "components": [
+        "@pdfmake/svg-to-pdfkit@0.2.0"
+      ]
+    },
+    {
+      "id": "A5",
+      "text": "Wilson",
+      "components": [
+        "@techstark/opencv-js@5.0.0-release.1"
+      ]
+    },
+    {
+      "id": "A6",
+      "text": "Copyright (c) 2026 accounting-up",
+      "components": [
+        "accounting-up@0.1.6"
+      ]
+    },
+    {
+      "id": "A7",
+      "text": "Copyright (c) 2012 Another-D-Mention Software and other contributors",
+      "components": [
+        "adm-zip@0.6.1"
+      ]
+    },
+    {
+      "id": "A8",
+      "text": "Copyright (c) 2023 Jordan Harband",
+      "components": [
+        "define-data-property@1.1.4"
+      ]
+    },
+    {
+      "id": "A9",
+      "text": "Copyright (C) 2015 Jordan Harband",
+      "components": [
+        "define-properties@1.2.1"
+      ]
+    },
+    {
+      "id": "A10",
+      "text": "Copyright (c) 2024 Jordan Harband",
+      "components": [
+        "es-define-property@1.0.1",
+        "es-errors@1.3.0"
+      ]
+    },
+    {
+      "id": "A11",
+      "text": "Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)",
+      "components": [
+        "escape-string-regexp@4.0.0",
+        "matcher@4.0.0",
+        "serialize-error@8.1.0"
+      ]
+    },
+    {
+      "id": "A12",
+      "text": "Copyright (c) 2026 Arjun Barrett",
+      "components": [
+        "fflate@0.8.4"
+      ]
+    },
+    {
+      "id": "A13",
+      "text": "Copyright (c) 2014-present Devon Govett",
+      "components": [
+        "fontkit@3.1.1",
+        "linebreak@2.2.0"
+      ]
+    },
+    {
+      "id": "A14",
+      "text": "Copyright (c) 2026, Gajus Kuizinas (https://gajus.com/)",
+      "components": [
+        "global-agent@4.1.11"
+      ]
+    },
+    {
+      "id": "A15",
+      "text": "Copyright (c) 2016 Jordan Harband",
+      "components": [
+        "globalthis@1.0.4"
+      ]
+    },
+    {
+      "id": "A16",
+      "text": "Copyright (c) 2022 Jordan Harband",
+      "components": [
+        "gopd@1.2.0"
+      ]
+    },
+    {
+      "id": "A17",
+      "text": "Copyright (c) 2022 Inspect JS",
+      "components": [
+        "has-property-descriptors@1.0.2"
+      ]
+    },
+    {
+      "id": "A18",
+      "text": "Copyright (C) 2013 Jordan Harband",
+      "components": [
+        "object-keys@1.1.1"
+      ]
+    },
+    {
+      "id": "A19",
+      "text": "fs-eire",
+      "components": [
+        "onnxruntime-common@1.31.1",
+        "onnxruntime-node@1.31.1"
+      ]
+    },
+    {
+      "id": "A20",
+      "text": "Mozilla Foundation and PDF.js contributors",
+      "components": [
+        "pdfjs-dist@6.5.438"
+      ]
+    },
+    {
+      "id": "A21",
+      "text": "Copyright (c) 2014 Devon Govett",
+      "components": [
+        "pdfkit@0.21.0"
+      ]
+    },
+    {
+      "id": "A22",
+      "text": "Copyright (c) 2014-2015 bpampuch",
+      "components": [
+        "pdfmake@0.3.16"
+      ]
+    },
+    {
+      "id": "A23",
+      "text": "Copyright (c) 2017 Devon Govett",
+      "components": [
+        "png-js@3.0.0"
+      ]
+    },
+    {
+      "id": "A24",
+      "text": "Copyright (c) 2025 PT. Perkasa Pilar Utama",
+      "components": [
+        "ppu-ocv@4.0.1",
+        "ppu-paddle-ocr@6.12.0"
+      ]
+    },
+    {
+      "id": "A25",
+      "text": "Copyright (c) 2015-present Devon Govett",
+      "components": [
+        "restructure@3.0.2"
+      ]
+    },
+    {
+      "id": "A26",
+      "text": "Isaac Z. Schlueter i@izs.me http://blog.izs.me/",
+      "components": [
+        "sax@1.8.1"
+      ]
+    },
+    {
+      "id": "A27",
+      "text": "Copyright (c) Isaac Z. Schlueter and Contributors",
+      "components": [
+        "semver@7.8.6"
+      ]
+    },
+    {
+      "id": "A28",
+      "text": "Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https:/sindresorhus.com)",
+      "components": [
+        "type-fest@0.20.2"
+      ]
+    },
+    {
+      "id": "A29",
+      "text": "Copyright 2018",
+      "components": [
+        "unicode-properties@2.0.2",
+        "unicode-trie@3.0.0"
+      ]
+    },
+    {
+      "id": "A30",
+      "text": "Copyright 2012 Nick Farina.",
+      "components": [
+        "xmldoc@2.0.3"
+      ]
+    }
+  ],
+  "canonicalLicenceTexts": [
+    {
+      "id": "Apache-2.0",
+      "required": true,
+      "optionalCourtesy": false,
+      "file": "legal/licenses/Apache-2.0.txt",
+      "bytes": 10280,
+      "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff",
+      "source": "v3.29.0/text/Apache-2.0.txt"
+    },
+    {
+      "id": "BSD-3-Clause",
+      "required": true,
+      "optionalCourtesy": false,
+      "file": "legal/licenses/BSD-3-Clause.txt",
+      "bytes": 1460,
+      "sha256": "5a93d5831e1297ab10fe643e1a631e83be392896da14ee2951285a79012df69d",
+      "source": "v3.29.0/text/BSD-3-Clause.txt"
+    },
+    {
+      "id": "BlueOak-1.0.0",
+      "required": true,
+      "optionalCourtesy": false,
+      "file": "legal/licenses/BlueOak-1.0.0.txt",
+      "bytes": 1552,
+      "sha256": "8a1af140fdfbf5afd3df27f7e662f989c5b963a300020dfafce42033cae9e004",
+      "source": "v3.29.0/text/BlueOak-1.0.0.txt"
+    },
+    {
+      "id": "ISC",
+      "required": true,
+      "optionalCourtesy": false,
+      "file": "legal/licenses/ISC.txt",
+      "bytes": 737,
+      "sha256": "521c6f0ed8e64736684f89843d16a4df6b4b7449acbcfc6ca6630a3037ca8c53",
+      "source": "v3.29.0/text/ISC.txt"
+    },
+    {
+      "id": "MIT",
+      "required": true,
+      "optionalCourtesy": false,
+      "file": "legal/licenses/MIT.txt",
+      "bytes": 1078,
+      "sha256": "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5",
+      "source": "v3.29.0/text/MIT.txt"
+    },
+    {
+      "id": "MPL-2.0",
+      "required": true,
+      "optionalCourtesy": false,
+      "file": "legal/licenses/MPL-2.0.txt",
+      "bytes": 16727,
+      "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172",
+      "source": "v3.29.0/text/MPL-2.0.txt"
+    },
+    {
+      "id": "CC0-1.0",
+      "required": false,
+      "optionalCourtesy": true,
+      "file": "legal/licenses/CC0-1.0.txt",
+      "bytes": 7048,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "source": "v3.29.0/text/CC0-1.0.txt"
+    }
+  ],
+  "upstreamNoticeFiles": [
+    {
+      "id": "N1",
+      "file": "legal/upstream-notices/00d402c2bbe7/LICENSE",
+      "bytes": 1080,
+      "sha256": "00d402c2bbe7c67369bd01ce2c16b8ed46ccc949a1ee2d6bb8f9606afa8c7434",
+      "components": [
+        "define-properties@1.2.1"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/define-properties/LICENSE"
+    },
+    {
+      "id": "N2",
+      "file": "legal/upstream-notices/0876ebaae29e/LICENSE",
+      "bytes": 1080,
+      "sha256": "0876ebaae29ef0721c14733d8e0a9a9cc4853142ed757edecb1e633fd99872a0",
+      "components": [
+        "ppu-ocv@4.0.1",
+        "ppu-paddle-ocr@6.12.0"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/ppu-ocv/LICENSE"
+    },
+    {
+      "id": "N3",
+      "file": "legal/upstream-notices/0a1df3a083d0/LICENSE",
+      "bytes": 1069,
+      "sha256": "0a1df3a083d0c010560aa342e87959c8c1070e6fd54545741f083f22d0c8b551",
+      "components": [
+        "fflate@0.8.4"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/fflate/LICENSE"
+    },
+    {
+      "id": "N4",
+      "file": "legal/upstream-notices/0b8e3b4f0042/LICENSE",
+      "bytes": 2705,
+      "sha256": "0b8e3b4f0042f33677406344854c1dcce3a2878eb3a3f6baee58c6f5752655ce",
+      "components": [
+        "@napi-rs/canvas-win32-x64-msvc@1.2.1",
+        "@napi-rs/canvas@1.2.1",
+        "pdfjs-dist@6.5.438"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/pdfjs-dist/node_modules/@napi-rs/canvas/LICENSE"
+    },
+    {
+      "id": "N5",
+      "file": "legal/upstream-notices/0d542e0c8804/LICENSE",
+      "bytes": 10174,
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+      "components": [
+        "pdfjs-dist@6.5.438"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/pdfjs-dist/LICENSE"
+    },
+    {
+      "id": "N6",
+      "file": "legal/upstream-notices/0f0ca96f5079/LICENSE",
+      "bytes": 1067,
+      "sha256": "0f0ca96f50793990031ebc488a38f7292ff70bce8ab6a8e5eeda674abc32ccdf",
+      "components": [
+        "has-property-descriptors@1.0.2"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/has-property-descriptors/LICENSE"
+    },
+    {
+      "id": "N7",
+      "file": "legal/upstream-notices/143764b952fd/onnxruntime-v1.31.1-ThirdPartyNotices.txt",
+      "bytes": 338088,
+      "sha256": "143764b952fdb1a7c69ce653bfba74a7744d6a8a573bfb73e235fba356c83de3",
+      "components": [
+        "onnxruntime-common@1.31.1",
+        "onnxruntime-node@1.31.1"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/upstream/onnxruntime-v1.31.1-ThirdPartyNotices.txt"
+    },
+    {
+      "id": "N8",
+      "file": "legal/upstream-notices/269660ffcff4/LICENSE",
+      "bytes": 1071,
+      "sha256": "269660ffcff4f8d7a0439bbd18266ed65a0caaebbb9031eac3a2a5bb8ebc26bb",
+      "components": [
+        "accounting-up@0.1.6"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/accounting-up/LICENSE"
+    },
+    {
+      "id": "N9",
+      "file": "legal/upstream-notices/286e4fd7b447/LICENSE",
+      "bytes": 6553,
+      "sha256": "286e4fd7b447330b2c88e23890e3cd0a9d38cb398d4a59cb247f578ccbda3213",
+      "components": [
+        "pdfjs-dist@6.5.438"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/pdfjs-dist/iccs/LICENSE"
+    },
+    {
+      "id": "N10",
+      "file": "legal/upstream-notices/2aabdab5d0ce/LICENSE",
+      "bytes": 1531,
+      "sha256": "2aabdab5d0ce03a7314def8222988c2da4ba593ae82ae312439e5e306001dbae",
+      "components": [
+        "global-agent@4.1.11"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/global-agent/LICENSE"
+    },
+    {
+      "id": "N11",
+      "file": "legal/upstream-notices/36d847ae882f/LICENSE_QCMS",
+      "bytes": 1121,
+      "sha256": "36d847ae882f6574ebc72f56a4f354e4f104fde4a584373496482e97d52d31bc",
+      "components": [
+        "pdfjs-dist@6.5.438"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/pdfjs-dist/wasm/LICENSE_QCMS"
+    },
+    {
+      "id": "N12",
+      "file": "legal/upstream-notices/43439dbd4f43/LICENSE",
+      "bytes": 1040,
+      "sha256": "43439dbd4f43837aadab215cdbe5a422cc6323a50c4ea84d8d6bbc3671666a1d",
+      "components": [
+        "unicode-properties@2.0.2",
+        "unicode-trie@3.0.0"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/unicode-properties/LICENSE"
+    },
+    {
+      "id": "N13",
+      "file": "legal/upstream-notices/4ec3d4c66cd8/LICENSE",
+      "bytes": 765,
+      "sha256": "4ec3d4c66cd87f5c8d8ad911b10f99bf27cb00cdfcff82621956e379186b016b",
+      "components": [
+        "semver@7.8.6"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/semver/LICENSE"
+    },
+    {
+      "id": "N14",
+      "file": "legal/upstream-notices/4f221aee6e07/LICENSE",
+      "bytes": 1109,
+      "sha256": "4f221aee6e072336700c408c68ab3b96a3fc09f6aebe6f48f1bd99e5ef13faec",
+      "components": [
+        "@noble/hashes@2.5.1"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/@noble/hashes/LICENSE"
+    },
+    {
+      "id": "N15",
+      "file": "legal/upstream-notices/508a77d2e7b5/LICENSE_PDFJS_QCMS",
+      "bytes": 1036,
+      "sha256": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1",
+      "components": [
+        "pdfjs-dist@6.5.438"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/pdfjs-dist/wasm/LICENSE_PDFJS_QCMS"
+    },
+    {
+      "id": "N16",
+      "file": "legal/upstream-notices/5640e5cbe2e9/LICENSE",
+      "bytes": 1080,
+      "sha256": "5640e5cbe2e9f57f6ccfdd8dbfbeadb875495bdbcb69d2666ce3177ccd0942e4",
+      "components": [
+        "object-keys@1.1.1"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/object-keys/LICENSE"
+    },
+    {
+      "id": "N17",
+      "file": "legal/upstream-notices/56cb30504f92/LICENSE",
+      "bytes": 1105,
+      "sha256": "56cb30504f924336749bdc5225fd1a91f1a98ddd53acf1c0cac461168f3b9524",
+      "components": [
+        "@pdfmake/svg-to-pdfkit@0.2.0"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/@pdfmake/svg-to-pdfkit/LICENSE"
+    },
+    {
+      "id": "N18",
+      "file": "legal/upstream-notices/598fd7fc928e/LICENSE_QUICKJS",
+      "bytes": 1130,
+      "sha256": "598fd7fc928e4350abce36e337ba5a1346923c5c692f5be92c3d8e29ddd7c18d",
+      "components": [
+        "pdfjs-dist@6.5.438"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/pdfjs-dist/wasm/LICENSE_QUICKJS"
+    },
+    {
+      "id": "N19",
+      "file": "legal/upstream-notices/5c932d88256b/license",
+      "bytes": 1117,
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3",
+      "components": [
+        "escape-string-regexp@4.0.0",
+        "matcher@4.0.0",
+        "serialize-error@8.1.0"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/escape-string-regexp/license"
+    },
+    {
+      "id": "N20",
+      "file": "legal/upstream-notices/5e325595b4ea/LICENSE",
+      "bytes": 1071,
+      "sha256": "5e325595b4ea8cfec3802f545b1def5d7b73e4a5b8e9ba63e32a320f67732292",
+      "components": [
+        "es-define-property@1.0.1",
+        "es-errors@1.3.0"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/es-define-property/LICENSE"
+    },
+    {
+      "id": "N21",
+      "file": "legal/upstream-notices/5f0d5197d2b5/LICENSE",
+      "bytes": 1067,
+      "sha256": "5f0d5197d2b5d91f41de43143b0be42fb55515bc2b894f2a9b62de9f7056c0f8",
+      "components": [
+        "pdfkit@0.21.0"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/pdfkit/LICENSE"
+    },
+    {
+      "id": "N22",
+      "file": "legal/upstream-notices/64a93ffc0a06/license",
+      "bytes": 1116,
+      "sha256": "64a93ffc0a06a2266dbb57ed7ebe3b56ba66ab337b6347fabdbf86c76819fbae",
+      "components": [
+        "type-fest@0.20.2"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/type-fest/license"
+    },
+    {
+      "id": "N23",
+      "file": "legal/upstream-notices/6bb5b2d4c07d/LICENSE",
+      "bytes": 1106,
+      "sha256": "6bb5b2d4c07d793ca928daa63a8899c6914fafb5ac3aa04ec10cae07f3d57dca",
+      "components": [
+        "adm-zip@0.6.1"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/adm-zip/LICENSE"
+    },
+    {
+      "id": "N24",
+      "file": "legal/upstream-notices/717fc62da032/LICENSE_PDFJS_OPENJPEG",
+      "bytes": 1285,
+      "sha256": "717fc62da03292dbb4dd0c8280bd4ce7bb8550dcf31d772bc93455fb50313425",
+      "components": [
+        "pdfjs-dist@6.5.438"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/pdfjs-dist/wasm/LICENSE_PDFJS_OPENJPEG"
+    },
+    {
+      "id": "N25",
+      "file": "legal/upstream-notices/7fdaed3d938f/LICENSE_PDFJS_QUICKJS",
+      "bytes": 1075,
+      "sha256": "7fdaed3d938f3dfce7189db07e74773c23789143a55db81a95d09dcbfda267b0",
+      "components": [
+        "pdfjs-dist@6.5.438"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/pdfjs-dist/wasm/LICENSE_PDFJS_QUICKJS"
+    },
+    {
+      "id": "N26",
+      "file": "legal/upstream-notices/8802fecf9da4/LICENSE",
+      "bytes": 1075,
+      "sha256": "8802fecf9da4367bc23bcf20b21cc143785fc6c92b152f3fa7fbe6ce08d344d6",
+      "components": [
+        "@napi-rs/canvas-win32-x64-msvc@1.0.11",
+        "@napi-rs/canvas@1.0.11"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/@napi-rs/canvas/LICENSE"
+    },
+    {
+      "id": "N27",
+      "file": "legal/upstream-notices/9e66b7f1b934/LICENSE_JBIG2",
+      "bytes": 12862,
+      "sha256": "9e66b7f1b934a28b37f3bc4dac97915de1674271e79a0a88182a18ed9731b4d1",
+      "components": [
+        "pdfjs-dist@6.5.438"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/pdfjs-dist/wasm/LICENSE_JBIG2"
+    },
+    {
+      "id": "N28",
+      "file": "legal/upstream-notices/a6af136f3e15/LICENSE_OPENJPEG",
+      "bytes": 2112,
+      "sha256": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6",
+      "components": [
+        "pdfjs-dist@6.5.438"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/pdfjs-dist/wasm/LICENSE_OPENJPEG"
+    },
+    {
+      "id": "N29",
+      "file": "legal/upstream-notices/aa92ab5a4729/LICENSE",
+      "bytes": 2080,
+      "sha256": "aa92ab5a472974865a96fd4a4e9c13bb41bf6fe1b309cb6b8da48bc9e19839a2",
+      "components": [
+        "pdfjs-dist@6.5.438"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/pdfjs-dist/cmaps/LICENSE"
+    },
+    {
+      "id": "N30",
+      "file": "legal/upstream-notices/aad3cce09842/LICENSE_PDFJS_JBIG2",
+      "bytes": 555,
+      "sha256": "aad3cce09842e00e9e11ad5e8fef8cc02fbc3a3768fe2f007443b9cee37aaee5",
+      "components": [
+        "pdfjs-dist@6.5.438"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/pdfjs-dist/wasm/LICENSE_PDFJS_JBIG2"
+    },
+    {
+      "id": "N31",
+      "file": "legal/upstream-notices/ab919430421c/LICENSE",
+      "bytes": 1113,
+      "sha256": "ab919430421c2e244dbb8694d70916eae16235b75c0ea07e9a6c67cd4265c954",
+      "components": [
+        "pdfmake@0.3.16"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/pdfmake/LICENSE"
+    },
+    {
+      "id": "N32",
+      "file": "legal/upstream-notices/acfaf437865d/LICENSE",
+      "bytes": 1081,
+      "sha256": "acfaf437865d82f0fa9b9cdcae8b550bed8d011adaa5b42d973191caf99f62a8",
+      "components": [
+        "globalthis@1.0.4"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/globalthis/LICENSE"
+    },
+    {
+      "id": "N33",
+      "file": "legal/upstream-notices/b41d08bc3624/LICENSE",
+      "bytes": 1071,
+      "sha256": "b41d08bc3624d8c436fc80237d73ebb361985a67f4504bbcd703e5ca2b27254c",
+      "components": [
+        "define-data-property@1.1.4"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/define-data-property/LICENSE"
+    },
+    {
+      "id": "N34",
+      "file": "legal/upstream-notices/b578cdd23458/LICENSE_FOXIT",
+      "bytes": 1553,
+      "sha256": "b578cdd2345840ada550bd12519533812320d5f1d21cf4c1c7e1b1b0a31c98b7",
+      "components": [
+        "pdfjs-dist@6.5.438"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/pdfjs-dist/standard_fonts/LICENSE_FOXIT"
+    },
+    {
+      "id": "N35",
+      "file": "legal/upstream-notices/bdb26a2ec815/LICENSE",
+      "bytes": 1069,
+      "sha256": "bdb26a2ec815931ed6a38f3416362566204ee85ecdef96702b636402da4c75c3",
+      "components": [
+        "png-js@3.0.0"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/png-js/LICENSE"
+    },
+    {
+      "id": "N36",
+      "file": "legal/upstream-notices/c0df7f551401/LICENSE",
+      "bytes": 1077,
+      "sha256": "c0df7f551401f8f80197ff31bf69b8cd23727d127423403282514d242a3ab132",
+      "components": [
+        "restructure@3.0.2"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/restructure/LICENSE"
+    },
+    {
+      "id": "N37",
+      "file": "legal/upstream-notices/c71d239df917/LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "components": [
+        "@techstark/opencv-js@5.0.0-release.1"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/@techstark/opencv-js/LICENSE"
+    },
+    {
+      "id": "N38",
+      "file": "legal/upstream-notices/cf22b8198f08/LICENSE",
+      "bytes": 1077,
+      "sha256": "cf22b8198f0886a8d4626121579114f23141070e1fceab02ab3c1c361e163440",
+      "components": [
+        "fontkit@3.1.1",
+        "linebreak@2.2.0"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/fontkit/LICENSE"
+    },
+    {
+      "id": "N39",
+      "file": "legal/upstream-notices/d2c4d5b3e115/LICENSE_LIBERATION",
+      "bytes": 22154,
+      "sha256": "d2c4d5b3e115a519cb58eb691aa64538397e2611f9ebe801392cf9667997e7dc",
+      "components": [
+        "pdfjs-dist@6.5.438"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/pdfjs-dist/standard_fonts/LICENSE_LIBERATION"
+    },
+    {
+      "id": "N40",
+      "file": "legal/upstream-notices/d90bf0a089da/LICENSE",
+      "bytes": 1071,
+      "sha256": "d90bf0a089da4cf43d644ed240a0b3825dcdb705e64e38371d56995a4cc9e4c5",
+      "components": [
+        "gopd@1.2.0"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/gopd/LICENSE"
+    },
+    {
+      "id": "N41",
+      "file": "legal/upstream-notices/decc26c31188/LICENSE",
+      "bytes": 1073,
+      "sha256": "decc26c3118890c4ba02c4408d8561e0114c6e6eb95e22b4a78a0c674d1a5ae0",
+      "components": [
+        "xmldoc@2.0.3"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/xmldoc/LICENSE"
+    },
+    {
+      "id": "N42",
+      "file": "legal/upstream-notices/f36671a5487c/LICENSE",
+      "bytes": 1161,
+      "sha256": "f36671a5487c9c5050efacb58011c37c24c55a889803cb036cf9d9a6347c1e2d",
+      "components": [
+        "@noble/ciphers@2.5.0"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/books-closure-audit-2026-12-19/node_modules/@noble/ciphers/LICENSE"
+    }
+  ],
+  "compoundNoticePacks": [
+    {
+      "name": "ONNX Runtime 1.31.1 ThirdPartyNotices",
+      "files": [
+        {
+          "id": "N7",
+          "file": "legal/upstream-notices/143764b952fd/onnxruntime-v1.31.1-ThirdPartyNotices.txt",
+          "bytes": 338088,
+          "sha256": "143764b952fdb1a7c69ce653bfba74a7744d6a8a573bfb73e235fba356c83de3"
+        }
+      ],
+      "bytes": 338088
+    },
+    {
+      "name": "PDF.js 6.5.438 nested licence files",
+      "files": [
+        {
+          "id": "N5",
+          "file": "legal/upstream-notices/0d542e0c8804/LICENSE",
+          "bytes": 10174,
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+        },
+        {
+          "id": "N29",
+          "file": "legal/upstream-notices/aa92ab5a4729/LICENSE",
+          "bytes": 2080,
+          "sha256": "aa92ab5a472974865a96fd4a4e9c13bb41bf6fe1b309cb6b8da48bc9e19839a2"
+        },
+        {
+          "id": "N9",
+          "file": "legal/upstream-notices/286e4fd7b447/LICENSE",
+          "bytes": 6553,
+          "sha256": "286e4fd7b447330b2c88e23890e3cd0a9d38cb398d4a59cb247f578ccbda3213"
+        },
+        {
+          "id": "N4",
+          "file": "legal/upstream-notices/0b8e3b4f0042/LICENSE",
+          "bytes": 2705,
+          "sha256": "0b8e3b4f0042f33677406344854c1dcce3a2878eb3a3f6baee58c6f5752655ce"
+        },
+        {
+          "id": "N34",
+          "file": "legal/upstream-notices/b578cdd23458/LICENSE_FOXIT",
+          "bytes": 1553,
+          "sha256": "b578cdd2345840ada550bd12519533812320d5f1d21cf4c1c7e1b1b0a31c98b7"
+        },
+        {
+          "id": "N39",
+          "file": "legal/upstream-notices/d2c4d5b3e115/LICENSE_LIBERATION",
+          "bytes": 22154,
+          "sha256": "d2c4d5b3e115a519cb58eb691aa64538397e2611f9ebe801392cf9667997e7dc"
+        },
+        {
+          "id": "N27",
+          "file": "legal/upstream-notices/9e66b7f1b934/LICENSE_JBIG2",
+          "bytes": 12862,
+          "sha256": "9e66b7f1b934a28b37f3bc4dac97915de1674271e79a0a88182a18ed9731b4d1"
+        },
+        {
+          "id": "N28",
+          "file": "legal/upstream-notices/a6af136f3e15/LICENSE_OPENJPEG",
+          "bytes": 2112,
+          "sha256": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6"
+        },
+        {
+          "id": "N30",
+          "file": "legal/upstream-notices/aad3cce09842/LICENSE_PDFJS_JBIG2",
+          "bytes": 555,
+          "sha256": "aad3cce09842e00e9e11ad5e8fef8cc02fbc3a3768fe2f007443b9cee37aaee5"
+        },
+        {
+          "id": "N24",
+          "file": "legal/upstream-notices/717fc62da032/LICENSE_PDFJS_OPENJPEG",
+          "bytes": 1285,
+          "sha256": "717fc62da03292dbb4dd0c8280bd4ce7bb8550dcf31d772bc93455fb50313425"
+        },
+        {
+          "id": "N15",
+          "file": "legal/upstream-notices/508a77d2e7b5/LICENSE_PDFJS_QCMS",
+          "bytes": 1036,
+          "sha256": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1"
+        },
+        {
+          "id": "N25",
+          "file": "legal/upstream-notices/7fdaed3d938f/LICENSE_PDFJS_QUICKJS",
+          "bytes": 1075,
+          "sha256": "7fdaed3d938f3dfce7189db07e74773c23789143a55db81a95d09dcbfda267b0"
+        },
+        {
+          "id": "N11",
+          "file": "legal/upstream-notices/36d847ae882f/LICENSE_QCMS",
+          "bytes": 1121,
+          "sha256": "36d847ae882f6574ebc72f56a4f354e4f104fde4a584373496482e97d52d31bc"
+        },
+        {
+          "id": "N18",
+          "file": "legal/upstream-notices/598fd7fc928e/LICENSE_QUICKJS",
+          "bytes": 1130,
+          "sha256": "598fd7fc928e4350abce36e337ba5a1346923c5c692f5be92c3d8e29ddd7c18d"
+        }
+      ],
+      "bytes": 66395
+    }
+  ],
+  "sourceUnits": [
+    {
+      "id": "canvas-1.0.11",
+      "component": "@napi-rs/canvas 1.0.11 — MPL-2.0 crate closure",
+      "licence": "MPL-2.0 (file-level source)",
+      "asset": "napi-rs-canvas-1.0.11-mpl-source.tar.gz",
+      "tag": "src-canvas-1.0.11-r1",
+      "url": "https://github.com/rolewest/jm-licenses/releases/download/src-canvas-1.0.11-r1/napi-rs-canvas-1.0.11-mpl-source.tar.gz",
+      "bytes": 112316,
+      "sha256": "54dc43fbb74db77413ae14a3551db94281c4733b0b9331a637dc7283bd5055c8",
+      "note": "Exact unmodified .crate source for the four MPL-2.0 crates in the Canvas 1.0.11 closure, per-file SHA-256 inventory, upstream tag Cargo.lock, canonical MPL-2.0 and upstream Canvas licence. No JM source and no relinking is required."
+    },
+    {
+      "id": "canvas-1.2.1",
+      "component": "@napi-rs/canvas 1.2.1 — MPL-2.0 crate closure",
+      "licence": "MPL-2.0 (file-level source)",
+      "asset": "napi-rs-canvas-1.2.1-mpl-source.tar.gz",
+      "tag": "src-canvas-1.2.1-r1",
+      "url": "https://github.com/rolewest/jm-licenses/releases/download/src-canvas-1.2.1-r1/napi-rs-canvas-1.2.1-mpl-source.tar.gz",
+      "bytes": 170040,
+      "sha256": "445e2e88f1ffe3004b39fb11d0e67eed821c8387641115e00ad209e9a3148d82",
+      "note": "Exact unmodified .crate source for the four MPL-2.0 crates in the Canvas 1.2.1 closure (nested under pdfjs-dist in the Books snapshot), per-file SHA-256 inventory, upstream tag Cargo.lock, canonical MPL-2.0 and upstream Canvas licence. No JM source and no relinking is required."
+    }
+  ],
+  "files": {
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/ATTRIBUTION.json": {
+      "bytes": 62422,
+      "sha256": "750aa752c7a5c73dc7a6bb61a12d7ef7426a13ea317ea53a024a8321481e3137"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/SOURCE-OFFERS.md": {
+      "bytes": 3217,
+      "sha256": "dc7c6ddcf1cb37897f754a1499d90430024a974a0b79416a876638c606df9eb9"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/THIRD-PARTY-LICENSES.txt": {
+      "bytes": 500551,
+      "sha256": "afa16672cca32c29b62e47048f6ae0d2e99e7bc49ed97cee2677c2f24330d9ef"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/THIRD-PARTY-NOTICES.md": {
+      "bytes": 20948,
+      "sha256": "fa3954c47d49be19d3e7e2c39303efa2e6ae0cf69566d6d6849d8d5a1c27aedd"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/licenses/Apache-2.0.txt": {
+      "bytes": 10280,
+      "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/licenses/BSD-3-Clause.txt": {
+      "bytes": 1460,
+      "sha256": "5a93d5831e1297ab10fe643e1a631e83be392896da14ee2951285a79012df69d"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/licenses/BlueOak-1.0.0.txt": {
+      "bytes": 1552,
+      "sha256": "8a1af140fdfbf5afd3df27f7e662f989c5b963a300020dfafce42033cae9e004"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/licenses/CC0-1.0.txt": {
+      "bytes": 7048,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/licenses/ISC.txt": {
+      "bytes": 737,
+      "sha256": "521c6f0ed8e64736684f89843d16a4df6b4b7449acbcfc6ca6630a3037ca8c53"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/licenses/MIT.txt": {
+      "bytes": 1078,
+      "sha256": "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/licenses/MPL-2.0.txt": {
+      "bytes": 16727,
+      "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/00d402c2bbe7/LICENSE": {
+      "bytes": 1080,
+      "sha256": "00d402c2bbe7c67369bd01ce2c16b8ed46ccc949a1ee2d6bb8f9606afa8c7434"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/0876ebaae29e/LICENSE": {
+      "bytes": 1080,
+      "sha256": "0876ebaae29ef0721c14733d8e0a9a9cc4853142ed757edecb1e633fd99872a0"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/0a1df3a083d0/LICENSE": {
+      "bytes": 1069,
+      "sha256": "0a1df3a083d0c010560aa342e87959c8c1070e6fd54545741f083f22d0c8b551"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/0b8e3b4f0042/LICENSE": {
+      "bytes": 2705,
+      "sha256": "0b8e3b4f0042f33677406344854c1dcce3a2878eb3a3f6baee58c6f5752655ce"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/0d542e0c8804/LICENSE": {
+      "bytes": 10174,
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/0f0ca96f5079/LICENSE": {
+      "bytes": 1067,
+      "sha256": "0f0ca96f50793990031ebc488a38f7292ff70bce8ab6a8e5eeda674abc32ccdf"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/143764b952fd/onnxruntime-v1.31.1-ThirdPartyNotices.txt": {
+      "bytes": 338088,
+      "sha256": "143764b952fdb1a7c69ce653bfba74a7744d6a8a573bfb73e235fba356c83de3"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/269660ffcff4/LICENSE": {
+      "bytes": 1071,
+      "sha256": "269660ffcff4f8d7a0439bbd18266ed65a0caaebbb9031eac3a2a5bb8ebc26bb"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/286e4fd7b447/LICENSE": {
+      "bytes": 6553,
+      "sha256": "286e4fd7b447330b2c88e23890e3cd0a9d38cb398d4a59cb247f578ccbda3213"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/2aabdab5d0ce/LICENSE": {
+      "bytes": 1531,
+      "sha256": "2aabdab5d0ce03a7314def8222988c2da4ba593ae82ae312439e5e306001dbae"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/36d847ae882f/LICENSE_QCMS": {
+      "bytes": 1121,
+      "sha256": "36d847ae882f6574ebc72f56a4f354e4f104fde4a584373496482e97d52d31bc"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/43439dbd4f43/LICENSE": {
+      "bytes": 1040,
+      "sha256": "43439dbd4f43837aadab215cdbe5a422cc6323a50c4ea84d8d6bbc3671666a1d"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/4ec3d4c66cd8/LICENSE": {
+      "bytes": 765,
+      "sha256": "4ec3d4c66cd87f5c8d8ad911b10f99bf27cb00cdfcff82621956e379186b016b"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/4f221aee6e07/LICENSE": {
+      "bytes": 1109,
+      "sha256": "4f221aee6e072336700c408c68ab3b96a3fc09f6aebe6f48f1bd99e5ef13faec"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/508a77d2e7b5/LICENSE_PDFJS_QCMS": {
+      "bytes": 1036,
+      "sha256": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/5640e5cbe2e9/LICENSE": {
+      "bytes": 1080,
+      "sha256": "5640e5cbe2e9f57f6ccfdd8dbfbeadb875495bdbcb69d2666ce3177ccd0942e4"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/56cb30504f92/LICENSE": {
+      "bytes": 1105,
+      "sha256": "56cb30504f924336749bdc5225fd1a91f1a98ddd53acf1c0cac461168f3b9524"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/598fd7fc928e/LICENSE_QUICKJS": {
+      "bytes": 1130,
+      "sha256": "598fd7fc928e4350abce36e337ba5a1346923c5c692f5be92c3d8e29ddd7c18d"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/5c932d88256b/license": {
+      "bytes": 1117,
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/5e325595b4ea/LICENSE": {
+      "bytes": 1071,
+      "sha256": "5e325595b4ea8cfec3802f545b1def5d7b73e4a5b8e9ba63e32a320f67732292"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/5f0d5197d2b5/LICENSE": {
+      "bytes": 1067,
+      "sha256": "5f0d5197d2b5d91f41de43143b0be42fb55515bc2b894f2a9b62de9f7056c0f8"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/64a93ffc0a06/license": {
+      "bytes": 1116,
+      "sha256": "64a93ffc0a06a2266dbb57ed7ebe3b56ba66ab337b6347fabdbf86c76819fbae"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/6bb5b2d4c07d/LICENSE": {
+      "bytes": 1106,
+      "sha256": "6bb5b2d4c07d793ca928daa63a8899c6914fafb5ac3aa04ec10cae07f3d57dca"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/717fc62da032/LICENSE_PDFJS_OPENJPEG": {
+      "bytes": 1285,
+      "sha256": "717fc62da03292dbb4dd0c8280bd4ce7bb8550dcf31d772bc93455fb50313425"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/7fdaed3d938f/LICENSE_PDFJS_QUICKJS": {
+      "bytes": 1075,
+      "sha256": "7fdaed3d938f3dfce7189db07e74773c23789143a55db81a95d09dcbfda267b0"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/8802fecf9da4/LICENSE": {
+      "bytes": 1075,
+      "sha256": "8802fecf9da4367bc23bcf20b21cc143785fc6c92b152f3fa7fbe6ce08d344d6"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/9e66b7f1b934/LICENSE_JBIG2": {
+      "bytes": 12862,
+      "sha256": "9e66b7f1b934a28b37f3bc4dac97915de1674271e79a0a88182a18ed9731b4d1"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/a6af136f3e15/LICENSE_OPENJPEG": {
+      "bytes": 2112,
+      "sha256": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/aa92ab5a4729/LICENSE": {
+      "bytes": 2080,
+      "sha256": "aa92ab5a472974865a96fd4a4e9c13bb41bf6fe1b309cb6b8da48bc9e19839a2"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/aad3cce09842/LICENSE_PDFJS_JBIG2": {
+      "bytes": 555,
+      "sha256": "aad3cce09842e00e9e11ad5e8fef8cc02fbc3a3768fe2f007443b9cee37aaee5"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/ab919430421c/LICENSE": {
+      "bytes": 1113,
+      "sha256": "ab919430421c2e244dbb8694d70916eae16235b75c0ea07e9a6c67cd4265c954"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/acfaf437865d/LICENSE": {
+      "bytes": 1081,
+      "sha256": "acfaf437865d82f0fa9b9cdcae8b550bed8d011adaa5b42d973191caf99f62a8"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/b41d08bc3624/LICENSE": {
+      "bytes": 1071,
+      "sha256": "b41d08bc3624d8c436fc80237d73ebb361985a67f4504bbcd703e5ca2b27254c"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/b578cdd23458/LICENSE_FOXIT": {
+      "bytes": 1553,
+      "sha256": "b578cdd2345840ada550bd12519533812320d5f1d21cf4c1c7e1b1b0a31c98b7"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/bdb26a2ec815/LICENSE": {
+      "bytes": 1069,
+      "sha256": "bdb26a2ec815931ed6a38f3416362566204ee85ecdef96702b636402da4c75c3"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/c0df7f551401/LICENSE": {
+      "bytes": 1077,
+      "sha256": "c0df7f551401f8f80197ff31bf69b8cd23727d127423403282514d242a3ab132"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/c71d239df917/LICENSE": {
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/cf22b8198f08/LICENSE": {
+      "bytes": 1077,
+      "sha256": "cf22b8198f0886a8d4626121579114f23141070e1fceab02ab3c1c361e163440"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/d2c4d5b3e115/LICENSE_LIBERATION": {
+      "bytes": 22154,
+      "sha256": "d2c4d5b3e115a519cb58eb691aa64538397e2611f9ebe801392cf9667997e7dc"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/d90bf0a089da/LICENSE": {
+      "bytes": 1071,
+      "sha256": "d90bf0a089da4cf43d644ed240a0b3825dcdb705e64e38371d56995a4cc9e4c5"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/decc26c31188/LICENSE": {
+      "bytes": 1073,
+      "sha256": "decc26c3118890c4ba02c4408d8561e0114c6e6eb95e22b4a78a0c674d1a5ae0"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-accounting/legal/upstream-notices/f36671a5487c/LICENSE": {
+      "bytes": 1161,
+      "sha256": "f36671a5487c9c5050efacb58011c37c24c55a889803cb036cf9d9a6347c1e2d"
+    }
+  }
+}

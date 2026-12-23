@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-23T07:06:09.795Z",
+  "repository": "https://github.com/rolewest/jm-licenses",
+  "tag": "src-canvas-1.0.11-r1",
+  "legalBundles": [],
+  "sourceUnits": [
+    {
+      "unitId": "canvas-1.0.11",
+      "asset": "napi-rs-canvas-1.0.11-mpl-source.tar.gz",
+      "bytes": 112316,
+      "sha256": "54dc43fbb74db77413ae14a3551db94281c4733b0b9331a637dc7283bd5055c8",
+      "tag": "src-canvas-1.0.11-r1"
+    }
+  ]
+}

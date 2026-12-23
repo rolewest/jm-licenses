@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-23T07:06:09.795Z",
+  "repository": "https://github.com/rolewest/jm-licenses",
+  "tag": "src-opencode-1.18.31-bun-1.3.14-r1",
+  "legalBundles": [],
+  "sourceUnits": [
+    {
+      "unitId": "opencode-bun",
+      "asset": "opencode-1.18.31-bun-1.3.14-relink-kit.tar.xz",
+      "bytes": 451908724,
+      "sha256": "d2ac6ec957f10adbc97e7c1de9fb80f6fff259eb05e878d0e2c0316d4bc365b3",
+      "tag": "src-opencode-1.18.31-bun-1.3.14-r1"
+    }
+  ]
+}

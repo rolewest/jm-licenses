@@ -1,0 +1,154 @@
+{
+  "schema": 2,
+  "generatedAt": "2026-12-23T07:06:08.779Z",
+  "product": {
+    "id": "books-ocr-models",
+    "name": "Books OCR models (PP-OCRv6 tiny defaults)",
+    "version": "HF b703cc4d45acb2fd6efa0f1de1abc2c6d2938730",
+    "identity": "Books add-in receipt OCR (ppu-paddle-ocr 6.12.0, no options) -> Hugging Face model repository snowfluke/ppu-paddle-ocr-models at revision b703cc4d45acb2fd6efa0f1de1abc2c6d2938730",
+    "artifact": "Runtime-downloaded model files into ~/.cache/ppu-paddle-ocr on first receipt OCR use"
+  },
+  "releaseTag": "books-ocr-models-1.1.1",
+  "licenceRepository": "https://github.com/rolewest/jm-licenses",
+  "noticesFile": "legal/THIRD-PARTY-NOTICES.md",
+  "licenceFile": "legal/THIRD-PARTY-LICENSES.txt",
+  "sourceOffersFile": "legal/SOURCE-OFFERS.md",
+  "counts": {
+    "inventoryRows": 1,
+    "thirdPartyRows": 1,
+    "excludedOwnCodeRows": 0,
+    "distinctComponents": 1,
+    "inventoryRequiredAttributionEntries": 1,
+    "distinctAttributionStatements": 1,
+    "requiredCanonicalLicenceTexts": 1,
+    "optionalCourtesyCanonicalTexts": 0,
+    "bundledCanonicalLicenceTexts": 1,
+    "upstreamNoticeFiles": 2,
+    "sourceUnits": 0
+  },
+  "licencePolicy": {
+    "canonicalSource": "SPDX license-list-data v3.29.0",
+    "required": [
+      "Apache-2.0"
+    ],
+    "optionalCourtesy": []
+  },
+  "components": [
+    {
+      "name": "ppu-paddle-ocr model files (PP-OCRv6 tiny/default presets and optional models)",
+      "version": "Hugging Face revision b703cc4d45acb2fd6efa0f1de1abc2c6d2938730",
+      "licenseExpression": "Apache-2.0 (PP-OCRv6 tiny defaults: PP-OCRv6_tiny_det.ort, PP-OCRv6_tiny_rec.ort, ppocrv6_tiny_dict.txt). Formula models are not downloaded by Books.",
+      "canonicalLicenceIds": [
+        "Apache-2.0"
+      ],
+      "attributionId": "A1",
+      "attribution": "PaddleOCR / PPU contributors",
+      "upstreamNoticeIds": [
+        "N2",
+        "N1"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c71d239df917/LICENSE",
+        "legal/upstream-notices/6ce61c096d4d/README.md"
+      ],
+      "sourceRequired": []
+    }
+  ],
+  "attributions": [
+    {
+      "id": "A1",
+      "text": "PaddleOCR / PPU contributors",
+      "components": [
+        "ppu-paddle-ocr model files (PP-OCRv6 tiny/default presets and optional models)@Hugging Face revision b703cc4d45acb2fd6efa0f1de1abc2c6d2938730"
+      ]
+    }
+  ],
+  "canonicalLicenceTexts": [
+    {
+      "id": "Apache-2.0",
+      "required": true,
+      "optionalCourtesy": false,
+      "file": "legal/licenses/Apache-2.0.txt",
+      "bytes": 10280,
+      "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff",
+      "source": "v3.29.0/text/Apache-2.0.txt"
+    }
+  ],
+  "upstreamNoticeFiles": [
+    {
+      "id": "N1",
+      "file": "legal/upstream-notices/6ce61c096d4d/README.md",
+      "bytes": 24356,
+      "sha256": "6ce61c096d4d312f26f195ab2b2caef9ced5115ee463d47a8555cf062feafab9",
+      "components": [
+        "ppu-paddle-ocr model files (PP-OCRv6 tiny/default presets and optional models)@Hugging Face revision b703cc4d45acb2fd6efa0f1de1abc2c6d2938730"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-20/phase2/upstream/books-ocr-models/README.md"
+    },
+    {
+      "id": "N2",
+      "file": "legal/upstream-notices/c71d239df917/LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "components": [
+        "ppu-paddle-ocr model files (PP-OCRv6 tiny/default presets and optional models)@Hugging Face revision b703cc4d45acb2fd6efa0f1de1abc2c6d2938730"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-20/phase2/upstream/books-ocr-models/LICENSE"
+    }
+  ],
+  "compoundNoticePacks": [
+    {
+      "name": "PP-OCRv6 tiny model repository LICENSE and README",
+      "files": [
+        {
+          "id": "N1",
+          "file": "legal/upstream-notices/6ce61c096d4d/README.md",
+          "bytes": 24356,
+          "sha256": "6ce61c096d4d312f26f195ab2b2caef9ced5115ee463d47a8555cf062feafab9"
+        },
+        {
+          "id": "N2",
+          "file": "legal/upstream-notices/c71d239df917/LICENSE",
+          "bytes": 11357,
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "bytes": 35713
+    }
+  ],
+  "sourceUnits": [],
+  "files": {
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/books-ocr-models/legal/ATTRIBUTION.json": {
+      "bytes": 4356,
+      "sha256": "7b982c363ffbd1a2ae6947c1ba34117bfc588e246ab41ceb83b4a44bd2f97634"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/books-ocr-models/legal/SOURCE-OFFERS.md": {
+      "bytes": 1572,
+      "sha256": "8e9eb3730832b248b7301b0426718e150860d9e2c5cbed68cca899b9e128b889"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/books-ocr-models/legal/THIRD-PARTY-LICENSES.txt": {
+      "bytes": 48453,
+      "sha256": "273bd5509b7bcf2d8eb076c736365688bf1e036fb92f16ce083346df14e57203"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/books-ocr-models/legal/THIRD-PARTY-NOTICES.md": {
+      "bytes": 3475,
+      "sha256": "286634584788ca6b5a4aac7da52959f7bae3b70ac490aa8e4250238a25b6e52f"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/books-ocr-models/legal/licenses/Apache-2.0.txt": {
+      "bytes": 10280,
+      "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/books-ocr-models/legal/ocr-model-files.json": {
+      "bytes": 1509,
+      "sha256": "0f56ccaa24d355d7242d5b70bf4dd10c7c233daaa292d8bb92a77811af8f8232"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/books-ocr-models/legal/upstream-notices/6ce61c096d4d/README.md": {
+      "bytes": 24356,
+      "sha256": "6ce61c096d4d312f26f195ab2b2caef9ced5115ee463d47a8555cf062feafab9"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/books-ocr-models/legal/upstream-notices/c71d239df917/LICENSE": {
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+# Large release assets are uploaded as release assets, never committed to Git.
+/release-assets/
+
+# Local OS/editor noise.
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,58 @@
+{
+  "schema": 2,
+  "generatedAt": "2026-12-23T07:06:08.779Z",
+  "product": {
+    "id": "jm-photo",
+    "name": "Photo Drafts",
+    "version": "0.1.0",
+    "identity": "addins/jm-photo/addon.json: id=jm-photo, version=0.1.0",
+    "artifact": "Photo Drafts add-in (jm-photo-0.1.0.jmadd)"
+  },
+  "releaseTag": "jm-photo-0.1.0",
+  "licenceRepository": "https://github.com/rolewest/jm-licenses",
+  "noticesFile": "legal/THIRD-PARTY-NOTICES.md",
+  "licenceFile": "legal/THIRD-PARTY-LICENSES.txt",
+  "sourceOffersFile": "legal/SOURCE-OFFERS.md",
+  "counts": {
+    "inventoryRows": 0,
+    "thirdPartyRows": 0,
+    "excludedOwnCodeRows": 0,
+    "distinctComponents": 0,
+    "inventoryRequiredAttributionEntries": 0,
+    "distinctAttributionStatements": 0,
+    "requiredCanonicalLicenceTexts": 0,
+    "optionalCourtesyCanonicalTexts": 0,
+    "bundledCanonicalLicenceTexts": 0,
+    "upstreamNoticeFiles": 0,
+    "sourceUnits": 0
+  },
+  "licencePolicy": {
+    "canonicalSource": "SPDX license-list-data v3.29.0",
+    "required": [],
+    "optionalCourtesy": []
+  },
+  "components": [],
+  "attributions": [],
+  "canonicalLicenceTexts": [],
+  "upstreamNoticeFiles": [],
+  "compoundNoticePacks": [],
+  "sourceUnits": [],
+  "files": {
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-photo/legal/ATTRIBUTION.json": {
+      "bytes": 1221,
+      "sha256": "a20b46ade32c2b666eaf457a0aa85d844000655707ed96c9a4584d034272cc8d"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-photo/legal/SOURCE-OFFERS.md": {
+      "bytes": 455,
+      "sha256": "51fd3e1a09cf7400d07f73811f47ac59b5d1cb656671d1d82c7cda3aee893421"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-photo/legal/THIRD-PARTY-LICENSES.txt": {
+      "bytes": 1138,
+      "sha256": "aea3fde7a25655292f4528ca58b1b569e5ed738380d7fa269c6fc1909794e8fb"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-photo/legal/THIRD-PARTY-NOTICES.md": {
+      "bytes": 1661,
+      "sha256": "24d8867a09e9fe6e94d3760945248f1c7dd2bde7d10b822b5542003513087328"
+    }
+  }
+}

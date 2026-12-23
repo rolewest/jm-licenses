@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-23T07:06:09.795Z",
+  "repository": "https://github.com/rolewest/jm-licenses",
+  "tag": "jm-drafts-0.3.0",
+  "legalBundles": [
+    {
+      "distId": "jm-drafts",
+      "name": "legal-jm-drafts-jm-drafts-0.3.0.tar.gz",
+      "bytes": 2109,
+      "sha256": "b5c10a826e0be2e3f1d0883885cee85aab61e6020f4b55e47e01bbf4a39cf6c1",
+      "bundleBytes": 5249,
+      "bundleFiles": 4
+    }
+  ],
+  "sourceUnits": []
+}

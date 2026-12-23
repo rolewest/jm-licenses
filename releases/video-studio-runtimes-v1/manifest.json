@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-23T07:06:09.795Z",
+  "repository": "https://github.com/rolewest/jm-licenses",
+  "tag": "video-studio-runtimes-v1",
+  "legalBundles": [
+    {
+      "distId": "video-studio-runtimes",
+      "name": "legal-video-studio-runtimes-video-studio-runtimes-v1.tar.gz",
+      "bytes": 57989,
+      "sha256": "2c3b155db7af518450f5dbb3dbc2ae9e6c88d54dde78b39d709c647720764fc8",
+      "bundleBytes": 184585,
+      "bundleFiles": 17
+    }
+  ],
+  "sourceUnits": [
+    {
+      "unitId": "ffmpeg-native",
+      "asset": "ffmpeg-8.1.4-native-source-kit.tar.xz",
+      "bytes": 27948436,
+      "sha256": "74b5522e56f84c5fe822e0e6ccd768047ff2a781a8497fa5ab402f15579b8f09",
+      "tag": "video-studio-runtimes-v1"
+    }
+  ]
+}

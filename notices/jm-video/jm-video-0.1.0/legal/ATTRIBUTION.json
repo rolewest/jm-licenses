@@ -1,0 +1,3753 @@
+{
+  "schema": 2,
+  "generatedAt": "2026-12-23T07:06:08.779Z",
+  "product": {
+    "id": "jm-video",
+    "name": "Video Studio",
+    "version": "0.1.0",
+    "identity": "addins/jm-video/addon.json: id=jm-video, version=0.1.0",
+    "artifact": "Video Studio add-in (jm-video-0.1.0.jmadd)"
+  },
+  "releaseTag": "jm-video-0.1.0",
+  "licenceRepository": "https://github.com/rolewest/jm-licenses",
+  "noticesFile": "legal/THIRD-PARTY-NOTICES.md",
+  "licenceFile": "legal/THIRD-PARTY-LICENSES.txt",
+  "sourceOffersFile": "legal/SOURCE-OFFERS.md",
+  "counts": {
+    "inventoryRows": 142,
+    "thirdPartyRows": 136,
+    "excludedOwnCodeRows": 6,
+    "distinctComponents": 136,
+    "inventoryRequiredAttributionEntries": 51,
+    "distinctAttributionStatements": 52,
+    "requiredCanonicalLicenceTexts": 7,
+    "optionalCourtesyCanonicalTexts": 1,
+    "bundledCanonicalLicenceTexts": 8,
+    "upstreamNoticeFiles": 50,
+    "sourceUnits": 3
+  },
+  "licencePolicy": {
+    "canonicalSource": "SPDX license-list-data v3.29.0",
+    "required": [
+      "0BSD",
+      "Apache-2.0",
+      "ISC",
+      "LGPL-2.1-or-later",
+      "MIT",
+      "MPL-2.0",
+      "OFL-1.1"
+    ],
+    "optionalCourtesy": [
+      "CC0-1.0"
+    ]
+  },
+  "components": [
+    {
+      "name": "@babel/runtime",
+      "version": "7.29.2",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A1",
+      "attribution": "Copyright (c) 2014-present Sebastian McKenzie and other contributors",
+      "upstreamNoticeIds": [
+        "N5"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/117da2af0d4c/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@fix-webm-duration/fix",
+      "version": "1.0.1",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A2",
+      "attribution": "Yuri Sitnikov <https://github.com/yusitnikov>",
+      "upstreamNoticeIds": [
+        "N13"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/32313800857c/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@fix-webm-duration/parser",
+      "version": "1.0.1",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A2",
+      "attribution": "Yuri Sitnikov <https://github.com/yusitnikov>",
+      "upstreamNoticeIds": [
+        "N13"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/32313800857c/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@floating-ui/core",
+      "version": "1.7.5",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A3",
+      "attribution": "Copyright (c) 2021-present Floating UI contributors",
+      "upstreamNoticeIds": [
+        "N2"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e4c9a9b6c71/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@floating-ui/dom",
+      "version": "1.7.6",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A3",
+      "attribution": "Copyright (c) 2021-present Floating UI contributors",
+      "upstreamNoticeIds": [
+        "N2"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e4c9a9b6c71/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@floating-ui/react-dom",
+      "version": "2.1.8",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A3",
+      "attribution": "Copyright (c) 2021-present Floating UI contributors",
+      "upstreamNoticeIds": [
+        "N2"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e4c9a9b6c71/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@floating-ui/utils",
+      "version": "0.2.11",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A3",
+      "attribution": "Copyright (c) 2021-present Floating UI contributors",
+      "upstreamNoticeIds": [
+        "N2"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e4c9a9b6c71/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@radix-ui/primitive",
+      "version": "1.1.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A4",
+      "attribution": "Copyright (c) 2022 WorkOS",
+      "upstreamNoticeIds": [
+        "N3"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e80a2d229d2/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@radix-ui/react-arrow",
+      "version": "1.1.7",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A4",
+      "attribution": "Copyright (c) 2022 WorkOS",
+      "upstreamNoticeIds": [
+        "N3"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e80a2d229d2/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@radix-ui/react-collection",
+      "version": "1.1.7",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A4",
+      "attribution": "Copyright (c) 2022 WorkOS",
+      "upstreamNoticeIds": [
+        "N3"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e80a2d229d2/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@radix-ui/react-compose-refs",
+      "version": "1.1.2",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A4",
+      "attribution": "Copyright (c) 2022 WorkOS",
+      "upstreamNoticeIds": [
+        "N3"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e80a2d229d2/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@radix-ui/react-context",
+      "version": "1.1.2",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A4",
+      "attribution": "Copyright (c) 2022 WorkOS",
+      "upstreamNoticeIds": [
+        "N3"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e80a2d229d2/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@radix-ui/react-dialog",
+      "version": "1.1.15",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A4",
+      "attribution": "Copyright (c) 2022 WorkOS",
+      "upstreamNoticeIds": [
+        "N3"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e80a2d229d2/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@radix-ui/react-direction",
+      "version": "1.1.1",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A4",
+      "attribution": "Copyright (c) 2022 WorkOS",
+      "upstreamNoticeIds": [
+        "N3"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e80a2d229d2/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@radix-ui/react-dismissable-layer",
+      "version": "1.1.11",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A4",
+      "attribution": "Copyright (c) 2022 WorkOS",
+      "upstreamNoticeIds": [
+        "N3"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e80a2d229d2/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@radix-ui/react-focus-guards",
+      "version": "1.1.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A4",
+      "attribution": "Copyright (c) 2022 WorkOS",
+      "upstreamNoticeIds": [
+        "N3"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e80a2d229d2/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@radix-ui/react-focus-scope",
+      "version": "1.1.7",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A4",
+      "attribution": "Copyright (c) 2022 WorkOS",
+      "upstreamNoticeIds": [
+        "N3"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e80a2d229d2/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@radix-ui/react-id",
+      "version": "1.1.1",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A4",
+      "attribution": "Copyright (c) 2022 WorkOS",
+      "upstreamNoticeIds": [
+        "N3"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e80a2d229d2/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@radix-ui/react-popover",
+      "version": "1.1.15",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A4",
+      "attribution": "Copyright (c) 2022 WorkOS",
+      "upstreamNoticeIds": [
+        "N3"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e80a2d229d2/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@radix-ui/react-popper",
+      "version": "1.2.8",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A4",
+      "attribution": "Copyright (c) 2022 WorkOS",
+      "upstreamNoticeIds": [
+        "N3"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e80a2d229d2/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@radix-ui/react-portal",
+      "version": "1.1.9",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A4",
+      "attribution": "Copyright (c) 2022 WorkOS",
+      "upstreamNoticeIds": [
+        "N3"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e80a2d229d2/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@radix-ui/react-presence",
+      "version": "1.1.5",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A4",
+      "attribution": "Copyright (c) 2022 WorkOS",
+      "upstreamNoticeIds": [
+        "N3"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e80a2d229d2/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@radix-ui/react-primitive",
+      "version": "2.1.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A4",
+      "attribution": "Copyright (c) 2022 WorkOS",
+      "upstreamNoticeIds": [
+        "N3"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e80a2d229d2/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@radix-ui/react-roving-focus",
+      "version": "1.1.11",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A4",
+      "attribution": "Copyright (c) 2022 WorkOS",
+      "upstreamNoticeIds": [
+        "N3"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e80a2d229d2/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@radix-ui/react-slot",
+      "version": "1.2.4",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A4",
+      "attribution": "Copyright (c) 2022 WorkOS",
+      "upstreamNoticeIds": [
+        "N3"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e80a2d229d2/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@radix-ui/react-tabs",
+      "version": "1.1.13",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A4",
+      "attribution": "Copyright (c) 2022 WorkOS",
+      "upstreamNoticeIds": [
+        "N3"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e80a2d229d2/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@radix-ui/react-tooltip",
+      "version": "1.2.8",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A4",
+      "attribution": "Copyright (c) 2022 WorkOS",
+      "upstreamNoticeIds": [
+        "N3"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e80a2d229d2/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@radix-ui/react-use-callback-ref",
+      "version": "1.1.1",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A4",
+      "attribution": "Copyright (c) 2022 WorkOS",
+      "upstreamNoticeIds": [
+        "N3"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e80a2d229d2/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@radix-ui/react-use-controllable-state",
+      "version": "1.2.2",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A4",
+      "attribution": "Copyright (c) 2022 WorkOS",
+      "upstreamNoticeIds": [
+        "N3"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e80a2d229d2/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@radix-ui/react-use-effect-event",
+      "version": "0.0.2",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A4",
+      "attribution": "Copyright (c) 2022 WorkOS",
+      "upstreamNoticeIds": [
+        "N3"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e80a2d229d2/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@radix-ui/react-use-escape-keydown",
+      "version": "1.1.1",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A4",
+      "attribution": "Copyright (c) 2022 WorkOS",
+      "upstreamNoticeIds": [
+        "N3"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e80a2d229d2/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@radix-ui/react-use-layout-effect",
+      "version": "1.1.1",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A4",
+      "attribution": "Copyright (c) 2022 WorkOS",
+      "upstreamNoticeIds": [
+        "N3"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e80a2d229d2/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@radix-ui/react-use-rect",
+      "version": "1.1.1",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A4",
+      "attribution": "Copyright (c) 2022 WorkOS",
+      "upstreamNoticeIds": [
+        "N3"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e80a2d229d2/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@radix-ui/react-use-size",
+      "version": "1.1.1",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A4",
+      "attribution": "Copyright (c) 2022 WorkOS",
+      "upstreamNoticeIds": [
+        "N3"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e80a2d229d2/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@radix-ui/react-visually-hidden",
+      "version": "1.2.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A4",
+      "attribution": "Copyright (c) 2022 WorkOS",
+      "upstreamNoticeIds": [
+        "N3"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e80a2d229d2/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@radix-ui/rect",
+      "version": "1.1.1",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A4",
+      "attribution": "Copyright (c) 2022 WorkOS",
+      "upstreamNoticeIds": [
+        "N3"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0e80a2d229d2/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@tiptap/core",
+      "version": "3.27.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A5",
+      "attribution": "Copyright (c) 2025, Tiptap GmbH",
+      "upstreamNoticeIds": [
+        "N42"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c96e5ecb55ac/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@tiptap/extension-blockquote",
+      "version": "3.27.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A5",
+      "attribution": "Copyright (c) 2025, Tiptap GmbH",
+      "upstreamNoticeIds": [
+        "N42"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c96e5ecb55ac/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@tiptap/extension-bold",
+      "version": "3.27.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A5",
+      "attribution": "Copyright (c) 2025, Tiptap GmbH",
+      "upstreamNoticeIds": [
+        "N42"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c96e5ecb55ac/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@tiptap/extension-bubble-menu",
+      "version": "3.27.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A5",
+      "attribution": "Copyright (c) 2025, Tiptap GmbH",
+      "upstreamNoticeIds": [
+        "N42"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c96e5ecb55ac/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@tiptap/extension-bullet-list",
+      "version": "3.27.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A5",
+      "attribution": "Copyright (c) 2025, Tiptap GmbH",
+      "upstreamNoticeIds": [
+        "N42"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c96e5ecb55ac/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@tiptap/extension-code",
+      "version": "3.27.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A5",
+      "attribution": "Copyright (c) 2025, Tiptap GmbH",
+      "upstreamNoticeIds": [
+        "N42"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c96e5ecb55ac/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@tiptap/extension-code-block",
+      "version": "3.27.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A5",
+      "attribution": "Copyright (c) 2025, Tiptap GmbH",
+      "upstreamNoticeIds": [
+        "N42"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c96e5ecb55ac/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@tiptap/extension-document",
+      "version": "3.27.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A5",
+      "attribution": "Copyright (c) 2025, Tiptap GmbH",
+      "upstreamNoticeIds": [
+        "N42"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c96e5ecb55ac/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@tiptap/extension-dropcursor",
+      "version": "3.27.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A5",
+      "attribution": "Copyright (c) 2025, Tiptap GmbH",
+      "upstreamNoticeIds": [
+        "N42"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c96e5ecb55ac/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@tiptap/extension-floating-menu",
+      "version": "3.27.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A5",
+      "attribution": "Copyright (c) 2025, Tiptap GmbH",
+      "upstreamNoticeIds": [
+        "N42"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c96e5ecb55ac/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@tiptap/extension-gapcursor",
+      "version": "3.27.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A5",
+      "attribution": "Copyright (c) 2025, Tiptap GmbH",
+      "upstreamNoticeIds": [
+        "N42"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c96e5ecb55ac/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@tiptap/extension-hard-break",
+      "version": "3.27.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A5",
+      "attribution": "Copyright (c) 2025, Tiptap GmbH",
+      "upstreamNoticeIds": [
+        "N42"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c96e5ecb55ac/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@tiptap/extension-heading",
+      "version": "3.27.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A5",
+      "attribution": "Copyright (c) 2025, Tiptap GmbH",
+      "upstreamNoticeIds": [
+        "N42"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c96e5ecb55ac/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@tiptap/extension-horizontal-rule",
+      "version": "3.27.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A5",
+      "attribution": "Copyright (c) 2025, Tiptap GmbH",
+      "upstreamNoticeIds": [
+        "N42"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c96e5ecb55ac/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@tiptap/extension-italic",
+      "version": "3.27.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A5",
+      "attribution": "Copyright (c) 2025, Tiptap GmbH",
+      "upstreamNoticeIds": [
+        "N42"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c96e5ecb55ac/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@tiptap/extension-link",
+      "version": "3.27.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A5",
+      "attribution": "Copyright (c) 2025, Tiptap GmbH",
+      "upstreamNoticeIds": [
+        "N42"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c96e5ecb55ac/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@tiptap/extension-list",
+      "version": "3.27.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A5",
+      "attribution": "Copyright (c) 2025, Tiptap GmbH",
+      "upstreamNoticeIds": [
+        "N42"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c96e5ecb55ac/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@tiptap/extension-list-item",
+      "version": "3.27.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A5",
+      "attribution": "Copyright (c) 2025, Tiptap GmbH",
+      "upstreamNoticeIds": [
+        "N42"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c96e5ecb55ac/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@tiptap/extension-list-keymap",
+      "version": "3.27.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A5",
+      "attribution": "Copyright (c) 2025, Tiptap GmbH",
+      "upstreamNoticeIds": [
+        "N42"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c96e5ecb55ac/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@tiptap/extension-ordered-list",
+      "version": "3.27.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A5",
+      "attribution": "Copyright (c) 2025, Tiptap GmbH",
+      "upstreamNoticeIds": [
+        "N42"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c96e5ecb55ac/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@tiptap/extension-paragraph",
+      "version": "3.27.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A5",
+      "attribution": "Copyright (c) 2025, Tiptap GmbH",
+      "upstreamNoticeIds": [
+        "N42"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c96e5ecb55ac/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@tiptap/extension-strike",
+      "version": "3.27.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A5",
+      "attribution": "Copyright (c) 2025, Tiptap GmbH",
+      "upstreamNoticeIds": [
+        "N42"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c96e5ecb55ac/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@tiptap/extension-text",
+      "version": "3.27.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A5",
+      "attribution": "Copyright (c) 2025, Tiptap GmbH",
+      "upstreamNoticeIds": [
+        "N42"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c96e5ecb55ac/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@tiptap/extension-underline",
+      "version": "3.27.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A5",
+      "attribution": "Copyright (c) 2025, Tiptap GmbH",
+      "upstreamNoticeIds": [
+        "N42"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c96e5ecb55ac/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@tiptap/extensions",
+      "version": "3.27.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A5",
+      "attribution": "Copyright (c) 2025, Tiptap GmbH",
+      "upstreamNoticeIds": [
+        "N42"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c96e5ecb55ac/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@tiptap/pm",
+      "version": "3.27.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A5",
+      "attribution": "Copyright (c) 2025, Tiptap GmbH",
+      "upstreamNoticeIds": [
+        "N42"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c96e5ecb55ac/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@tiptap/react",
+      "version": "3.27.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A5",
+      "attribution": "Copyright (c) 2025, Tiptap GmbH",
+      "upstreamNoticeIds": [
+        "N42"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c96e5ecb55ac/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@tiptap/starter-kit",
+      "version": "3.27.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A5",
+      "attribution": "Copyright (c) 2025, Tiptap GmbH",
+      "upstreamNoticeIds": [
+        "N42"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c96e5ecb55ac/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@uiw/color-convert",
+      "version": "2.10.1",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A6",
+      "attribution": "Kenny Wong <wowohoo@qq.com>",
+      "upstreamNoticeIds": [
+        "N50"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/fd1f049b3bb5/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@uiw/react-color-alpha",
+      "version": "2.9.6",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A6",
+      "attribution": "Kenny Wong <wowohoo@qq.com>",
+      "upstreamNoticeIds": [
+        "N50"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/fd1f049b3bb5/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@uiw/react-color-colorful",
+      "version": "2.9.6",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A6",
+      "attribution": "Kenny Wong <wowohoo@qq.com>",
+      "upstreamNoticeIds": [
+        "N50"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/fd1f049b3bb5/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@uiw/react-color-hue",
+      "version": "2.9.6",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A6",
+      "attribution": "Kenny Wong <wowohoo@qq.com>",
+      "upstreamNoticeIds": [
+        "N50"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/fd1f049b3bb5/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@uiw/react-color-saturation",
+      "version": "2.9.6",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A6",
+      "attribution": "Kenny Wong <wowohoo@qq.com>",
+      "upstreamNoticeIds": [
+        "N50"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/fd1f049b3bb5/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "@uiw/react-drag-event-interactive",
+      "version": "2.9.6",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A6",
+      "attribution": "Kenny Wong <wowohoo@qq.com>",
+      "upstreamNoticeIds": [
+        "N50"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/fd1f049b3bb5/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "aria-hidden",
+      "version": "1.2.6",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A7",
+      "attribution": "Copyright (c) 2017 Anton Korzunov",
+      "upstreamNoticeIds": [
+        "N12"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/30f0cfddf483/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "Caveat font family (Regular + Bold TTF)",
+      "version": "2.000",
+      "licenseExpression": "SIL Open Font License 1.1",
+      "canonicalLicenceIds": [],
+      "attributionId": "A8",
+      "attribution": "Copyright 2014 The Caveat Project Authors",
+      "upstreamNoticeIds": [
+        "N26"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/6be75733f5ff/Caveat-OFL.txt"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "class-variance-authority",
+      "version": "0.7.1",
+      "licenseExpression": "Apache-2.0",
+      "canonicalLicenceIds": [
+        "Apache-2.0"
+      ],
+      "attributionId": "A9",
+      "attribution": "copyright owner or entity authorized by",
+      "upstreamNoticeIds": [
+        "N1"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0ccbf956cffc/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "clsx",
+      "version": "2.1.1",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A10",
+      "attribution": "Copyright (c) Luke Edwards <luke.edwards05@gmail.com> (lukeed.com)",
+      "upstreamNoticeIds": [
+        "N33"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/9a9edad7baae/license"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "detect-node-es",
+      "version": "1.1.0",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A11",
+      "attribution": "Copyright (c) 2017 Ilya Kantor",
+      "upstreamNoticeIds": [
+        "N20"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/54b32293ea56/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "fast-equals",
+      "version": "5.4.0",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A12",
+      "attribution": "Copyright (c) 2025 Tony Quetano",
+      "upstreamNoticeIds": [
+        "N39"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c0af1c3e74a8/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "FFmpeg (web-demuxer WASM subcomponent)",
+      "version": "submodule commit e38092ef9395d7049f871ef4d5411eb410e283e0 (FFmpeg, 2023-12-30 commit)",
+      "licenseExpression": "LGPL-2.1-or-later",
+      "canonicalLicenceIds": [
+        "LGPL-2.1-or-later"
+      ],
+      "attributionId": "A13",
+      "attribution": "FFmpeg contributors; web-demuxer FFmpeg-derived build files Copyright (c) 2024 ForeverSc",
+      "upstreamNoticeIds": [
+        "N7"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/20c17d8b8c48/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "framer-motion",
+      "version": "12.38.0",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A14",
+      "attribution": "Copyright (c) 2018 Framer B.V.",
+      "upstreamNoticeIds": [
+        "N24"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/5ff46083b885/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "get-nonce",
+      "version": "1.0.1",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A15",
+      "attribution": "Copyright (c) 2020 Anton Korzunov",
+      "upstreamNoticeIds": [
+        "N36"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/acf3b087b348/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "i18next",
+      "version": "23.16.8",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A16",
+      "attribution": "Copyright (c) 2024 i18next",
+      "upstreamNoticeIds": [
+        "N41"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c83b2035d5a4/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "IBM Plex Mono font family (Regular + Bold TTF)",
+      "version": "2.3",
+      "licenseExpression": "SIL Open Font License 1.1",
+      "canonicalLicenceIds": [],
+      "attributionId": "A17",
+      "attribution": "Copyright © 2017 IBM Corp.",
+      "upstreamNoticeIds": [
+        "N30"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/7e6b2818edbd/IBMPlexMono-OFL.txt"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "Inter font family (Regular + Bold TTF)",
+      "version": "4.1",
+      "licenseExpression": "SIL Open Font License 1.1",
+      "canonicalLicenceIds": [],
+      "attributionId": "A18",
+      "attribution": "Copyright 2016 The Inter Project Authors",
+      "upstreamNoticeIds": [
+        "N37"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/b3195af0fb14/Inter-OFL.txt"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "js-tokens",
+      "version": "4.0.0",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A19",
+      "attribution": "Copyright (c) 2014, 2015, 2016, 2017, 2018 Simon Lydell",
+      "upstreamNoticeIds": [
+        "N9"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/2213d91c6062/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "Kenney UI Audio (click-down.wav, click-up.wav)",
+      "version": "UI Audio pack (no numeric version stated by upstream notice)",
+      "licenseExpression": "CC0-1.0",
+      "canonicalLicenceIds": [],
+      "attributionId": "A20",
+      "attribution": "Kenney",
+      "upstreamNoticeIds": [],
+      "upstreamNoticeFiles": [],
+      "sourceRequired": []
+    },
+    {
+      "name": "linkifyjs",
+      "version": "4.3.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A21",
+      "attribution": "Copyright (c) 2024 Nick Frasser",
+      "upstreamNoticeIds": [
+        "N22"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/58e6f3677452/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "loose-envify",
+      "version": "1.4.0",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A22",
+      "attribution": "Copyright (c) 2015 Andres Suarez <zertosh@gmail.com>",
+      "upstreamNoticeIds": [
+        "N17"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/4eb7543b08d9/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "Lora font family (Regular + Bold TTF)",
+      "version": "3.021",
+      "licenseExpression": "SIL Open Font License 1.1",
+      "canonicalLicenceIds": [],
+      "attributionId": "A23",
+      "attribution": "Copyright 2011 The Lora Project Authors",
+      "upstreamNoticeIds": [
+        "N21"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/54c64a398262/Lora-OFL.txt"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "lucide-react",
+      "version": "0.545.0",
+      "licenseExpression": "ISC",
+      "canonicalLicenceIds": [
+        "ISC"
+      ],
+      "attributionId": "A24",
+      "attribution": "Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2023 as part of Feather (MIT). All other copyright (c) for Lucide are held by Lucide Contributors 2025.",
+      "upstreamNoticeIds": [
+        "N14"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/3c57143f22da/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "mediabunny",
+      "version": "1.40.1",
+      "licenseExpression": "MPL-2.0",
+      "canonicalLicenceIds": [
+        "MPL-2.0"
+      ],
+      "attributionId": "A25",
+      "attribution": "copyright doctrines of fair use, fair dealing, or other",
+      "upstreamNoticeIds": [
+        "N16"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/3f3d9e0024b1/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "Mediabunny",
+      "version": "1.64.0",
+      "licenseExpression": "MPL-2.0",
+      "canonicalLicenceIds": [
+        "MPL-2.0"
+      ],
+      "attributionId": "A26",
+      "attribution": "Copyright (c) 2026-present, Vanilagy and contributors",
+      "upstreamNoticeIds": [
+        "N32"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/9221c2f93615/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "MediaPipe Selfie Segmentation model weights",
+      "version": "TFLite weights + derived ONNX (no numeric version in package)",
+      "licenseExpression": "Apache-2.0",
+      "canonicalLicenceIds": [
+        "Apache-2.0"
+      ],
+      "attributionId": "A27",
+      "attribution": "The MediaPipe Authors",
+      "upstreamNoticeIds": [
+        "N25"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/6691c39fa65e/README.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "motion",
+      "version": "12.38.0",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A28",
+      "attribution": "Copyright (c) 2024 [Motion](https://motion.dev) B.V.",
+      "upstreamNoticeIds": [
+        "N6"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/1bf0dc3f7727/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "motion-dom",
+      "version": "12.38.0",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A28",
+      "attribution": "Copyright (c) 2024 [Motion](https://motion.dev) B.V.",
+      "upstreamNoticeIds": [
+        "N6"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/1bf0dc3f7727/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "motion-utils",
+      "version": "12.36.0",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A28",
+      "attribution": "Copyright (c) 2024 [Motion](https://motion.dev) B.V.",
+      "upstreamNoticeIds": [
+        "N6"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/1bf0dc3f7727/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "object-assign",
+      "version": "4.1.1",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A29",
+      "attribution": "Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)",
+      "upstreamNoticeIds": [
+        "N28"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/6fb9754611c2/license"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "OpenScreen editor",
+      "version": "2.1.2",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A30",
+      "attribution": "Copyright (c) 2025 Siddharth Vaddem; Copyright (c) 2025-2026 OpenScreen contributors",
+      "upstreamNoticeIds": [
+        "N10"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/269e0b40b484/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "orderedmap",
+      "version": "2.1.1",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A31",
+      "attribution": "Copyright (C) 2016 by Marijn Haverbeke <marijn@haverbeke.berlin> and others",
+      "upstreamNoticeIds": [
+        "N31"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/869c30f368eb/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "Oswald font family (Regular + Bold TTF)",
+      "version": "4.103",
+      "licenseExpression": "SIL Open Font License 1.1",
+      "canonicalLicenceIds": [],
+      "attributionId": "A32",
+      "attribution": "Copyright 2016 The Oswald Project Authors",
+      "upstreamNoticeIds": [
+        "N4"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/0fd731a904b7/Oswald-OFL.txt"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "prop-types",
+      "version": "15.8.1",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A33",
+      "attribution": "Copyright (c) 2013-present, Facebook, Inc.",
+      "upstreamNoticeIds": [
+        "N49"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/f657f99d3fb9/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "prosemirror-changeset",
+      "version": "2.4.1",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A34",
+      "attribution": "Copyright (C) 2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others",
+      "upstreamNoticeIds": [
+        "N29"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/7543dfe82fa6/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "prosemirror-commands",
+      "version": "1.7.1",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A35",
+      "attribution": "Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others",
+      "upstreamNoticeIds": [
+        "N48"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/ef0b452ced63/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "prosemirror-dropcursor",
+      "version": "1.8.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A35",
+      "attribution": "Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others",
+      "upstreamNoticeIds": [
+        "N48"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/ef0b452ced63/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "prosemirror-gapcursor",
+      "version": "1.4.1",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A35",
+      "attribution": "Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others",
+      "upstreamNoticeIds": [
+        "N48"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/ef0b452ced63/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "prosemirror-history",
+      "version": "1.5.0",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A35",
+      "attribution": "Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others",
+      "upstreamNoticeIds": [
+        "N48"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/ef0b452ced63/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "prosemirror-inputrules",
+      "version": "1.5.1",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A35",
+      "attribution": "Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others",
+      "upstreamNoticeIds": [
+        "N48"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/ef0b452ced63/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "prosemirror-keymap",
+      "version": "1.2.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A35",
+      "attribution": "Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others",
+      "upstreamNoticeIds": [
+        "N48"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/ef0b452ced63/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "prosemirror-model",
+      "version": "1.25.10",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A35",
+      "attribution": "Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others",
+      "upstreamNoticeIds": [
+        "N48"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/ef0b452ced63/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "prosemirror-schema-list",
+      "version": "1.5.1",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A35",
+      "attribution": "Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others",
+      "upstreamNoticeIds": [
+        "N48"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/ef0b452ced63/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "prosemirror-state",
+      "version": "1.4.4",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A35",
+      "attribution": "Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others",
+      "upstreamNoticeIds": [
+        "N48"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/ef0b452ced63/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "prosemirror-tables",
+      "version": "1.8.5",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A36",
+      "attribution": "Copyright (C) 2015-2016 by Marijn Haverbeke <marijnh@gmail.com> and others",
+      "upstreamNoticeIds": [
+        "N44"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/d1d2046ebbe6/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "prosemirror-transform",
+      "version": "1.12.0",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A35",
+      "attribution": "Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others",
+      "upstreamNoticeIds": [
+        "N48"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/ef0b452ced63/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "prosemirror-view",
+      "version": "1.42.0",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A35",
+      "attribution": "Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others",
+      "upstreamNoticeIds": [
+        "N48"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/ef0b452ced63/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "re-resizable",
+      "version": "6.11.2",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A37",
+      "attribution": "Copyright (c) 2018 @bokuweb",
+      "upstreamNoticeIds": [
+        "N43"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/ccff072c393e/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "react",
+      "version": "18.3.1",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A38",
+      "attribution": "Copyright (c) Facebook, Inc. and its affiliates.",
+      "upstreamNoticeIds": [
+        "N18"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/52412d7bc7ce/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "react-dom",
+      "version": "18.3.1",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A38",
+      "attribution": "Copyright (c) Facebook, Inc. and its affiliates.",
+      "upstreamNoticeIds": [
+        "N18"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/52412d7bc7ce/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "react-draggable",
+      "version": "4.5.0",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A39",
+      "attribution": "Copyright (c) 2014-2016 Matt Zabriskie. All rights reserved.",
+      "upstreamNoticeIds": [
+        "N27"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/6de5c13fa4cb/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "react-icons",
+      "version": "5.6.0",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A40",
+      "attribution": "Copyright 2018 kamijin_fanta <kamijin@live.jp>",
+      "upstreamNoticeIds": [
+        "N34"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/a0c1e5484fb4/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "react-is",
+      "version": "17.0.2",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A38",
+      "attribution": "Copyright (c) Facebook, Inc. and its affiliates.",
+      "upstreamNoticeIds": [
+        "N18"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/52412d7bc7ce/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "react-remove-scroll",
+      "version": "2.7.2",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A7",
+      "attribution": "Copyright (c) 2017 Anton Korzunov",
+      "upstreamNoticeIds": [
+        "N12"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/30f0cfddf483/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "react-remove-scroll-bar",
+      "version": "2.3.8",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A41",
+      "attribution": "Anton Korzunov <thekashey@gmail.com>",
+      "upstreamNoticeIds": [
+        "N35"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/a79aae0c0f21/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "react-rnd",
+      "version": "10.5.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A42",
+      "attribution": "Copyright (c) 2017 @bokuweb",
+      "upstreamNoticeIds": [
+        "N38"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/b983dad80c5e/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "react-style-singleton",
+      "version": "2.2.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A7",
+      "attribution": "Copyright (c) 2017 Anton Korzunov",
+      "upstreamNoticeIds": [
+        "N12"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/30f0cfddf483/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "Recordly helper code (zoom, motion smoothing, custom cursor portions)",
+      "version": "code included in OpenScreen 2.1.2 build; no independent version",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A43",
+      "attribution": "Copyright (c) 2026 webadderall",
+      "upstreamNoticeIds": [
+        "N10"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/269e0b40b484/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "rope-sequence",
+      "version": "1.3.4",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A44",
+      "attribution": "Copyright (C) 2016 by Marijn Haverbeke <marijn@haverbeke.berlin>",
+      "upstreamNoticeIds": [
+        "N19"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/530424aebdd0/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "scheduler",
+      "version": "0.23.2",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A38",
+      "attribution": "Copyright (c) Facebook, Inc. and its affiliates.",
+      "upstreamNoticeIds": [
+        "N18"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/52412d7bc7ce/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "sonner",
+      "version": "2.0.7",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A45",
+      "attribution": "Copyright (c) 2023 Emil Kowalski",
+      "upstreamNoticeIds": [
+        "N47"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/da9201378c36/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "tailwind-merge",
+      "version": "3.5.0",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A46",
+      "attribution": "Copyright (c) 2021 Dany Castillo",
+      "upstreamNoticeIds": [
+        "N45"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/d4c70c7ce38c/LICENSE.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "Three.js",
+      "version": "0.186.0 (r186)",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A47",
+      "attribution": "Copyright © 2010-2026 three.js authors",
+      "upstreamNoticeIds": [
+        "N23"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/5d5dad814752/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "tslib",
+      "version": "2.8.1",
+      "licenseExpression": "0BSD",
+      "canonicalLicenceIds": [
+        "0BSD"
+      ],
+      "attributionId": "A48",
+      "attribution": "Copyright (c) Microsoft Corporation.",
+      "upstreamNoticeIds": [
+        "N8"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/210b19e54313/LICENSE.txt"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "use-callback-ref",
+      "version": "1.3.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A7",
+      "attribution": "Copyright (c) 2017 Anton Korzunov",
+      "upstreamNoticeIds": [
+        "N12"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/30f0cfddf483/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "use-sidecar",
+      "version": "1.1.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A7",
+      "attribution": "Copyright (c) 2017 Anton Korzunov",
+      "upstreamNoticeIds": [
+        "N12"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/30f0cfddf483/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "use-sync-external-store",
+      "version": "1.6.0",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A49",
+      "attribution": "Copyright (c) Meta Platforms, Inc. and affiliates.",
+      "upstreamNoticeIds": [
+        "N46"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/da6d3703ed11/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "w3c-keyname",
+      "version": "2.2.8",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A31",
+      "attribution": "Copyright (C) 2016 by Marijn Haverbeke <marijn@haverbeke.berlin> and others",
+      "upstreamNoticeIds": [
+        "N31"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/869c30f368eb/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "web-demuxer",
+      "version": "4.0.0",
+      "licenseExpression": "MIT (web-demuxer) + LGPL-2.1-or-later (FFmpeg inside WASM)",
+      "canonicalLicenceIds": [
+        "LGPL-2.1-or-later",
+        "MIT"
+      ],
+      "attributionId": "A50",
+      "attribution": "Copyright (c) 2024 ForeverSc",
+      "upstreamNoticeIds": [
+        "N11"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/2c304a149a47/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "zod",
+      "version": "4.4.3",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A51",
+      "attribution": "Copyright (c) 2025 Colin McDonnell",
+      "upstreamNoticeIds": [
+        "N15"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/3f1189b28e38/LICENSE"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "zustand",
+      "version": "5.0.14",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A52",
+      "attribution": "Copyright (c) 2019 Paul Henschel",
+      "upstreamNoticeIds": [
+        "N40"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c1e6e2665635/LICENSE"
+      ],
+      "sourceRequired": []
+    }
+  ],
+  "attributions": [
+    {
+      "id": "A1",
+      "text": "Copyright (c) 2014-present Sebastian McKenzie and other contributors",
+      "components": [
+        "@babel/runtime@7.29.2"
+      ]
+    },
+    {
+      "id": "A2",
+      "text": "Yuri Sitnikov <https://github.com/yusitnikov>",
+      "components": [
+        "@fix-webm-duration/fix@1.0.1",
+        "@fix-webm-duration/parser@1.0.1"
+      ]
+    },
+    {
+      "id": "A3",
+      "text": "Copyright (c) 2021-present Floating UI contributors",
+      "components": [
+        "@floating-ui/core@1.7.5",
+        "@floating-ui/dom@1.7.6",
+        "@floating-ui/react-dom@2.1.8",
+        "@floating-ui/utils@0.2.11"
+      ]
+    },
+    {
+      "id": "A4",
+      "text": "Copyright (c) 2022 WorkOS",
+      "components": [
+        "@radix-ui/primitive@1.1.3",
+        "@radix-ui/react-arrow@1.1.7",
+        "@radix-ui/react-collection@1.1.7",
+        "@radix-ui/react-compose-refs@1.1.2",
+        "@radix-ui/react-context@1.1.2",
+        "@radix-ui/react-dialog@1.1.15",
+        "@radix-ui/react-direction@1.1.1",
+        "@radix-ui/react-dismissable-layer@1.1.11",
+        "@radix-ui/react-focus-guards@1.1.3",
+        "@radix-ui/react-focus-scope@1.1.7",
+        "@radix-ui/react-id@1.1.1",
+        "@radix-ui/react-popover@1.1.15",
+        "@radix-ui/react-popper@1.2.8",
+        "@radix-ui/react-portal@1.1.9",
+        "@radix-ui/react-presence@1.1.5",
+        "@radix-ui/react-primitive@2.1.3",
+        "@radix-ui/react-roving-focus@1.1.11",
+        "@radix-ui/react-slot@1.2.4",
+        "@radix-ui/react-tabs@1.1.13",
+        "@radix-ui/react-tooltip@1.2.8",
+        "@radix-ui/react-use-callback-ref@1.1.1",
+        "@radix-ui/react-use-controllable-state@1.2.2",
+        "@radix-ui/react-use-effect-event@0.0.2",
+        "@radix-ui/react-use-escape-keydown@1.1.1",
+        "@radix-ui/react-use-layout-effect@1.1.1",
+        "@radix-ui/react-use-rect@1.1.1",
+        "@radix-ui/react-use-size@1.1.1",
+        "@radix-ui/react-visually-hidden@1.2.3",
+        "@radix-ui/rect@1.1.1"
+      ]
+    },
+    {
+      "id": "A5",
+      "text": "Copyright (c) 2025, Tiptap GmbH",
+      "components": [
+        "@tiptap/core@3.27.3",
+        "@tiptap/extension-blockquote@3.27.3",
+        "@tiptap/extension-bold@3.27.3",
+        "@tiptap/extension-bubble-menu@3.27.3",
+        "@tiptap/extension-bullet-list@3.27.3",
+        "@tiptap/extension-code@3.27.3",
+        "@tiptap/extension-code-block@3.27.3",
+        "@tiptap/extension-document@3.27.3",
+        "@tiptap/extension-dropcursor@3.27.3",
+        "@tiptap/extension-floating-menu@3.27.3",
+        "@tiptap/extension-gapcursor@3.27.3",
+        "@tiptap/extension-hard-break@3.27.3",
+        "@tiptap/extension-heading@3.27.3",
+        "@tiptap/extension-horizontal-rule@3.27.3",
+        "@tiptap/extension-italic@3.27.3",
+        "@tiptap/extension-link@3.27.3",
+        "@tiptap/extension-list@3.27.3",
+        "@tiptap/extension-list-item@3.27.3",
+        "@tiptap/extension-list-keymap@3.27.3",
+        "@tiptap/extension-ordered-list@3.27.3",
+        "@tiptap/extension-paragraph@3.27.3",
+        "@tiptap/extension-strike@3.27.3",
+        "@tiptap/extension-text@3.27.3",
+        "@tiptap/extension-underline@3.27.3",
+        "@tiptap/extensions@3.27.3",
+        "@tiptap/pm@3.27.3",
+        "@tiptap/react@3.27.3",
+        "@tiptap/starter-kit@3.27.3"
+      ]
+    },
+    {
+      "id": "A6",
+      "text": "Kenny Wong <wowohoo@qq.com>",
+      "components": [
+        "@uiw/color-convert@2.10.1",
+        "@uiw/react-color-alpha@2.9.6",
+        "@uiw/react-color-colorful@2.9.6",
+        "@uiw/react-color-hue@2.9.6",
+        "@uiw/react-color-saturation@2.9.6",
+        "@uiw/react-drag-event-interactive@2.9.6"
+      ]
+    },
+    {
+      "id": "A7",
+      "text": "Copyright (c) 2017 Anton Korzunov",
+      "components": [
+        "aria-hidden@1.2.6",
+        "react-remove-scroll@2.7.2",
+        "react-style-singleton@2.2.3",
+        "use-callback-ref@1.3.3",
+        "use-sidecar@1.1.3"
+      ]
+    },
+    {
+      "id": "A8",
+      "text": "Copyright 2014 The Caveat Project Authors",
+      "components": [
+        "Caveat font family (Regular + Bold TTF)@2.000"
+      ]
+    },
+    {
+      "id": "A9",
+      "text": "copyright owner or entity authorized by",
+      "components": [
+        "class-variance-authority@0.7.1"
+      ]
+    },
+    {
+      "id": "A10",
+      "text": "Copyright (c) Luke Edwards <luke.edwards05@gmail.com> (lukeed.com)",
+      "components": [
+        "clsx@2.1.1"
+      ]
+    },
+    {
+      "id": "A11",
+      "text": "Copyright (c) 2017 Ilya Kantor",
+      "components": [
+        "detect-node-es@1.1.0"
+      ]
+    },
+    {
+      "id": "A12",
+      "text": "Copyright (c) 2025 Tony Quetano",
+      "components": [
+        "fast-equals@5.4.0"
+      ]
+    },
+    {
+      "id": "A13",
+      "text": "FFmpeg contributors; web-demuxer FFmpeg-derived build files Copyright (c) 2024 ForeverSc",
+      "components": [
+        "FFmpeg (web-demuxer WASM subcomponent)@submodule commit e38092ef9395d7049f871ef4d5411eb410e283e0 (FFmpeg, 2023-12-30 commit)"
+      ]
+    },
+    {
+      "id": "A14",
+      "text": "Copyright (c) 2018 Framer B.V.",
+      "components": [
+        "framer-motion@12.38.0"
+      ]
+    },
+    {
+      "id": "A15",
+      "text": "Copyright (c) 2020 Anton Korzunov",
+      "components": [
+        "get-nonce@1.0.1"
+      ]
+    },
+    {
+      "id": "A16",
+      "text": "Copyright (c) 2024 i18next",
+      "components": [
+        "i18next@23.16.8"
+      ]
+    },
+    {
+      "id": "A17",
+      "text": "Copyright © 2017 IBM Corp.",
+      "components": [
+        "IBM Plex Mono font family (Regular + Bold TTF)@2.3"
+      ]
+    },
+    {
+      "id": "A18",
+      "text": "Copyright 2016 The Inter Project Authors",
+      "components": [
+        "Inter font family (Regular + Bold TTF)@4.1"
+      ]
+    },
+    {
+      "id": "A19",
+      "text": "Copyright (c) 2014, 2015, 2016, 2017, 2018 Simon Lydell",
+      "components": [
+        "js-tokens@4.0.0"
+      ]
+    },
+    {
+      "id": "A20",
+      "text": "Kenney",
+      "components": [
+        "Kenney UI Audio (click-down.wav, click-up.wav)@UI Audio pack (no numeric version stated by upstream notice)"
+      ]
+    },
+    {
+      "id": "A21",
+      "text": "Copyright (c) 2024 Nick Frasser",
+      "components": [
+        "linkifyjs@4.3.3"
+      ]
+    },
+    {
+      "id": "A22",
+      "text": "Copyright (c) 2015 Andres Suarez <zertosh@gmail.com>",
+      "components": [
+        "loose-envify@1.4.0"
+      ]
+    },
+    {
+      "id": "A23",
+      "text": "Copyright 2011 The Lora Project Authors",
+      "components": [
+        "Lora font family (Regular + Bold TTF)@3.021"
+      ]
+    },
+    {
+      "id": "A24",
+      "text": "Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2023 as part of Feather (MIT). All other copyright (c) for Lucide are held by Lucide Contributors 2025.",
+      "components": [
+        "lucide-react@0.545.0"
+      ]
+    },
+    {
+      "id": "A25",
+      "text": "copyright doctrines of fair use, fair dealing, or other",
+      "components": [
+        "mediabunny@1.40.1"
+      ]
+    },
+    {
+      "id": "A26",
+      "text": "Copyright (c) 2026-present, Vanilagy and contributors",
+      "components": [
+        "Mediabunny@1.64.0"
+      ]
+    },
+    {
+      "id": "A27",
+      "text": "The MediaPipe Authors",
+      "components": [
+        "MediaPipe Selfie Segmentation model weights@TFLite weights + derived ONNX (no numeric version in package)"
+      ]
+    },
+    {
+      "id": "A28",
+      "text": "Copyright (c) 2024 [Motion](https://motion.dev) B.V.",
+      "components": [
+        "motion@12.38.0",
+        "motion-dom@12.38.0",
+        "motion-utils@12.36.0"
+      ]
+    },
+    {
+      "id": "A29",
+      "text": "Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)",
+      "components": [
+        "object-assign@4.1.1"
+      ]
+    },
+    {
+      "id": "A30",
+      "text": "Copyright (c) 2025 Siddharth Vaddem; Copyright (c) 2025-2026 OpenScreen contributors",
+      "components": [
+        "OpenScreen editor@2.1.2"
+      ]
+    },
+    {
+      "id": "A31",
+      "text": "Copyright (C) 2016 by Marijn Haverbeke <marijn@haverbeke.berlin> and others",
+      "components": [
+        "orderedmap@2.1.1",
+        "w3c-keyname@2.2.8"
+      ]
+    },
+    {
+      "id": "A32",
+      "text": "Copyright 2016 The Oswald Project Authors",
+      "components": [
+        "Oswald font family (Regular + Bold TTF)@4.103"
+      ]
+    },
+    {
+      "id": "A33",
+      "text": "Copyright (c) 2013-present, Facebook, Inc.",
+      "components": [
+        "prop-types@15.8.1"
+      ]
+    },
+    {
+      "id": "A34",
+      "text": "Copyright (C) 2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others",
+      "components": [
+        "prosemirror-changeset@2.4.1"
+      ]
+    },
+    {
+      "id": "A35",
+      "text": "Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others",
+      "components": [
+        "prosemirror-commands@1.7.1",
+        "prosemirror-dropcursor@1.8.3",
+        "prosemirror-gapcursor@1.4.1",
+        "prosemirror-history@1.5.0",
+        "prosemirror-inputrules@1.5.1",
+        "prosemirror-keymap@1.2.3",
+        "prosemirror-model@1.25.10",
+        "prosemirror-schema-list@1.5.1",
+        "prosemirror-state@1.4.4",
+        "prosemirror-transform@1.12.0",
+        "prosemirror-view@1.42.0"
+      ]
+    },
+    {
+      "id": "A36",
+      "text": "Copyright (C) 2015-2016 by Marijn Haverbeke <marijnh@gmail.com> and others",
+      "components": [
+        "prosemirror-tables@1.8.5"
+      ]
+    },
+    {
+      "id": "A37",
+      "text": "Copyright (c) 2018 @bokuweb",
+      "components": [
+        "re-resizable@6.11.2"
+      ]
+    },
+    {
+      "id": "A38",
+      "text": "Copyright (c) Facebook, Inc. and its affiliates.",
+      "components": [
+        "react@18.3.1",
+        "react-dom@18.3.1",
+        "react-is@17.0.2",
+        "scheduler@0.23.2"
+      ]
+    },
+    {
+      "id": "A39",
+      "text": "Copyright (c) 2014-2016 Matt Zabriskie. All rights reserved.",
+      "components": [
+        "react-draggable@4.5.0"
+      ]
+    },
+    {
+      "id": "A40",
+      "text": "Copyright 2018 kamijin_fanta <kamijin@live.jp>",
+      "components": [
+        "react-icons@5.6.0"
+      ]
+    },
+    {
+      "id": "A41",
+      "text": "Anton Korzunov <thekashey@gmail.com>",
+      "components": [
+        "react-remove-scroll-bar@2.3.8"
+      ]
+    },
+    {
+      "id": "A42",
+      "text": "Copyright (c) 2017 @bokuweb",
+      "components": [
+        "react-rnd@10.5.3"
+      ]
+    },
+    {
+      "id": "A43",
+      "text": "Copyright (c) 2026 webadderall",
+      "components": [
+        "Recordly helper code (zoom, motion smoothing, custom cursor portions)@code included in OpenScreen 2.1.2 build; no independent version"
+      ]
+    },
+    {
+      "id": "A44",
+      "text": "Copyright (C) 2016 by Marijn Haverbeke <marijn@haverbeke.berlin>",
+      "components": [
+        "rope-sequence@1.3.4"
+      ]
+    },
+    {
+      "id": "A45",
+      "text": "Copyright (c) 2023 Emil Kowalski",
+      "components": [
+        "sonner@2.0.7"
+      ]
+    },
+    {
+      "id": "A46",
+      "text": "Copyright (c) 2021 Dany Castillo",
+      "components": [
+        "tailwind-merge@3.5.0"
+      ]
+    },
+    {
+      "id": "A47",
+      "text": "Copyright © 2010-2026 three.js authors",
+      "components": [
+        "Three.js@0.186.0 (r186)"
+      ]
+    },
+    {
+      "id": "A48",
+      "text": "Copyright (c) Microsoft Corporation.",
+      "components": [
+        "tslib@2.8.1"
+      ]
+    },
+    {
+      "id": "A49",
+      "text": "Copyright (c) Meta Platforms, Inc. and affiliates.",
+      "components": [
+        "use-sync-external-store@1.6.0"
+      ]
+    },
+    {
+      "id": "A50",
+      "text": "Copyright (c) 2024 ForeverSc",
+      "components": [
+        "web-demuxer@4.0.0"
+      ]
+    },
+    {
+      "id": "A51",
+      "text": "Copyright (c) 2025 Colin McDonnell",
+      "components": [
+        "zod@4.4.3"
+      ]
+    },
+    {
+      "id": "A52",
+      "text": "Copyright (c) 2019 Paul Henschel",
+      "components": [
+        "zustand@5.0.14"
+      ]
+    }
+  ],
+  "canonicalLicenceTexts": [
+    {
+      "id": "0BSD",
+      "required": true,
+      "optionalCourtesy": false,
+      "file": "legal/licenses/0BSD.txt",
+      "bytes": 643,
+      "sha256": "e3f18c71e10d673590eb9856c1d79dd3b4b0d65404efb5e8584dbede7edd608b",
+      "source": "v3.29.0/text/0BSD.txt"
+    },
+    {
+      "id": "Apache-2.0",
+      "required": true,
+      "optionalCourtesy": false,
+      "file": "legal/licenses/Apache-2.0.txt",
+      "bytes": 10280,
+      "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff",
+      "source": "v3.29.0/text/Apache-2.0.txt"
+    },
+    {
+      "id": "ISC",
+      "required": true,
+      "optionalCourtesy": false,
+      "file": "legal/licenses/ISC.txt",
+      "bytes": 737,
+      "sha256": "521c6f0ed8e64736684f89843d16a4df6b4b7449acbcfc6ca6630a3037ca8c53",
+      "source": "v3.29.0/text/ISC.txt"
+    },
+    {
+      "id": "LGPL-2.1-or-later",
+      "required": true,
+      "optionalCourtesy": false,
+      "file": "legal/licenses/LGPL-2.1-or-later.txt",
+      "bytes": 26001,
+      "sha256": "5749785c8bdefafcb5d798270ed0a967036fe2ca63dcedade1627565dfef81d2",
+      "source": "v3.29.0/text/LGPL-2.1-or-later.txt"
+    },
+    {
+      "id": "MIT",
+      "required": true,
+      "optionalCourtesy": false,
+      "file": "legal/licenses/MIT.txt",
+      "bytes": 1078,
+      "sha256": "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5",
+      "source": "v3.29.0/text/MIT.txt"
+    },
+    {
+      "id": "MPL-2.0",
+      "required": true,
+      "optionalCourtesy": false,
+      "file": "legal/licenses/MPL-2.0.txt",
+      "bytes": 16727,
+      "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172",
+      "source": "v3.29.0/text/MPL-2.0.txt"
+    },
+    {
+      "id": "OFL-1.1",
+      "required": true,
+      "optionalCourtesy": false,
+      "file": "legal/licenses/OFL-1.1.txt",
+      "bytes": 4016,
+      "sha256": "8eea8287e5876b539670cadb82e99f9a7afddec6f6730811be1daf25d2e9bcfd",
+      "source": "v3.29.0/text/OFL-1.1.txt"
+    },
+    {
+      "id": "CC0-1.0",
+      "required": false,
+      "optionalCourtesy": true,
+      "file": "legal/licenses/CC0-1.0.txt",
+      "bytes": 7048,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "source": "v3.29.0/text/CC0-1.0.txt"
+    }
+  ],
+  "upstreamNoticeFiles": [
+    {
+      "id": "N1",
+      "file": "legal/upstream-notices/0ccbf956cffc/LICENSE",
+      "bytes": 10753,
+      "sha256": "0ccbf956cffc8dcf515809433cb5242ee67c94513d46e48c261d68d0880de406",
+      "components": [
+        "class-variance-authority@0.7.1"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/class-variance-authority/LICENSE"
+    },
+    {
+      "id": "N2",
+      "file": "legal/upstream-notices/0e4c9a9b6c71/LICENSE",
+      "bytes": 1089,
+      "sha256": "0e4c9a9b6c71019cbbea3bdc20b01223110a9035700f9c960c8fcbf78c2325ce",
+      "components": [
+        "@floating-ui/core@1.7.5",
+        "@floating-ui/dom@1.7.6",
+        "@floating-ui/react-dom@2.1.8",
+        "@floating-ui/utils@0.2.11"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/@floating-ui/core/LICENSE"
+    },
+    {
+      "id": "N3",
+      "file": "legal/upstream-notices/0e80a2d229d2/LICENSE",
+      "bytes": 1063,
+      "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138",
+      "components": [
+        "@radix-ui/primitive@1.1.3",
+        "@radix-ui/react-arrow@1.1.7",
+        "@radix-ui/react-collection@1.1.7",
+        "@radix-ui/react-compose-refs@1.1.2",
+        "@radix-ui/react-context@1.1.2",
+        "@radix-ui/react-dialog@1.1.15",
+        "@radix-ui/react-direction@1.1.1",
+        "@radix-ui/react-dismissable-layer@1.1.11",
+        "@radix-ui/react-focus-guards@1.1.3",
+        "@radix-ui/react-focus-scope@1.1.7",
+        "@radix-ui/react-id@1.1.1",
+        "@radix-ui/react-popover@1.1.15",
+        "@radix-ui/react-popper@1.2.8",
+        "@radix-ui/react-portal@1.1.9",
+        "@radix-ui/react-presence@1.1.5",
+        "@radix-ui/react-primitive@2.1.3",
+        "@radix-ui/react-roving-focus@1.1.11",
+        "@radix-ui/react-slot@1.2.4",
+        "@radix-ui/react-tabs@1.1.13",
+        "@radix-ui/react-tooltip@1.2.8",
+        "@radix-ui/react-use-callback-ref@1.1.1",
+        "@radix-ui/react-use-controllable-state@1.2.2",
+        "@radix-ui/react-use-effect-event@0.0.2",
+        "@radix-ui/react-use-escape-keydown@1.1.1",
+        "@radix-ui/react-use-layout-effect@1.1.1",
+        "@radix-ui/react-use-rect@1.1.1",
+        "@radix-ui/react-use-size@1.1.1",
+        "@radix-ui/react-visually-hidden@1.2.3",
+        "@radix-ui/rect@1.1.1"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/@radix-ui/primitive/LICENSE"
+    },
+    {
+      "id": "N4",
+      "file": "legal/upstream-notices/0fd731a904b7/Oswald-OFL.txt",
+      "bytes": 4483,
+      "sha256": "0fd731a904b729a4e02eaf5e8ebd06783edd9abe400e8882760160230675b652",
+      "components": [
+        "Oswald font family (Regular + Bold TTF)@4.103"
+      ],
+      "sourcePath": "addins/jm-video/ui/openscreen/fonts/Oswald-OFL.txt"
+    },
+    {
+      "id": "N5",
+      "file": "legal/upstream-notices/117da2af0d4c/LICENSE",
+      "bytes": 1106,
+      "sha256": "117da2af0d4ce0fe1c8e19b5cff9dcd806adf973d328d27b11d4448c4ff24f76",
+      "components": [
+        "@babel/runtime@7.29.2"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/@babel/runtime/LICENSE"
+    },
+    {
+      "id": "N6",
+      "file": "legal/upstream-notices/1bf0dc3f7727/LICENSE.md",
+      "bytes": 1100,
+      "sha256": "1bf0dc3f7727723e5a032ed12164a47cf92c05204cb1a3485f123c24e2833ed1",
+      "components": [
+        "motion-dom@12.38.0",
+        "motion-utils@12.36.0",
+        "motion@12.38.0"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/motion/LICENSE.md"
+    },
+    {
+      "id": "N7",
+      "file": "legal/upstream-notices/20c17d8b8c48/LICENSE",
+      "bytes": 26526,
+      "sha256": "20c17d8b8c48a600800dfd14f95d5cb9ff47066a9641ddeab48dc54aec96e331",
+      "components": [
+        "FFmpeg (web-demuxer WASM subcomponent)@submodule commit e38092ef9395d7049f871ef4d5411eb410e283e0 (FFmpeg, 2023-12-30 commit)"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/upstream/web-demuxer-4.0.0-source/lib/LICENSE"
+    },
+    {
+      "id": "N8",
+      "file": "legal/upstream-notices/210b19e54313/LICENSE.txt",
+      "bytes": 655,
+      "sha256": "210b19e543130388c68654b7497e967119ce17145f66ab7d85688fbd70f08751",
+      "components": [
+        "tslib@2.8.1"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/tslib/LICENSE.txt"
+    },
+    {
+      "id": "N9",
+      "file": "legal/upstream-notices/2213d91c6062/LICENSE",
+      "bytes": 1103,
+      "sha256": "2213d91c606205c71eb051a199478cdc2adde945893404d7f1421436dd6d5cc1",
+      "components": [
+        "js-tokens@4.0.0"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/js-tokens/LICENSE"
+    },
+    {
+      "id": "N10",
+      "file": "legal/upstream-notices/269e0b40b484/LICENSE",
+      "bytes": 1143,
+      "sha256": "269e0b40b48448c233e259ddbe14bc3ee501738d42ec4a0b4b34adeb3e23e795",
+      "components": [
+        "OpenScreen editor@2.1.2",
+        "Recordly helper code (zoom, motion smoothing, custom cursor portions)@code included in OpenScreen 2.1.2 build; no independent version"
+      ],
+      "sourcePath": "addins/jm-video/ui/openscreen/LICENSE"
+    },
+    {
+      "id": "N11",
+      "file": "legal/upstream-notices/2c304a149a47/LICENSE",
+      "bytes": 1066,
+      "sha256": "2c304a149a47f4d044945dafed1f71e95204ed1b084513d89ebc680ac50acfd5",
+      "components": [
+        "web-demuxer@4.0.0"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/web-demuxer/LICENSE"
+    },
+    {
+      "id": "N12",
+      "file": "legal/upstream-notices/30f0cfddf483/LICENSE",
+      "bytes": 1071,
+      "sha256": "30f0cfddf483d1128e3610205020f2041a6c5e837aa999e0aa82e5576187d4a9",
+      "components": [
+        "aria-hidden@1.2.6",
+        "react-remove-scroll@2.7.2",
+        "react-style-singleton@2.2.3",
+        "use-callback-ref@1.3.3",
+        "use-sidecar@1.1.3"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/aria-hidden/LICENSE"
+    },
+    {
+      "id": "N13",
+      "file": "legal/upstream-notices/32313800857c/LICENSE",
+      "bytes": 1074,
+      "sha256": "32313800857cae0018a1c233717ead61a1ab70788b99da7bed2d37d125494ec8",
+      "components": [
+        "@fix-webm-duration/fix@1.0.1",
+        "@fix-webm-duration/parser@1.0.1"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/upstream/recovered-licenses/fix-webm-duration__fix@1.0.1/LICENSE"
+    },
+    {
+      "id": "N14",
+      "file": "legal/upstream-notices/3c57143f22da/LICENSE",
+      "bytes": 2004,
+      "sha256": "3c57143f22dac950efebf84002e360bba5458c7b90fe583b0667aaaef1a7256e",
+      "components": [
+        "lucide-react@0.545.0"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/lucide-react/LICENSE"
+    },
+    {
+      "id": "N15",
+      "file": "legal/upstream-notices/3f1189b28e38/LICENSE",
+      "bytes": 1072,
+      "sha256": "3f1189b28e3866e0d979968d466b78f813f76827cfdca1fbb124cc0a5c8841f8",
+      "components": [
+        "zod@4.4.3"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/zod/LICENSE"
+    },
+    {
+      "id": "N16",
+      "file": "legal/upstream-notices/3f3d9e0024b1/LICENSE",
+      "bytes": 16726,
+      "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04",
+      "components": [
+        "mediabunny@1.40.1"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/mediabunny/LICENSE"
+    },
+    {
+      "id": "N17",
+      "file": "legal/upstream-notices/4eb7543b08d9/LICENSE",
+      "bytes": 1100,
+      "sha256": "4eb7543b08d955a6d23fcc224601d43ff566e775be918805e26210d7f6eb4893",
+      "components": [
+        "loose-envify@1.4.0"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/loose-envify/LICENSE"
+    },
+    {
+      "id": "N18",
+      "file": "legal/upstream-notices/52412d7bc7ce/LICENSE",
+      "bytes": 1086,
+      "sha256": "52412d7bc7ce4157ea628bbaacb8829e0a9cb3c58f57f99176126bc8cf2bfc85",
+      "components": [
+        "react-dom@18.3.1",
+        "react-is@17.0.2",
+        "react@18.3.1",
+        "scheduler@0.23.2"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/react/LICENSE"
+    },
+    {
+      "id": "N19",
+      "file": "legal/upstream-notices/530424aebdd0/LICENSE",
+      "bytes": 1089,
+      "sha256": "530424aebdd0e73f53238d1f89df250057bc8d8ce090cf5954197fadce5bf226",
+      "components": [
+        "rope-sequence@1.3.4"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/rope-sequence/LICENSE"
+    },
+    {
+      "id": "N20",
+      "file": "legal/upstream-notices/54b32293ea56/LICENSE",
+      "bytes": 1068,
+      "sha256": "54b32293ea560d22cd9b62af9b2cda1a030d910a48c6601d227c5ff2338d95f8",
+      "components": [
+        "detect-node-es@1.1.0"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/detect-node-es/LICENSE"
+    },
+    {
+      "id": "N21",
+      "file": "legal/upstream-notices/54c64a398262/Lora-OFL.txt",
+      "bytes": 4516,
+      "sha256": "54c64a3982620e6d411a36d492f9c56021b71b84b0a118f23635de15c115bfa5",
+      "components": [
+        "Lora font family (Regular + Bold TTF)@3.021"
+      ],
+      "sourcePath": "addins/jm-video/ui/openscreen/fonts/Lora-OFL.txt"
+    },
+    {
+      "id": "N22",
+      "file": "legal/upstream-notices/58e6f3677452/LICENSE",
+      "bytes": 1056,
+      "sha256": "58e6f3677452cca096ce5328ebf7de37a1406bbeeb2f263c1b2ededc8c7d0228",
+      "components": [
+        "linkifyjs@4.3.3"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/linkifyjs/LICENSE"
+    },
+    {
+      "id": "N23",
+      "file": "legal/upstream-notices/5d5dad814752/LICENSE",
+      "bytes": 1102,
+      "sha256": "5d5dad8147523d59bc15cca838ae0bdaae7075230ec49132c551a1d18e7b3412",
+      "components": [
+        "Three.js@0.186.0 (r186)"
+      ],
+      "sourcePath": "addins/jm-video/ui/desktop/vendor/three/LICENSE"
+    },
+    {
+      "id": "N24",
+      "file": "legal/upstream-notices/5ff46083b885/LICENSE.md",
+      "bytes": 1078,
+      "sha256": "5ff46083b88563822b0560dd6221ab89d2f74bc97a52d4c97a75020fd62c6f32",
+      "components": [
+        "framer-motion@12.38.0"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/framer-motion/LICENSE.md"
+    },
+    {
+      "id": "N25",
+      "file": "legal/upstream-notices/6691c39fa65e/README.md",
+      "bytes": 2535,
+      "sha256": "6691c39fa65e777a2631405225dcde4a70d4b328aae64e83cdd35419803696cc",
+      "components": [
+        "MediaPipe Selfie Segmentation model weights@TFLite weights + derived ONNX (no numeric version in package)"
+      ],
+      "sourcePath": "addins/jm-video/ui/openscreen/mediapipe/selfie_segmentation/README.md"
+    },
+    {
+      "id": "N26",
+      "file": "legal/upstream-notices/6be75733f5ff/Caveat-OFL.txt",
+      "bytes": 4478,
+      "sha256": "6be75733f5ff1e7eb72f147f489db88752c890c9c70292be8e2460d7ef77f5bb",
+      "components": [
+        "Caveat font family (Regular + Bold TTF)@2.000"
+      ],
+      "sourcePath": "addins/jm-video/ui/openscreen/fonts/Caveat-OFL.txt"
+    },
+    {
+      "id": "N27",
+      "file": "legal/upstream-notices/6de5c13fa4cb/LICENSE",
+      "bytes": 1111,
+      "sha256": "6de5c13fa4cb2cef3d111d6f43ef4958aa1b9ea3f6f623200dfe1300a8e1d3d4",
+      "components": [
+        "react-draggable@4.5.0"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/react-draggable/LICENSE"
+    },
+    {
+      "id": "N28",
+      "file": "legal/upstream-notices/6fb9754611c2/license",
+      "bytes": 1119,
+      "sha256": "6fb9754611c20f6649f68805e8c990e83261f29316e29de9e6cedae607b8634c",
+      "components": [
+        "object-assign@4.1.1"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/object-assign/license"
+    },
+    {
+      "id": "N29",
+      "file": "legal/upstream-notices/7543dfe82fa6/LICENSE",
+      "bytes": 1100,
+      "sha256": "7543dfe82fa61d5bb2478c78cbd9dfb2cbd500b6ac2893b24ed925773b67fb70",
+      "components": [
+        "prosemirror-changeset@2.4.1"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/prosemirror-changeset/LICENSE"
+    },
+    {
+      "id": "N30",
+      "file": "legal/upstream-notices/7e6b2818edbd/IBMPlexMono-OFL.txt",
+      "bytes": 4456,
+      "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+      "components": [
+        "IBM Plex Mono font family (Regular + Bold TTF)@2.3"
+      ],
+      "sourcePath": "addins/jm-video/ui/openscreen/fonts/IBMPlexMono-OFL.txt"
+    },
+    {
+      "id": "N31",
+      "file": "legal/upstream-notices/869c30f368eb/LICENSE",
+      "bytes": 1100,
+      "sha256": "869c30f368eb08735e779027b9f4bc9fea2f39624351856aebe42741f0bc0884",
+      "components": [
+        "orderedmap@2.1.1",
+        "w3c-keyname@2.2.8"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/orderedmap/LICENSE"
+    },
+    {
+      "id": "N32",
+      "file": "legal/upstream-notices/9221c2f93615/LICENSE",
+      "bytes": 17099,
+      "sha256": "9221c2f936159b8446d329249fb4c0f25be510f447383a0f13336ac7985668a3",
+      "components": [
+        "Mediabunny@1.64.0"
+      ],
+      "sourcePath": "addins/jm-video/ui/desktop/vendor/mediabunny/LICENSE"
+    },
+    {
+      "id": "N33",
+      "file": "legal/upstream-notices/9a9edad7baae/license",
+      "bytes": 1104,
+      "sha256": "9a9edad7baae52622bddf3c15b2ef8a33d2c89f2d25408ad13e8a7481c6b0c97",
+      "components": [
+        "clsx@2.1.1"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/clsx/license"
+    },
+    {
+      "id": "N34",
+      "file": "legal/upstream-notices/a0c1e5484fb4/LICENSE",
+      "bytes": 4807,
+      "sha256": "a0c1e5484fb4c79e2a683834253864e640e1ca57cb57b807bd5bddb72bbbf74f",
+      "components": [
+        "react-icons@5.6.0"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/react-icons/LICENSE"
+    },
+    {
+      "id": "N35",
+      "file": "legal/upstream-notices/a79aae0c0f21/LICENSE",
+      "bytes": 1093,
+      "sha256": "a79aae0c0f21990d9d963bb3c5a79cdcea9a46f8523ba55c58d7fe776b6ebc84",
+      "components": [
+        "react-remove-scroll-bar@2.3.8"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/upstream/recovered-licenses/react-remove-scroll-bar@2.3.8/LICENSE"
+    },
+    {
+      "id": "N36",
+      "file": "legal/upstream-notices/acf3b087b348/LICENSE",
+      "bytes": 1071,
+      "sha256": "acf3b087b348d2f2e731b9d4131af185aad694c1204ce14a46909483fd42da05",
+      "components": [
+        "get-nonce@1.0.1"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/get-nonce/LICENSE"
+    },
+    {
+      "id": "N37",
+      "file": "legal/upstream-notices/b3195af0fb14/Inter-OFL.txt",
+      "bytes": 4472,
+      "sha256": "b3195af0fb14368d1b3b10fb9d3fe503b7163ea083859d2ee553bc74da07c320",
+      "components": [
+        "Inter font family (Regular + Bold TTF)@4.1"
+      ],
+      "sourcePath": "addins/jm-video/ui/openscreen/fonts/Inter-OFL.txt"
+    },
+    {
+      "id": "N38",
+      "file": "legal/upstream-notices/b983dad80c5e/LICENSE",
+      "bytes": 1074,
+      "sha256": "b983dad80c5eb46d354f4093f71b71b98c6366b97021fd0b193b3d987fd68bf7",
+      "components": [
+        "react-rnd@10.5.3"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/react-rnd/LICENSE"
+    },
+    {
+      "id": "N39",
+      "file": "legal/upstream-notices/c0af1c3e74a8/LICENSE",
+      "bytes": 1069,
+      "sha256": "c0af1c3e74a891b408dc4365897482cc8c284365808e3837c56ea3c337ed7a2c",
+      "components": [
+        "fast-equals@5.4.0"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/fast-equals/LICENSE"
+    },
+    {
+      "id": "N40",
+      "file": "legal/upstream-notices/c1e6e2665635/LICENSE",
+      "bytes": 1070,
+      "sha256": "c1e6e266563517467b1bf874817d23e426f3149252bd7d42758cd697514b8417",
+      "components": [
+        "zustand@5.0.14"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/zustand/LICENSE"
+    },
+    {
+      "id": "N41",
+      "file": "legal/upstream-notices/c83b2035d5a4/LICENSE",
+      "bytes": 1074,
+      "sha256": "c83b2035d5a4740f8739869a994acc24559e2946219b15091922b52e7b2a7287",
+      "components": [
+        "i18next@23.16.8"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/i18next/LICENSE"
+    },
+    {
+      "id": "N42",
+      "file": "legal/upstream-notices/c96e5ecb55ac/LICENSE.md",
+      "bytes": 1069,
+      "sha256": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9",
+      "components": [
+        "@tiptap/core@3.27.3",
+        "@tiptap/extension-blockquote@3.27.3",
+        "@tiptap/extension-bold@3.27.3",
+        "@tiptap/extension-bubble-menu@3.27.3",
+        "@tiptap/extension-bullet-list@3.27.3",
+        "@tiptap/extension-code-block@3.27.3",
+        "@tiptap/extension-code@3.27.3",
+        "@tiptap/extension-document@3.27.3",
+        "@tiptap/extension-dropcursor@3.27.3",
+        "@tiptap/extension-floating-menu@3.27.3",
+        "@tiptap/extension-gapcursor@3.27.3",
+        "@tiptap/extension-hard-break@3.27.3",
+        "@tiptap/extension-heading@3.27.3",
+        "@tiptap/extension-horizontal-rule@3.27.3",
+        "@tiptap/extension-italic@3.27.3",
+        "@tiptap/extension-link@3.27.3",
+        "@tiptap/extension-list-item@3.27.3",
+        "@tiptap/extension-list-keymap@3.27.3",
+        "@tiptap/extension-list@3.27.3",
+        "@tiptap/extension-ordered-list@3.27.3",
+        "@tiptap/extension-paragraph@3.27.3",
+        "@tiptap/extension-strike@3.27.3",
+        "@tiptap/extension-text@3.27.3",
+        "@tiptap/extension-underline@3.27.3",
+        "@tiptap/extensions@3.27.3",
+        "@tiptap/pm@3.27.3",
+        "@tiptap/react@3.27.3",
+        "@tiptap/starter-kit@3.27.3"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/@tiptap/core/LICENSE.md"
+    },
+    {
+      "id": "N43",
+      "file": "legal/upstream-notices/ccff072c393e/LICENSE",
+      "bytes": 1075,
+      "sha256": "ccff072c393e25ef1466f6206e87eba6dfab128cab2697b7d247767cea506658",
+      "components": [
+        "re-resizable@6.11.2"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/re-resizable/LICENSE"
+    },
+    {
+      "id": "N44",
+      "file": "legal/upstream-notices/d1d2046ebbe6/LICENSE",
+      "bytes": 1099,
+      "sha256": "d1d2046ebbe6362f9ad8fd4d62e9074f2553f289c0e1de895a650f10ba5f4239",
+      "components": [
+        "prosemirror-tables@1.8.5"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/prosemirror-tables/LICENSE"
+    },
+    {
+      "id": "N45",
+      "file": "legal/upstream-notices/d4c70c7ce38c/LICENSE.md",
+      "bytes": 1070,
+      "sha256": "d4c70c7ce38cea8778f0aed3fc0bef0a9dbd27f13bd8b6773cbd6d37941971e5",
+      "components": [
+        "tailwind-merge@3.5.0"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/tailwind-merge/LICENSE.md"
+    },
+    {
+      "id": "N46",
+      "file": "legal/upstream-notices/da6d3703ed11/LICENSE",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "components": [
+        "use-sync-external-store@1.6.0"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/use-sync-external-store/LICENSE"
+    },
+    {
+      "id": "N47",
+      "file": "legal/upstream-notices/da9201378c36/LICENSE.md",
+      "bytes": 1070,
+      "sha256": "da9201378c36ffd81f51ad0b305f3f0981e90bc558789210ad65d1161eec3b7d",
+      "components": [
+        "sonner@2.0.7"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/sonner/LICENSE.md"
+    },
+    {
+      "id": "N48",
+      "file": "legal/upstream-notices/ef0b452ced63/LICENSE",
+      "bytes": 1105,
+      "sha256": "ef0b452ced6304db2ce78ca66de1fc7b97bab05bc1750c95df359ed3fe1d65c8",
+      "components": [
+        "prosemirror-commands@1.7.1",
+        "prosemirror-dropcursor@1.8.3",
+        "prosemirror-gapcursor@1.4.1",
+        "prosemirror-history@1.5.0",
+        "prosemirror-inputrules@1.5.1",
+        "prosemirror-keymap@1.2.3",
+        "prosemirror-model@1.25.10",
+        "prosemirror-schema-list@1.5.1",
+        "prosemirror-state@1.4.4",
+        "prosemirror-transform@1.12.0",
+        "prosemirror-view@1.42.0"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/prosemirror-commands/LICENSE"
+    },
+    {
+      "id": "N49",
+      "file": "legal/upstream-notices/f657f99d3fb9/LICENSE",
+      "bytes": 1080,
+      "sha256": "f657f99d3fb9647db92628e96007aabb46e5f04f33e49999075aab8e250ca7ce",
+      "components": [
+        "prop-types@15.8.1"
+      ],
+      "sourcePath": "video-studio/editor/node_modules/prop-types/LICENSE"
+    },
+    {
+      "id": "N50",
+      "file": "legal/upstream-notices/fd1f049b3bb5/LICENSE",
+      "bytes": 1060,
+      "sha256": "fd1f049b3bb5cbaf5143516b72dbc6805cd30cca0cda94edb37160e37662fd17",
+      "components": [
+        "@uiw/color-convert@2.10.1",
+        "@uiw/react-color-alpha@2.9.6",
+        "@uiw/react-color-colorful@2.9.6",
+        "@uiw/react-color-hue@2.9.6",
+        "@uiw/react-color-saturation@2.9.6",
+        "@uiw/react-drag-event-interactive@2.9.6"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/upstream/recovered-licenses/uiw__color-convert@2.10.1/LICENSE"
+    }
+  ],
+  "compoundNoticePacks": [
+    {
+      "name": "MediaPipe Selfie Segmentation model card README",
+      "files": [
+        {
+          "id": "N25",
+          "file": "legal/upstream-notices/6691c39fa65e/README.md",
+          "bytes": 2535,
+          "sha256": "6691c39fa65e777a2631405225dcde4a70d4b328aae64e83cdd35419803696cc"
+        }
+      ],
+      "bytes": 2535
+    }
+  ],
+  "sourceUnits": [
+    {
+      "id": "mediabunny-1.40.1",
+      "component": "Mediabunny 1.40.1 — MPL-covered source files",
+      "licence": "MPL-2.0 (file-level source)",
+      "asset": "mediabunny-1.40.1-source.tar.gz",
+      "tag": "src-mediabunny-1.40.1-r1",
+      "url": "https://github.com/rolewest/jm-licenses/releases/download/src-mediabunny-1.40.1-r1/mediabunny-1.40.1-source.tar.gz",
+      "bytes": 52482953,
+      "sha256": "cdcb3efb3725560afc1c4334c0c5e5e732bc4e28ec3b86e396105077faa9ebc5",
+      "note": "Upstream commit d51903edfebe9c007c6027c6943c0f60075de801; asset is the unmodified GitHub source archive at that commit, with per-file SHA-256 inventory and the published npm tarball retained in the kit. Compiled into ui/openscreen/assets/video-processing-C8vma9QV.js; no JM modification to Mediabunny files. No relinking required."
+    },
+    {
+      "id": "mediabunny-1.64.0",
+      "component": "Mediabunny 1.64.0 — MPL-covered source files",
+      "licence": "MPL-2.0 (file-level source)",
+      "asset": "mediabunny-1.64.0-source.tar.gz",
+      "tag": "src-mediabunny-1.64.0-r1",
+      "url": "https://github.com/rolewest/jm-licenses/releases/download/src-mediabunny-1.64.0-r1/mediabunny-1.64.0-source.tar.gz",
+      "bytes": 67776435,
+      "sha256": "4399700b4410537b794314fcd4765b5d58ecf4d133463d96b2096a5792612d19",
+      "note": "Upstream commit 49659046dfe8168b95386a6d41b531721ae53611; asset is the unmodified GitHub source archive at that commit, with per-file SHA-256 inventory and the published npm tarball retained in the kit. Vendored at ui/desktop/vendor/mediabunny/mediabunny.mjs (line-ending normalization only); no JM modification to Mediabunny files. No relinking required."
+    },
+    {
+      "id": "web-demuxer-wasm",
+      "component": "web-demuxer 4.0.0 + FFmpeg e38092ef9395d7049f871ef4d5411eb410e283e0 (WASM)",
+      "licence": "MIT (web-demuxer) + LGPL-2.1-or-later (FFmpeg inside WASM)",
+      "asset": "web-demuxer-4.0.0-ffmpeg-e38092ef-kit.tar.xz",
+      "tag": "src-web-demuxer-4.0.0-r1",
+      "url": "https://github.com/rolewest/jm-licenses/releases/download/src-web-demuxer-4.0.0-r1/web-demuxer-4.0.0-ffmpeg-e38092ef-kit.tar.xz",
+      "bytes": 25448228,
+      "sha256": "75319bec79fc8873f68de36efdd0660eb8f4ea46af974290591df0aeb7ff2196",
+      "note": "Wrapper source at the npm 4.0.0 gitHead commit 005fbf4f286296c53f031ce8b54030d0a20a8744 (its package.json says 3.0.3; the release anomaly is recorded in the kit), exact FFmpeg source at commit e38092ef9395d7049f871ef4d5411eb410e283e0 (RELEASE 6.1.1), upstream Makefile and compose.yaml pinning Emscripten 3.1.60, MIT and LGPL-2.1-or-later notices, build/relink scripts and replacement instructions. ui/openscreen/wasm/web-demuxer.wasm stays a separate replaceable file and can be substituted without rebuilding JM."
+    }
+  ],
+  "files": {
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/ATTRIBUTION.json": {
+      "bytes": 99437,
+      "sha256": "17f4c37e60d0b7ed0b4fa426edae261040f5efd82cd1cf9242f0e415a169c367"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/SOURCE-OFFERS.md": {
+      "bytes": 4681,
+      "sha256": "1207557ec0f933123e6e5c9a623f972fa953c0beff1e522493f00d639ae76459"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/THIRD-PARTY-LICENSES.txt": {
+      "bytes": 233445,
+      "sha256": "5ec644d861d0312ab1f1983ee1affab2880fe0710b363a0db777494987272af2"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/THIRD-PARTY-NOTICES.md": {
+      "bytes": 30488,
+      "sha256": "9cd948c6631e2d706c084f82bf0f07f7dceddc85d58a20db033ac782b5e8faaf"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/licenses/0BSD.txt": {
+      "bytes": 643,
+      "sha256": "e3f18c71e10d673590eb9856c1d79dd3b4b0d65404efb5e8584dbede7edd608b"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/licenses/Apache-2.0.txt": {
+      "bytes": 10280,
+      "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/licenses/CC0-1.0.txt": {
+      "bytes": 7048,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/licenses/ISC.txt": {
+      "bytes": 737,
+      "sha256": "521c6f0ed8e64736684f89843d16a4df6b4b7449acbcfc6ca6630a3037ca8c53"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/licenses/LGPL-2.1-or-later.txt": {
+      "bytes": 26001,
+      "sha256": "5749785c8bdefafcb5d798270ed0a967036fe2ca63dcedade1627565dfef81d2"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/licenses/MIT.txt": {
+      "bytes": 1078,
+      "sha256": "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/licenses/MPL-2.0.txt": {
+      "bytes": 16727,
+      "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/licenses/OFL-1.1.txt": {
+      "bytes": 4016,
+      "sha256": "8eea8287e5876b539670cadb82e99f9a7afddec6f6730811be1daf25d2e9bcfd"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/0ccbf956cffc/LICENSE": {
+      "bytes": 10753,
+      "sha256": "0ccbf956cffc8dcf515809433cb5242ee67c94513d46e48c261d68d0880de406"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/0e4c9a9b6c71/LICENSE": {
+      "bytes": 1089,
+      "sha256": "0e4c9a9b6c71019cbbea3bdc20b01223110a9035700f9c960c8fcbf78c2325ce"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/0e80a2d229d2/LICENSE": {
+      "bytes": 1063,
+      "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/0fd731a904b7/Oswald-OFL.txt": {
+      "bytes": 4483,
+      "sha256": "0fd731a904b729a4e02eaf5e8ebd06783edd9abe400e8882760160230675b652"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/117da2af0d4c/LICENSE": {
+      "bytes": 1106,
+      "sha256": "117da2af0d4ce0fe1c8e19b5cff9dcd806adf973d328d27b11d4448c4ff24f76"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/1bf0dc3f7727/LICENSE.md": {
+      "bytes": 1100,
+      "sha256": "1bf0dc3f7727723e5a032ed12164a47cf92c05204cb1a3485f123c24e2833ed1"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/20c17d8b8c48/LICENSE": {
+      "bytes": 26526,
+      "sha256": "20c17d8b8c48a600800dfd14f95d5cb9ff47066a9641ddeab48dc54aec96e331"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/210b19e54313/LICENSE.txt": {
+      "bytes": 655,
+      "sha256": "210b19e543130388c68654b7497e967119ce17145f66ab7d85688fbd70f08751"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/2213d91c6062/LICENSE": {
+      "bytes": 1103,
+      "sha256": "2213d91c606205c71eb051a199478cdc2adde945893404d7f1421436dd6d5cc1"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/269e0b40b484/LICENSE": {
+      "bytes": 1143,
+      "sha256": "269e0b40b48448c233e259ddbe14bc3ee501738d42ec4a0b4b34adeb3e23e795"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/2c304a149a47/LICENSE": {
+      "bytes": 1066,
+      "sha256": "2c304a149a47f4d044945dafed1f71e95204ed1b084513d89ebc680ac50acfd5"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/30f0cfddf483/LICENSE": {
+      "bytes": 1071,
+      "sha256": "30f0cfddf483d1128e3610205020f2041a6c5e837aa999e0aa82e5576187d4a9"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/32313800857c/LICENSE": {
+      "bytes": 1074,
+      "sha256": "32313800857cae0018a1c233717ead61a1ab70788b99da7bed2d37d125494ec8"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/3c57143f22da/LICENSE": {
+      "bytes": 2004,
+      "sha256": "3c57143f22dac950efebf84002e360bba5458c7b90fe583b0667aaaef1a7256e"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/3f1189b28e38/LICENSE": {
+      "bytes": 1072,
+      "sha256": "3f1189b28e3866e0d979968d466b78f813f76827cfdca1fbb124cc0a5c8841f8"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/3f3d9e0024b1/LICENSE": {
+      "bytes": 16726,
+      "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/4eb7543b08d9/LICENSE": {
+      "bytes": 1100,
+      "sha256": "4eb7543b08d955a6d23fcc224601d43ff566e775be918805e26210d7f6eb4893"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/52412d7bc7ce/LICENSE": {
+      "bytes": 1086,
+      "sha256": "52412d7bc7ce4157ea628bbaacb8829e0a9cb3c58f57f99176126bc8cf2bfc85"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/530424aebdd0/LICENSE": {
+      "bytes": 1089,
+      "sha256": "530424aebdd0e73f53238d1f89df250057bc8d8ce090cf5954197fadce5bf226"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/54b32293ea56/LICENSE": {
+      "bytes": 1068,
+      "sha256": "54b32293ea560d22cd9b62af9b2cda1a030d910a48c6601d227c5ff2338d95f8"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/54c64a398262/Lora-OFL.txt": {
+      "bytes": 4516,
+      "sha256": "54c64a3982620e6d411a36d492f9c56021b71b84b0a118f23635de15c115bfa5"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/58e6f3677452/LICENSE": {
+      "bytes": 1056,
+      "sha256": "58e6f3677452cca096ce5328ebf7de37a1406bbeeb2f263c1b2ededc8c7d0228"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/5d5dad814752/LICENSE": {
+      "bytes": 1102,
+      "sha256": "5d5dad8147523d59bc15cca838ae0bdaae7075230ec49132c551a1d18e7b3412"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/5ff46083b885/LICENSE.md": {
+      "bytes": 1078,
+      "sha256": "5ff46083b88563822b0560dd6221ab89d2f74bc97a52d4c97a75020fd62c6f32"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/6691c39fa65e/README.md": {
+      "bytes": 2535,
+      "sha256": "6691c39fa65e777a2631405225dcde4a70d4b328aae64e83cdd35419803696cc"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/6be75733f5ff/Caveat-OFL.txt": {
+      "bytes": 4478,
+      "sha256": "6be75733f5ff1e7eb72f147f489db88752c890c9c70292be8e2460d7ef77f5bb"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/6de5c13fa4cb/LICENSE": {
+      "bytes": 1111,
+      "sha256": "6de5c13fa4cb2cef3d111d6f43ef4958aa1b9ea3f6f623200dfe1300a8e1d3d4"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/6fb9754611c2/license": {
+      "bytes": 1119,
+      "sha256": "6fb9754611c20f6649f68805e8c990e83261f29316e29de9e6cedae607b8634c"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/7543dfe82fa6/LICENSE": {
+      "bytes": 1100,
+      "sha256": "7543dfe82fa61d5bb2478c78cbd9dfb2cbd500b6ac2893b24ed925773b67fb70"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/7e6b2818edbd/IBMPlexMono-OFL.txt": {
+      "bytes": 4456,
+      "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/869c30f368eb/LICENSE": {
+      "bytes": 1100,
+      "sha256": "869c30f368eb08735e779027b9f4bc9fea2f39624351856aebe42741f0bc0884"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/9221c2f93615/LICENSE": {
+      "bytes": 17099,
+      "sha256": "9221c2f936159b8446d329249fb4c0f25be510f447383a0f13336ac7985668a3"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/9a9edad7baae/license": {
+      "bytes": 1104,
+      "sha256": "9a9edad7baae52622bddf3c15b2ef8a33d2c89f2d25408ad13e8a7481c6b0c97"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/a0c1e5484fb4/LICENSE": {
+      "bytes": 4807,
+      "sha256": "a0c1e5484fb4c79e2a683834253864e640e1ca57cb57b807bd5bddb72bbbf74f"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/a79aae0c0f21/LICENSE": {
+      "bytes": 1093,
+      "sha256": "a79aae0c0f21990d9d963bb3c5a79cdcea9a46f8523ba55c58d7fe776b6ebc84"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/acf3b087b348/LICENSE": {
+      "bytes": 1071,
+      "sha256": "acf3b087b348d2f2e731b9d4131af185aad694c1204ce14a46909483fd42da05"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/b3195af0fb14/Inter-OFL.txt": {
+      "bytes": 4472,
+      "sha256": "b3195af0fb14368d1b3b10fb9d3fe503b7163ea083859d2ee553bc74da07c320"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/b983dad80c5e/LICENSE": {
+      "bytes": 1074,
+      "sha256": "b983dad80c5eb46d354f4093f71b71b98c6366b97021fd0b193b3d987fd68bf7"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/c0af1c3e74a8/LICENSE": {
+      "bytes": 1069,
+      "sha256": "c0af1c3e74a891b408dc4365897482cc8c284365808e3837c56ea3c337ed7a2c"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/c1e6e2665635/LICENSE": {
+      "bytes": 1070,
+      "sha256": "c1e6e266563517467b1bf874817d23e426f3149252bd7d42758cd697514b8417"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/c83b2035d5a4/LICENSE": {
+      "bytes": 1074,
+      "sha256": "c83b2035d5a4740f8739869a994acc24559e2946219b15091922b52e7b2a7287"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/c96e5ecb55ac/LICENSE.md": {
+      "bytes": 1069,
+      "sha256": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/ccff072c393e/LICENSE": {
+      "bytes": 1075,
+      "sha256": "ccff072c393e25ef1466f6206e87eba6dfab128cab2697b7d247767cea506658"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/d1d2046ebbe6/LICENSE": {
+      "bytes": 1099,
+      "sha256": "d1d2046ebbe6362f9ad8fd4d62e9074f2553f289c0e1de895a650f10ba5f4239"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/d4c70c7ce38c/LICENSE.md": {
+      "bytes": 1070,
+      "sha256": "d4c70c7ce38cea8778f0aed3fc0bef0a9dbd27f13bd8b6773cbd6d37941971e5"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/da6d3703ed11/LICENSE": {
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/da9201378c36/LICENSE.md": {
+      "bytes": 1070,
+      "sha256": "da9201378c36ffd81f51ad0b305f3f0981e90bc558789210ad65d1161eec3b7d"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/ef0b452ced63/LICENSE": {
+      "bytes": 1105,
+      "sha256": "ef0b452ced6304db2ce78ca66de1fc7b97bab05bc1750c95df359ed3fe1d65c8"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/f657f99d3fb9/LICENSE": {
+      "bytes": 1080,
+      "sha256": "f657f99d3fb9647db92628e96007aabb46e5f04f33e49999075aab8e250ca7ce"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-video/legal/upstream-notices/fd1f049b3bb5/LICENSE": {
+      "bytes": 1060,
+      "sha256": "fd1f049b3bb5cbaf5143516b72dbc6805cd30cca0cda94edb37160e37662fd17"
+    }
+  }
+}

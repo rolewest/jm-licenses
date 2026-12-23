@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-23T07:06:09.795Z",
+  "repository": "https://github.com/rolewest/jm-licenses",
+  "tag": "jm-stripe-invoice-1.0.0",
+  "legalBundles": [
+    {
+      "distId": "jm-stripe-invoice",
+      "name": "legal-jm-stripe-invoice-jm-stripe-invoice-1.0.0.tar.gz",
+      "bytes": 2119,
+      "sha256": "a0d94dd20aa230fa5dbc8ede39cda3cb57168e986abb22256342983e16e0cb1f",
+      "bundleBytes": 5380,
+      "bundleFiles": 4
+    }
+  ],
+  "sourceUnits": []
+}

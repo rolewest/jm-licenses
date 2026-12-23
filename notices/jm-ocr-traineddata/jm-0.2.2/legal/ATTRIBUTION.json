@@ -1,0 +1,116 @@
+{
+  "schema": 2,
+  "generatedAt": "2026-12-23T07:06:08.779Z",
+  "product": {
+    "id": "jm-ocr-traineddata",
+    "name": "JM OCR language data (English, best-int)",
+    "version": "4.0.0_best_int",
+    "identity": "JM host OCR first-use download: @tesseract.js-data/eng payload 4.0.0_best_int (tessdata_best)",
+    "artifact": "First-use downloaded eng.traineddata.gz into app cache"
+  },
+  "releaseTag": "jm-0.2.2",
+  "licenceRepository": "https://github.com/rolewest/jm-licenses",
+  "noticesFile": "legal/THIRD-PARTY-NOTICES.md",
+  "licenceFile": "legal/THIRD-PARTY-LICENSES.txt",
+  "sourceOffersFile": "legal/SOURCE-OFFERS.md",
+  "counts": {
+    "inventoryRows": 1,
+    "thirdPartyRows": 1,
+    "excludedOwnCodeRows": 0,
+    "distinctComponents": 1,
+    "inventoryRequiredAttributionEntries": 1,
+    "distinctAttributionStatements": 1,
+    "requiredCanonicalLicenceTexts": 1,
+    "optionalCourtesyCanonicalTexts": 0,
+    "bundledCanonicalLicenceTexts": 1,
+    "upstreamNoticeFiles": 1,
+    "sourceUnits": 0
+  },
+  "licencePolicy": {
+    "canonicalSource": "SPDX license-list-data v3.29.0",
+    "required": [
+      "Apache-2.0"
+    ],
+    "optionalCourtesy": []
+  },
+  "components": [
+    {
+      "name": "@tesseract.js-data/eng (traineddata, LSTM best int)",
+      "version": "1.0.0 package (payload path 4.0.0_best_int)",
+      "licenseExpression": "Apache-2.0 (tessdata_best traineddata; npm wrapper package declares MIT)",
+      "canonicalLicenceIds": [
+        "Apache-2.0",
+        "MIT"
+      ],
+      "attributionId": "A1",
+      "attribution": "Tesseract OCR / tessdata_best contributors",
+      "upstreamNoticeIds": [
+        "N1"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/a6cba85bc92e/tessdata_best-LICENSE.txt"
+      ],
+      "sourceRequired": []
+    }
+  ],
+  "attributions": [
+    {
+      "id": "A1",
+      "text": "Tesseract OCR / tessdata_best contributors",
+      "components": [
+        "@tesseract.js-data/eng (traineddata, LSTM best int)@1.0.0 package (payload path 4.0.0_best_int)"
+      ]
+    }
+  ],
+  "canonicalLicenceTexts": [
+    {
+      "id": "Apache-2.0",
+      "required": true,
+      "optionalCourtesy": false,
+      "file": "legal/licenses/Apache-2.0.txt",
+      "bytes": 10280,
+      "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff",
+      "source": "v3.29.0/text/Apache-2.0.txt"
+    }
+  ],
+  "upstreamNoticeFiles": [
+    {
+      "id": "N1",
+      "file": "legal/upstream-notices/a6cba85bc92e/tessdata_best-LICENSE.txt",
+      "bytes": 10173,
+      "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+      "components": [
+        "@tesseract.js-data/eng (traineddata, LSTM best int)@1.0.0 package (payload path 4.0.0_best_int)"
+      ],
+      "sourcePath": "scratch/licensing-readiness-2026-12-19/upstream/ocr-eng/tessdata_best-LICENSE.txt"
+    }
+  ],
+  "compoundNoticePacks": [],
+  "sourceUnits": [],
+  "files": {
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-ocr-traineddata/legal/ATTRIBUTION.json": {
+      "bytes": 2935,
+      "sha256": "e599021a7a2a4f6ad1066295042f93d024376c7823d2bd9bb6ad8924a4cd6b90"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-ocr-traineddata/legal/SOURCE-OFFERS.md": {
+      "bytes": 831,
+      "sha256": "517d868787ec500078dc3dbc8a8fb2a1b458bf9518d5598dfa68130fe6d9f78b"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-ocr-traineddata/legal/THIRD-PARTY-LICENSES.txt": {
+      "bytes": 22365,
+      "sha256": "f54d40c35ed4c2489c461038ca6cc94221d09ae950fbb2d94d2ca8e80f0cb2f9"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-ocr-traineddata/legal/THIRD-PARTY-NOTICES.md": {
+      "bytes": 2637,
+      "sha256": "3807461378240b8138e80fa9973892554c882f3a9b2cf58e3bc946666976aaab"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-ocr-traineddata/legal/licenses/Apache-2.0.txt": {
+      "bytes": 10280,
+      "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-ocr-traineddata/legal/upstream-notices/a6cba85bc92e/tessdata_best-LICENSE.txt": {
+      "bytes": 10173,
+      "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-23T07:06:09.795Z",
+  "repository": "https://github.com/rolewest/jm-licenses",
+  "tag": "jm-accounting-1.1.1",
+  "legalBundles": [
+    {
+      "distId": "jm-accounting",
+      "name": "legal-jm-accounting-jm-accounting-1.1.1.tar.gz",
+      "bytes": 146263,
+      "sha256": "86780d4410ee0c7c587b4f66f066b8ee3b3870812cda4a8c4f2fe3cab02a4bb5",
+      "bundleBytes": 1082987,
+      "bundleFiles": 53
+    }
+  ],
+  "sourceUnits": []
+}

@@ -1,0 +1,58 @@
+{
+  "schema": 2,
+  "generatedAt": "2026-12-23T07:06:08.779Z",
+  "product": {
+    "id": "jm-pipeline",
+    "name": "Pipeline",
+    "version": "0.2.0",
+    "identity": "addins/jm-pipeline/addon.json: id=jm-pipeline, version=0.2.0",
+    "artifact": "Pipeline add-in (jm-pipeline-0.2.0.jmadd)"
+  },
+  "releaseTag": "jm-pipeline-0.2.0",
+  "licenceRepository": "https://github.com/rolewest/jm-licenses",
+  "noticesFile": "legal/THIRD-PARTY-NOTICES.md",
+  "licenceFile": "legal/THIRD-PARTY-LICENSES.txt",
+  "sourceOffersFile": "legal/SOURCE-OFFERS.md",
+  "counts": {
+    "inventoryRows": 0,
+    "thirdPartyRows": 0,
+    "excludedOwnCodeRows": 0,
+    "distinctComponents": 0,
+    "inventoryRequiredAttributionEntries": 0,
+    "distinctAttributionStatements": 0,
+    "requiredCanonicalLicenceTexts": 0,
+    "optionalCourtesyCanonicalTexts": 0,
+    "bundledCanonicalLicenceTexts": 0,
+    "upstreamNoticeFiles": 0,
+    "sourceUnits": 0
+  },
+  "licencePolicy": {
+    "canonicalSource": "SPDX license-list-data v3.29.0",
+    "required": [],
+    "optionalCourtesy": []
+  },
+  "components": [],
+  "attributions": [],
+  "canonicalLicenceTexts": [],
+  "upstreamNoticeFiles": [],
+  "compoundNoticePacks": [],
+  "sourceUnits": [],
+  "files": {
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-pipeline/legal/ATTRIBUTION.json": {
+      "bytes": 1228,
+      "sha256": "4ab05b9647b813e6332ef1414069e894d99cae024def460432a54bdc568db0d4"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-pipeline/legal/SOURCE-OFFERS.md": {
+      "bytes": 443,
+      "sha256": "de37b64e536d61bf94089936d16c4a2aecc1f00235afe7d7ede2cf64a9288cf4"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-pipeline/legal/THIRD-PARTY-LICENSES.txt": {
+      "bytes": 1130,
+      "sha256": "904f78e8f6061f4bfe92f0e369e171997d0a4906e4f09b9d17da2b2474e74b0b"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/jm-pipeline/legal/THIRD-PARTY-NOTICES.md": {
+      "bytes": 1541,
+      "sha256": "808f408d80b673767fdaef8ec4c5ac6c4462cf843654cc03a41e8092adf7ae6a"
+    }
+  }
+}

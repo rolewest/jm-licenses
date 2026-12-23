@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-12-23T07:06:09.112Z",
+  "component": "PP-OCRv6 tiny defaults",
+  "sourceRepository": "https://huggingface.co/snowfluke/ppu-paddle-ocr-models",
+  "revision": "b703cc4d45acb2fd6efa0f1de1abc2c6d2938730",
+  "license": "Apache-2.0",
+  "files": [
+    {
+      "path": "detection/ort/PP-OCRv6_tiny_det.ort",
+      "url": "https://huggingface.co/snowfluke/ppu-paddle-ocr-models/resolve/b703cc4d45acb2fd6efa0f1de1abc2c6d2938730/detection/ort/PP-OCRv6_tiny_det.ort",
+      "bytes": 1882568,
+      "sha256": "2816e82d26a09d6af722492f80f3059d458377c084eca88f34d84ddf9b385580"
+    },
+    {
+      "path": "recognition/ort/PP-OCRv6_tiny_rec.ort",
+      "url": "https://huggingface.co/snowfluke/ppu-paddle-ocr-models/resolve/b703cc4d45acb2fd6efa0f1de1abc2c6d2938730/recognition/ort/PP-OCRv6_tiny_rec.ort",
+      "bytes": 4530048,
+      "sha256": "efc46adf1bde1e05b58748268abb0e71791bfa8616c435676bbca13d1ea47767"
+    },
+    {
+      "path": "recognition/ppocrv6_tiny_dict.txt",
+      "url": "https://huggingface.co/snowfluke/ppu-paddle-ocr-models/resolve/b703cc4d45acb2fd6efa0f1de1abc2c6d2938730/recognition/ppocrv6_tiny_dict.txt",
+      "bytes": 27157,
+      "sha256": "2f3717bbd530b681b6db3be35cc485e8a41a932b9558b833986bf0894eb21f2d"
+    }
+  ],
+  "note": "PaddleOcrService.initialize() with default options loads only these three resources. document, unwarping and pageOrientation are disabled by default; no table, layout, Hebrew or formula models are requested. Cache: ~/.cache/ppu-paddle-ocr."
+}

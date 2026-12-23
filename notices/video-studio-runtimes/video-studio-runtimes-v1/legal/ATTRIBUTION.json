@@ -1,0 +1,471 @@
+{
+  "schema": 2,
+  "generatedAt": "2026-12-23T07:06:08.779Z",
+  "product": {
+    "id": "video-studio-runtimes",
+    "name": "Video Studio media runtimes",
+    "version": "video-studio-runtimes-v1",
+    "identity": "docs/releases/video-studio-runtimes-v1/runtime-manifest.json (tag video-studio-runtimes-v1)",
+    "artifact": "Managed Video Studio runtime downloads (FFmpeg 8.1.4, libvpx 1.17.0, Opus 1.6.1, winpthreads, whisper.cpp b5454, Whisper small-q8_0 model)"
+  },
+  "releaseTag": "video-studio-runtimes-v1",
+  "licenceRepository": "https://github.com/rolewest/jm-licenses",
+  "noticesFile": "legal/THIRD-PARTY-NOTICES.md",
+  "licenceFile": "legal/THIRD-PARTY-LICENSES.txt",
+  "sourceOffersFile": "legal/SOURCE-OFFERS.md",
+  "counts": {
+    "inventoryRows": 6,
+    "thirdPartyRows": 6,
+    "excludedOwnCodeRows": 0,
+    "distinctComponents": 6,
+    "inventoryRequiredAttributionEntries": 6,
+    "distinctAttributionStatements": 6,
+    "requiredCanonicalLicenceTexts": 3,
+    "optionalCourtesyCanonicalTexts": 0,
+    "bundledCanonicalLicenceTexts": 3,
+    "upstreamNoticeFiles": 9,
+    "sourceUnits": 1
+  },
+  "licencePolicy": {
+    "canonicalSource": "SPDX license-list-data v3.29.0",
+    "required": [
+      "BSD-3-Clause",
+      "LGPL-2.1-or-later",
+      "MIT"
+    ],
+    "optionalCourtesy": []
+  },
+  "components": [
+    {
+      "name": "FFmpeg",
+      "version": "8.1.4",
+      "licenseExpression": "LGPL-2.1-or-later",
+      "canonicalLicenceIds": [
+        "LGPL-2.1-or-later"
+      ],
+      "attributionId": "A1",
+      "attribution": "FFmpeg contributors",
+      "upstreamNoticeIds": [
+        "N5",
+        "N6",
+        "N4",
+        "N3",
+        "N9",
+        "N8",
+        "N7",
+        "N2",
+        "N1"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/37828f96b745/COPYING.LGPLv2.1",
+        "legal/upstream-notices/ba55d5878119/LICENSE-FFMPEG.md",
+        "legal/upstream-notices/36f6e2cb63f6/LICENSE-FFMPEG.txt",
+        "legal/upstream-notices/2cc37f6df345/LICENSE-libvpx.txt",
+        "legal/upstream-notices/cbd8bd07329a/LICENSE-opus.txt",
+        "legal/upstream-notices/c49a5e319277/LICENSE-WHISPER.md",
+        "legal/upstream-notices/bcd8ec749126/LICENSE-WHISPER.txt",
+        "legal/upstream-notices/1c8d23063c37/LICENSE-WINPTHREAD.txt",
+        "legal/upstream-notices/09e5730c2a95/THIRD-PARTY-NOTICES.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "libvpx",
+      "version": "1.17.0",
+      "licenseExpression": "BSD-3-Clause",
+      "canonicalLicenceIds": [
+        "BSD-3-Clause"
+      ],
+      "attributionId": "A2",
+      "attribution": "libvpx contributors",
+      "upstreamNoticeIds": [
+        "N3"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/2cc37f6df345/LICENSE-libvpx.txt"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "mingw-w64 winpthreads (LLVM-MinGW 20261202)",
+      "version": "LLVM-MinGW 20261202",
+      "licenseExpression": "permissive (see LICENSE-WINPTHREAD.txt)",
+      "canonicalLicenceIds": [],
+      "attributionId": "A3",
+      "attribution": "mingw-w64 winpthreads (LLVM-MinGW 20261202) contributors",
+      "upstreamNoticeIds": [
+        "N2"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/1c8d23063c37/LICENSE-WINPTHREAD.txt"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "Opus",
+      "version": "1.6.1",
+      "licenseExpression": "BSD-3-Clause",
+      "canonicalLicenceIds": [
+        "BSD-3-Clause"
+      ],
+      "attributionId": "A4",
+      "attribution": "Opus contributors",
+      "upstreamNoticeIds": [
+        "N9"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/cbd8bd07329a/LICENSE-opus.txt"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "Whisper ggml-small-q8_0 model",
+      "version": "ggml-small-q8_0.bin (HF revision 5359861c739e955e79d9a303bcbc70fb988958b1)",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A5",
+      "attribution": "OpenAI Whisper / whisper.cpp contributors",
+      "upstreamNoticeIds": [
+        "N8"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/c49a5e319277/LICENSE-WHISPER.md"
+      ],
+      "sourceRequired": []
+    },
+    {
+      "name": "whisper.cpp whisper-cli runtime",
+      "version": "b5454 (commit d1be6fde11ac6e0407606b4e42fe72d34add8037)",
+      "licenseExpression": "MIT",
+      "canonicalLicenceIds": [
+        "MIT"
+      ],
+      "attributionId": "A6",
+      "attribution": "whisper.cpp whisper-cli runtime contributors",
+      "upstreamNoticeIds": [
+        "N7"
+      ],
+      "upstreamNoticeFiles": [
+        "legal/upstream-notices/bcd8ec749126/LICENSE-WHISPER.txt"
+      ],
+      "sourceRequired": []
+    }
+  ],
+  "attributions": [
+    {
+      "id": "A1",
+      "text": "FFmpeg contributors",
+      "components": [
+        "FFmpeg@8.1.4"
+      ]
+    },
+    {
+      "id": "A2",
+      "text": "libvpx contributors",
+      "components": [
+        "libvpx@1.17.0"
+      ]
+    },
+    {
+      "id": "A3",
+      "text": "mingw-w64 winpthreads (LLVM-MinGW 20261202) contributors",
+      "components": [
+        "mingw-w64 winpthreads (LLVM-MinGW 20261202)@LLVM-MinGW 20261202"
+      ]
+    },
+    {
+      "id": "A4",
+      "text": "Opus contributors",
+      "components": [
+        "Opus@1.6.1"
+      ]
+    },
+    {
+      "id": "A5",
+      "text": "OpenAI Whisper / whisper.cpp contributors",
+      "components": [
+        "Whisper ggml-small-q8_0 model@ggml-small-q8_0.bin (HF revision 5359861c739e955e79d9a303bcbc70fb988958b1)"
+      ]
+    },
+    {
+      "id": "A6",
+      "text": "whisper.cpp whisper-cli runtime contributors",
+      "components": [
+        "whisper.cpp whisper-cli runtime@b5454 (commit d1be6fde11ac6e0407606b4e42fe72d34add8037)"
+      ]
+    }
+  ],
+  "canonicalLicenceTexts": [
+    {
+      "id": "BSD-3-Clause",
+      "required": true,
+      "optionalCourtesy": false,
+      "file": "legal/licenses/BSD-3-Clause.txt",
+      "bytes": 1460,
+      "sha256": "5a93d5831e1297ab10fe643e1a631e83be392896da14ee2951285a79012df69d",
+      "source": "v3.29.0/text/BSD-3-Clause.txt"
+    },
+    {
+      "id": "LGPL-2.1-or-later",
+      "required": true,
+      "optionalCourtesy": false,
+      "file": "legal/licenses/LGPL-2.1-or-later.txt",
+      "bytes": 26001,
+      "sha256": "5749785c8bdefafcb5d798270ed0a967036fe2ca63dcedade1627565dfef81d2",
+      "source": "v3.29.0/text/LGPL-2.1-or-later.txt"
+    },
+    {
+      "id": "MIT",
+      "required": true,
+      "optionalCourtesy": false,
+      "file": "legal/licenses/MIT.txt",
+      "bytes": 1078,
+      "sha256": "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5",
+      "source": "v3.29.0/text/MIT.txt"
+    }
+  ],
+  "upstreamNoticeFiles": [
+    {
+      "id": "N1",
+      "file": "legal/upstream-notices/09e5730c2a95/THIRD-PARTY-NOTICES.md",
+      "bytes": 2670,
+      "sha256": "09e5730c2a952cf259bff4fd0c74bd1d1d658af4ba6a27e45bfece7115a4548c",
+      "components": [
+        "FFmpeg@8.1.4"
+      ],
+      "sourcePath": "docs/releases/video-studio-runtimes-v1/licensing/THIRD-PARTY-NOTICES.md"
+    },
+    {
+      "id": "N2",
+      "file": "legal/upstream-notices/1c8d23063c37/LICENSE-WINPTHREAD.txt",
+      "bytes": 2940,
+      "sha256": "1c8d23063c3772b9435831410b31b51fef3d9cf2138a442dc367ef5d72239f67",
+      "components": [
+        "FFmpeg@8.1.4",
+        "mingw-w64 winpthreads (LLVM-MinGW 20261202)@LLVM-MinGW 20261202"
+      ],
+      "sourcePath": "docs/releases/video-studio-runtimes-v1/licensing/LICENSE-WINPTHREAD.txt"
+    },
+    {
+      "id": "N3",
+      "file": "legal/upstream-notices/2cc37f6df345/LICENSE-libvpx.txt",
+      "bytes": 1568,
+      "sha256": "2cc37f6df345042b32a0c99615d89b8eb079ef094c1edcfa4f57ba8f77d9809e",
+      "components": [
+        "FFmpeg@8.1.4",
+        "libvpx@1.17.0"
+      ],
+      "sourcePath": "docs/releases/video-studio-runtimes-v1/licensing/LICENSE-libvpx.txt"
+    },
+    {
+      "id": "N4",
+      "file": "legal/upstream-notices/36f6e2cb63f6/LICENSE-FFMPEG.txt",
+      "bytes": 4473,
+      "sha256": "36f6e2cb63f6a40a72b5c1b6169fb03f338d7eccd336fb3ccd4dcc0b49116dd1",
+      "components": [
+        "FFmpeg@8.1.4"
+      ],
+      "sourcePath": "docs/releases/video-studio-runtimes-v1/licensing/LICENSE-FFMPEG.txt"
+    },
+    {
+      "id": "N5",
+      "file": "legal/upstream-notices/37828f96b745/COPYING.LGPLv2.1",
+      "bytes": 27019,
+      "sha256": "37828f96b745455c387a19946bc005b5e0b7c4cef782bbd67e9de5130d7d0bdc",
+      "components": [
+        "FFmpeg@8.1.4"
+      ],
+      "sourcePath": "docs/releases/video-studio-runtimes-v1/licensing/COPYING.LGPLv2.1"
+    },
+    {
+      "id": "N6",
+      "file": "legal/upstream-notices/ba55d5878119/LICENSE-FFMPEG.md",
+      "bytes": 2005,
+      "sha256": "ba55d58781194d4b88bc8e79d502fed3c5c23343fb709914a3c7250f329b67d6",
+      "components": [
+        "FFmpeg@8.1.4"
+      ],
+      "sourcePath": "docs/releases/video-studio-runtimes-v1/licensing/LICENSE-FFMPEG.md"
+    },
+    {
+      "id": "N7",
+      "file": "legal/upstream-notices/bcd8ec749126/LICENSE-WHISPER.txt",
+      "bytes": 1099,
+      "sha256": "bcd8ec749126d45cb06737d0690295d73df4b6e7e194205bcf91190368f27285",
+      "components": [
+        "FFmpeg@8.1.4",
+        "whisper.cpp whisper-cli runtime@b5454 (commit d1be6fde11ac6e0407606b4e42fe72d34add8037)"
+      ],
+      "sourcePath": "docs/releases/video-studio-runtimes-v1/licensing/LICENSE-WHISPER.txt"
+    },
+    {
+      "id": "N8",
+      "file": "legal/upstream-notices/c49a5e319277/LICENSE-WHISPER.md",
+      "bytes": 1606,
+      "sha256": "c49a5e3192772f5c5ca202dbda80635070ce575611b4faf8b52962c2512bf061",
+      "components": [
+        "FFmpeg@8.1.4",
+        "Whisper ggml-small-q8_0 model@ggml-small-q8_0.bin (HF revision 5359861c739e955e79d9a303bcbc70fb988958b1)"
+      ],
+      "sourcePath": "docs/releases/video-studio-runtimes-v1/licensing/LICENSE-WHISPER.md"
+    },
+    {
+      "id": "N9",
+      "file": "legal/upstream-notices/cbd8bd07329a/LICENSE-opus.txt",
+      "bytes": 1989,
+      "sha256": "cbd8bd07329a234413710c02b19d22c0cf78fc451882593e817130779b5455e3",
+      "components": [
+        "FFmpeg@8.1.4",
+        "Opus@1.6.1"
+      ],
+      "sourcePath": "docs/releases/video-studio-runtimes-v1/licensing/LICENSE-opus.txt"
+    }
+  ],
+  "compoundNoticePacks": [
+    {
+      "name": "FFmpeg 8.1.4 runtime licence/notice pack",
+      "files": [
+        {
+          "id": "N5",
+          "file": "legal/upstream-notices/37828f96b745/COPYING.LGPLv2.1",
+          "bytes": 27019,
+          "sha256": "37828f96b745455c387a19946bc005b5e0b7c4cef782bbd67e9de5130d7d0bdc"
+        },
+        {
+          "id": "N6",
+          "file": "legal/upstream-notices/ba55d5878119/LICENSE-FFMPEG.md",
+          "bytes": 2005,
+          "sha256": "ba55d58781194d4b88bc8e79d502fed3c5c23343fb709914a3c7250f329b67d6"
+        },
+        {
+          "id": "N4",
+          "file": "legal/upstream-notices/36f6e2cb63f6/LICENSE-FFMPEG.txt",
+          "bytes": 4473,
+          "sha256": "36f6e2cb63f6a40a72b5c1b6169fb03f338d7eccd336fb3ccd4dcc0b49116dd1"
+        },
+        {
+          "id": "N3",
+          "file": "legal/upstream-notices/2cc37f6df345/LICENSE-libvpx.txt",
+          "bytes": 1568,
+          "sha256": "2cc37f6df345042b32a0c99615d89b8eb079ef094c1edcfa4f57ba8f77d9809e"
+        },
+        {
+          "id": "N9",
+          "file": "legal/upstream-notices/cbd8bd07329a/LICENSE-opus.txt",
+          "bytes": 1989,
+          "sha256": "cbd8bd07329a234413710c02b19d22c0cf78fc451882593e817130779b5455e3"
+        },
+        {
+          "id": "N8",
+          "file": "legal/upstream-notices/c49a5e319277/LICENSE-WHISPER.md",
+          "bytes": 1606,
+          "sha256": "c49a5e3192772f5c5ca202dbda80635070ce575611b4faf8b52962c2512bf061"
+        },
+        {
+          "id": "N7",
+          "file": "legal/upstream-notices/bcd8ec749126/LICENSE-WHISPER.txt",
+          "bytes": 1099,
+          "sha256": "bcd8ec749126d45cb06737d0690295d73df4b6e7e194205bcf91190368f27285"
+        },
+        {
+          "id": "N2",
+          "file": "legal/upstream-notices/1c8d23063c37/LICENSE-WINPTHREAD.txt",
+          "bytes": 2940,
+          "sha256": "1c8d23063c3772b9435831410b31b51fef3d9cf2138a442dc367ef5d72239f67"
+        },
+        {
+          "id": "N1",
+          "file": "legal/upstream-notices/09e5730c2a95/THIRD-PARTY-NOTICES.md",
+          "bytes": 2670,
+          "sha256": "09e5730c2a952cf259bff4fd0c74bd1d1d658af4ba6a27e45bfece7115a4548c"
+        }
+      ],
+      "bytes": 45369
+    }
+  ],
+  "sourceUnits": [
+    {
+      "id": "ffmpeg-native",
+      "component": "FFmpeg 8.1.4 native runtimes (all six platforms) — includes libvpx 1.17.0 and Opus 1.6.1",
+      "licence": "LGPL-2.1-or-later (FFmpeg shared libraries); BSD-3-Clause (libvpx, Opus)",
+      "asset": "ffmpeg-8.1.4-native-source-kit.tar.xz",
+      "tag": "video-studio-runtimes-v1",
+      "url": "https://github.com/rolewest/jm-licenses/releases/download/video-studio-runtimes-v1/ffmpeg-8.1.4-native-source-kit.tar.xz",
+      "bytes": 27948436,
+      "sha256": "74b5522e56f84c5fe822e0e6ccd768047ff2a781a8497fa5ab402f15579b8f09",
+      "note": "Exact unmodified FFmpeg 8.1.4 (SHA-256 8155bdaf6640bfcec206d543a152832d1737a225eb64edf7d9e4f912f0f04bac), libvpx 1.17.0 and Opus 1.6.1 source archives; per-platform BUILD-INFO configuration for darwin-x64, darwin-arm64, linux-x64, linux-arm64, win32-x64 and win32-arm64; build-ffmpeg-runtime.sh plus the macOS helper, notices, SOURCE-OFFER.md and REPLACEMENT.md. Replacement uses a complete compatible runtime tree selected through JM_VIDEO_FFMPEG/JM_VIDEO_FFPROBE (same directory) or a system ffmpeg/ffprobe pair on PATH; do not edit the hashed managed runtime folder."
+    }
+  ],
+  "files": {
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/video-studio-runtimes/legal/ATTRIBUTION.json": {
+      "bytes": 13762,
+      "sha256": "3994d9b4b215a6e857a847f5f93b520f31320221196a1db156d1fea329c86d09"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/video-studio-runtimes/legal/REPLACEMENT.md": {
+      "bytes": 4684,
+      "sha256": "6e3a22048ce4b975dc9f101aff315bc9109849f1802e38e3547fc93c91276f24"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/video-studio-runtimes/legal/SOURCE-OFFERS.md": {
+      "bytes": 2977,
+      "sha256": "96515329371802564dceb02a20b63a4baa355bb8c7931b0488d95bcbf2e1d818"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/video-studio-runtimes/legal/THIRD-PARTY-LICENSES.txt": {
+      "bytes": 79258,
+      "sha256": "bce140e0937dfee0eb53cee556faf016dbbd7da001be3dae3fec451f2eb3d905"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/video-studio-runtimes/legal/THIRD-PARTY-NOTICES.md": {
+      "bytes": 5770,
+      "sha256": "221e786ea3ce8c4b823b109198b7016cbb3a6a17384723e17bd663d8097517fe"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/video-studio-runtimes/legal/licenses/BSD-3-Clause.txt": {
+      "bytes": 1460,
+      "sha256": "5a93d5831e1297ab10fe643e1a631e83be392896da14ee2951285a79012df69d"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/video-studio-runtimes/legal/licenses/LGPL-2.1-or-later.txt": {
+      "bytes": 26001,
+      "sha256": "5749785c8bdefafcb5d798270ed0a967036fe2ca63dcedade1627565dfef81d2"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/video-studio-runtimes/legal/licenses/MIT.txt": {
+      "bytes": 1078,
+      "sha256": "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/video-studio-runtimes/legal/upstream-notices/09e5730c2a95/THIRD-PARTY-NOTICES.md": {
+      "bytes": 2670,
+      "sha256": "09e5730c2a952cf259bff4fd0c74bd1d1d658af4ba6a27e45bfece7115a4548c"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/video-studio-runtimes/legal/upstream-notices/1c8d23063c37/LICENSE-WINPTHREAD.txt": {
+      "bytes": 2940,
+      "sha256": "1c8d23063c3772b9435831410b31b51fef3d9cf2138a442dc367ef5d72239f67"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/video-studio-runtimes/legal/upstream-notices/2cc37f6df345/LICENSE-libvpx.txt": {
+      "bytes": 1568,
+      "sha256": "2cc37f6df345042b32a0c99615d89b8eb079ef094c1edcfa4f57ba8f77d9809e"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/video-studio-runtimes/legal/upstream-notices/36f6e2cb63f6/LICENSE-FFMPEG.txt": {
+      "bytes": 4473,
+      "sha256": "36f6e2cb63f6a40a72b5c1b6169fb03f338d7eccd336fb3ccd4dcc0b49116dd1"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/video-studio-runtimes/legal/upstream-notices/37828f96b745/COPYING.LGPLv2.1": {
+      "bytes": 27019,
+      "sha256": "37828f96b745455c387a19946bc005b5e0b7c4cef782bbd67e9de5130d7d0bdc"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/video-studio-runtimes/legal/upstream-notices/ba55d5878119/LICENSE-FFMPEG.md": {
+      "bytes": 2005,
+      "sha256": "ba55d58781194d4b88bc8e79d502fed3c5c23343fb709914a3c7250f329b67d6"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/video-studio-runtimes/legal/upstream-notices/bcd8ec749126/LICENSE-WHISPER.txt": {
+      "bytes": 1099,
+      "sha256": "bcd8ec749126d45cb06737d0690295d73df4b6e7e194205bcf91190368f27285"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/video-studio-runtimes/legal/upstream-notices/c49a5e319277/LICENSE-WHISPER.md": {
+      "bytes": 1606,
+      "sha256": "c49a5e3192772f5c5ca202dbda80635070ce575611b4faf8b52962c2512bf061"
+    },
+    "scratch/licensing-readiness-2026-12-20/phase2/notices.build-tmp/video-studio-runtimes/legal/upstream-notices/cbd8bd07329a/LICENSE-opus.txt": {
+      "bytes": 1989,
+      "sha256": "cbd8bd07329a234413710c02b19d22c0cf78fc451882593e817130779b5455e3"
+    }
+  }
+}

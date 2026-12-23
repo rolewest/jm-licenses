@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-23T07:06:09.795Z",
+  "repository": "https://github.com/rolewest/jm-licenses",
+  "tag": "src-mediabunny-1.64.0-r1",
+  "legalBundles": [],
+  "sourceUnits": [
+    {
+      "unitId": "mediabunny-1.64.0",
+      "asset": "mediabunny-1.64.0-source.tar.gz",
+      "bytes": 67776435,
+      "sha256": "4399700b4410537b794314fcd4765b5d58ecf4d133463d96b2096a5792612d19",
+      "tag": "src-mediabunny-1.64.0-r1"
+    }
+  ]
+}

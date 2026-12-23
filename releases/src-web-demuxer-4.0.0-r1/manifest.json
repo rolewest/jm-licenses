@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-23T07:06:09.795Z",
+  "repository": "https://github.com/rolewest/jm-licenses",
+  "tag": "src-web-demuxer-4.0.0-r1",
+  "legalBundles": [],
+  "sourceUnits": [
+    {
+      "unitId": "web-demuxer-wasm",
+      "asset": "web-demuxer-4.0.0-ffmpeg-e38092ef-kit.tar.xz",
+      "bytes": 25448228,
+      "sha256": "75319bec79fc8873f68de36efdd0660eb8f4ea46af974290591df0aeb7ff2196",
+      "tag": "src-web-demuxer-4.0.0-r1"
+    }
+  ]
+}

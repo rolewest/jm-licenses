@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-23T07:06:09.795Z",
+  "repository": "https://github.com/rolewest/jm-licenses",
+  "tag": "jm-photo-0.1.0",
+  "legalBundles": [
+    {
+      "distId": "jm-photo",
+      "name": "legal-jm-photo-jm-photo-0.1.0.tar.gz",
+      "bytes": 2167,
+      "sha256": "153499c71586384e3bff5a4c215eacac8e778cb37d02d1088601404d20f022be",
+      "bundleBytes": 5354,
+      "bundleFiles": 4
+    }
+  ],
+  "sourceUnits": []
+}
