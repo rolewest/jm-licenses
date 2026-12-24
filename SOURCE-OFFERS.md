@@ -15,11 +15,18 @@ identified third-party components and their corresponding source/build materials
 | Video Studio media runtimes video-studio-runtimes-v1 | `notices/video-studio-runtimes/video-studio-runtimes-v1/legal/` | `SOURCE-OFFERS.md` | `video-studio-runtimes-v1` |
 | Books 1.1.1 | `notices/jm-accounting/jm-accounting-1.1.1/legal/` | `SOURCE-OFFERS.md` | `src-canvas-1.0.11-r1`, `src-canvas-1.2.1-r1` |
 | Books OCR models (PP-OCRv6 tiny defaults) HF b703cc4d45acb2fd6efa0f1de1abc2c6d2938730 | `notices/books-ocr-models/books-ocr-models-1.1.1/legal/` | `SOURCE-OFFERS.md` | none |
-| JM OCR language data (English, best-int) 4.0.0_best_int | `notices/jm-ocr-traineddata/jm-0.2.2/legal/` | `SOURCE-OFFERS.md` | none |
+| JM OCR language data (English, best-int) 4.0.0_best_int | `notices/jm-ocr-traineddata/jm-0.2.2-r2/legal/` | `SOURCE-OFFERS.md` | none |
 | Photo Drafts 0.1.0 | `notices/jm-photo/jm-photo-0.1.0/legal/` | `SOURCE-OFFERS.md` | none |
 | Email Drafts 0.3.0 | `notices/jm-drafts/jm-drafts-0.3.0/legal/` | `SOURCE-OFFERS.md` | none |
 | Pipeline 0.2.0 | `notices/jm-pipeline/jm-pipeline-0.2.0/legal/` | `SOURCE-OFFERS.md` | none |
 | Create Invoice 1.0.0 | `notices/jm-stripe-invoice/jm-stripe-invoice-1.0.0/legal/` | `SOURCE-OFFERS.md` | none |
+
+The JM OCR language data notice bundle was revised for wording accuracy after its original
+publication. Its current immutable bundle is tag `jm-0.2.2-r2`, asset
+`legal-jm-ocr-traineddata-jm-0.2.2-r2.tar.gz` (path
+`notices/jm-ocr-traineddata/jm-0.2.2-r2/legal/`). The original
+`legal-jm-ocr-traineddata-jm-0.2.2.tar.gz` asset stays attached to `jm-0.2.2` unchanged and is
+superseded by this revision. It carries no third-party source-code offer.
 
 ## Written-offer summary
 

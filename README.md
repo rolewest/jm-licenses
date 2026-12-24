@@ -13,10 +13,11 @@ proprietary source code is not included.
   `video-studio-runtimes-v1` bundle also carries `REPLACEMENT.md` for the FFmpeg complete-provider route.
 - `releases/<tag>/manifest.json` and `SHA256SUMS` — immutable-tag metadata and asset checksums.
 - `source-kits/` — metadata index only; source archives are release assets attached to the listed
-  tags and are not stored in Git.
+  tags and are not stored in Git. The seven OpenCode/Bun `RELINK-BLOCKER.md` findings are
+  dispositioned in `source-kits/README.md`.
 - `SOURCE-OFFERS.md` — index of the source offers by distribution and release tag.
 - `VERIFICATION.json` — counts and asset checksums recorded for this repository tree.
-- `scripts/verify-release-assets.mjs` — offline verifier for the tree and all 19 release assets.
+- `scripts/verify-release-assets.mjs` — offline verifier for the tree and all 20 release assets.
 
 Release assets are attached to their immutable GitHub release tags; they are never committed to Git.
 `release-assets/` is a local staging folder for upload and is ignored by `.gitignore`.
@@ -38,6 +39,8 @@ A compatible complete replacement runtime tree can be selected with
 
 - One immutable tag per shipped app/add-in/runtime release; one immutable source-kit tag per kit
   (`...-r1`, next change `-r2`). Existing tags and assets are never overwritten or moved.
+- A corrected published notice bundle gets a new immutable revision tag (for example
+  `jm-0.2.2-r2`); the old asset stays untouched and is marked superseded.
 - Every distribution manifest names its notice bundle and source-kit assets with measured bytes and SHA-256.
 - No GitHub Actions or CI workflows are part of this repository.
 
@@ -46,7 +49,8 @@ A compatible complete replacement runtime tree can be selected with
 | Tag | Asset(s) |
 | --- | --- |
 | `books-ocr-models-1.1.1` | `legal-books-ocr-models-books-ocr-models-1.1.1.tar.gz`, `books-ocr-models-pp-ocrv6-tiny-hf-b703cc4d.tar.gz` (optional) |
-| `jm-0.2.2` | `legal-jm-jm-0.2.2.tar.gz`, `legal-jm-ocr-traineddata-jm-0.2.2.tar.gz` |
+| `jm-0.2.2` | `legal-jm-jm-0.2.2.tar.gz`, `legal-jm-ocr-traineddata-jm-0.2.2.tar.gz` (original OCR bundle, superseded by `jm-0.2.2-r2`) |
+| `jm-0.2.2-r2` | `legal-jm-ocr-traineddata-jm-0.2.2-r2.tar.gz` |
 | `jm-accounting-1.1.1` | `legal-jm-accounting-jm-accounting-1.1.1.tar.gz` |
 | `jm-drafts-0.3.0` | `legal-jm-drafts-jm-drafts-0.3.0.tar.gz` |
 | `jm-photo-0.1.0` | `legal-jm-photo-jm-photo-0.1.0.tar.gz` |
@@ -65,12 +69,16 @@ A compatible complete replacement runtime tree can be selected with
 The optional `books-ocr-models-pp-ocrv6-tiny-hf-b703cc4d.tar.gz` archive is an offline mirror of the
 three default PP-OCRv6 tiny model files; Books fetches those files from Hugging Face on first use.
 
+The JM OCR traineddata notice bundle was corrected for wording accuracy and is published as the
+new immutable revision `jm-0.2.2-r2`. The original `legal-jm-ocr-traineddata-jm-0.2.2.tar.gz`
+asset remains attached to `jm-0.2.2` unchanged and is superseded by this revision.
+
 ## Counts
 
 - Canonical licence texts: 16 (14 mandatory + 2 optional courtesy texts)
-- Notice bundles: 10
-- Release tags: 16
-- Release assets: 19 (10 legal bundle tarballs + 8 source kits + 1 optional OCR model archive)
+- Notice bundles: 10 (current per-distribution bundles; the original OCR bundle is superseded by `jm-0.2.2-r2`)
+- Release tags: 17
+- Release assets: 20 (11 legal bundle tarballs + 8 source kits + 1 optional OCR model archive)
 - Per-distribution component rows: 482
 - Mandatory canonical licence families: 14
 - Reconciled distinct attribution statements: 226 (229 per-distribution entries; identical statements shared across bundles are counted once)

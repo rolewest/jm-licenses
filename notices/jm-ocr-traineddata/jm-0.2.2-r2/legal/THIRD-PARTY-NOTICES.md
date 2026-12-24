@@ -6,7 +6,7 @@
 
 The traineddata payload is Apache-2.0 (tessdata_best); the npm wrapper metadata is not the payload licence. It is not bundled in the JM installer.
 
-**Placement:** The traineddata payload is downloaded on first use into the app cache; this attribution is included in JM's licence view.
+**Placement:** The traineddata payload is downloaded on first use into the app cache. This notice bundle records the attribution and licence for that payload; the JM application's notice display is outside the scope of this bundle.
 
 ## Components and attribution
 

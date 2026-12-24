@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-23T07:06:09.795Z",
+  "generatedAt": "2026-12-24T00:02:50.098Z",
   "verified": true,
   "canonicalLicenceTexts": 16,
   "noticeBundles": 10,
-  "releaseTags": 16,
-  "releaseAssets": 19,
-  "legalBundleBytes": 2797602,
+  "releaseTags": 17,
+  "releaseAssets": 20,
+  "legalBundleBytes": 2798375,
   "sourceAssetBytes": 625959206,
   "optionalAssetBytes": 5779405,
   "bundles": [
@@ -56,12 +56,12 @@
     },
     {
       "distId": "jm-ocr-traineddata",
-      "tag": "jm-0.2.2",
+      "tag": "jm-0.2.2-r2",
       "files": 6,
-      "bytes": 50641,
-      "asset": "legal-jm-ocr-traineddata-jm-0.2.2.tar.gz",
-      "assetBytes": 7746,
-      "assetSha256": "9f82573882a7d1fd88813fdedfa97efdaf699f2f5a8cb2f85431b6b6a4396015"
+      "bytes": 50739,
+      "asset": "legal-jm-ocr-traineddata-jm-0.2.2-r2.tar.gz",
+      "assetBytes": 8519,
+      "assetSha256": "12700b8d967951a63cea2d86d34ad539de3535c351279dd533772c513a00d6f3"
     },
     {
       "distId": "jm-photo",
@@ -161,6 +161,7 @@
   "tags": [
     "books-ocr-models-1.1.1",
     "jm-0.2.2",
+    "jm-0.2.2-r2",
     "jm-accounting-1.1.1",
     "jm-drafts-0.3.0",
     "jm-photo-0.1.0",

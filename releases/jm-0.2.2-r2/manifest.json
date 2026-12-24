@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-24T00:02:50.098Z",
+  "repository": "https://github.com/rolewest/jm-licenses",
+  "tag": "jm-0.2.2-r2",
+  "legalBundles": [
+    {
+      "distId": "jm-ocr-traineddata",
+      "name": "legal-jm-ocr-traineddata-jm-0.2.2-r2.tar.gz",
+      "bytes": 8519,
+      "sha256": "12700b8d967951a63cea2d86d34ad539de3535c351279dd533772c513a00d6f3",
+      "bundleBytes": 50739,
+      "bundleFiles": 6
+    }
+  ],
+  "sourceUnits": []
+}

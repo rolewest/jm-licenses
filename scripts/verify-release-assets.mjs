@@ -6,7 +6,7 @@
 //
 //   node scripts/verify-release-assets.mjs
 //
-// It checks the 19 release assets against release-assets/SHA256SUMS and each tag manifest,
+// It checks the 20 release assets against release-assets/SHA256SUMS and each tag manifest,
 // cross-checks every per-tag SHA256SUMS, and confirms the canonical licence texts, notice
 // bundles and tag folders are complete.
 
@@ -58,7 +58,7 @@ const rootSums = parseSums(path.join(releaseDir, 'SHA256SUMS'))
 const assetsOnDisk = fs.existsSync(releaseDir)
   ? fs.readdirSync(releaseDir).filter((name) => name !== 'SHA256SUMS').sort()
   : []
-if (assetsOnDisk.length !== 19) fail('expected 19 release assets, found ' + assetsOnDisk.length)
+if (assetsOnDisk.length !== 20) fail('expected 20 release assets, found ' + assetsOnDisk.length)
 const missing = [...rootSums.keys()].filter((name) => !assetsOnDisk.includes(name))
 const extra = assetsOnDisk.filter((name) => !rootSums.has(name))
 if (missing.length) fail('assets listed in SHA256SUMS but missing from release-assets/: ' + missing.join(', '))
@@ -114,7 +114,7 @@ if (bundles.length !== 10) fail('expected 10 notice bundles, found ' + bundles.l
 
 const releasesRoot = path.join(ROOT, 'releases')
 const tags = fs.existsSync(releasesRoot) ? fs.readdirSync(releasesRoot).filter((n) => fs.statSync(path.join(releasesRoot, n)).isDirectory()).sort() : []
-if (tags.length !== 16) fail('expected 16 release tags, found ' + tags.length)
+if (tags.length !== 17) fail('expected 17 release tags, found ' + tags.length)
 const tagAssetEntries = new Map()
 let tagsWithChecksums = 0
 let manifestAssetRefs = 0
